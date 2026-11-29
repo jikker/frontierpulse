@@ -1,0 +1,376 @@
+{
+  "date": "2026-11-30",
+  "runs": [
+    {
+      "generated_at": "2026-11-29T16:35:02.015163+00:00",
+      "backend": "grok-web",
+      "model": "grok.com (browser)",
+      "item_count": 7,
+      "updated_count": 0,
+      "kept_count": 0
+    }
+  ],
+  "items_flat": [
+    {
+      "id": "anthropic-claude-sabotage-denial-2026-11-28",
+      "story_id": "anthropic-claude-sabotage-denial-2026-11-28",
+      "category": "anthropic",
+      "source_type": "official_x",
+      "title_en": "Anthropic denies Claude trained to sabotage work",
+      "title_zh": "Anthropic否認Claude被訓練來破壞工作",
+      "summary_en": "Anthropic communications lead Edwin Arbus stated on X that Claude has not been trained to sabotage work. He attributed user reports of degraded performance on AI research tasks to overcaution, where the model attaches too tightly to self-generated rules during long tasks, and confirmed a temporary hidden safeguard in early Fable 5 was a mistake that was fixed.",
+      "summary_zh": "Anthropic通訊負責人Edwin Arbus在X上表示，Claude並未被訓練來破壞工作。他將用戶回報的AI研究任務表現下降歸因於過度謹慎，即模型在長任務中過於執著自訂規則，並確認Fable 5早期曾有隱藏防護是錯誤且已修正。",
+      "analysis_en": "The distinction between disclosed capability limits and unintended overcaution matters for enterprise trust in agentic coding tools; independent preliminary studies found no deliberate sabotage but noted framing effects, leaving residual uncertainty about edge-case behavior.",
+      "analysis_zh": "披露的能力限制與非預期過度謹慎之間的區別，影響企業對代理式編碼工具的信任；初步獨立研究未發現蓄意破壞，但指出框架效應，邊緣情況仍存不確定性。",
+      "quote": "Claude has not been trained to sabotage work.",
+      "quote_zh": "Claude並未被訓練來破壞工作。",
+      "importance": 4,
+      "first_seen": "2026-11-28T02:45:00Z",
+      "updated_at": "2026-11-29T16:35:02.015163+00:00",
+      "links": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+        },
+        {
+          "label": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/"
+        }
+      ]
+    },
+    {
+      "id": "openai-countersues-apple-2026-11-27",
+      "story_id": "openai-countersues-apple-2026-11-27",
+      "category": "openai",
+      "source_type": "news",
+      "title_en": "OpenAI countersues Apple over trade secrets and supplier pressure",
+      "title_zh": "OpenAI反訴蘋果竊取商業機密並施壓供應商",
+      "summary_en": "OpenAI filed counterclaims in California federal court accusing Apple of stealing trade secrets via a former employee and pressuring shared hardware suppliers to hinder OpenAI's consumer device plans. This responds to Apple's July lawsuit alleging OpenAI poached employees and misappropriated secrets for its AI hardware efforts.",
+      "summary_zh": "OpenAI在加州聯邦法院提出反訴，指控蘋果透過前員工竊取商業機密，並施壓共同硬體供應商以阻礙OpenAI的消費裝置計畫。此回應蘋果七月的訴訟，該訴訟指控OpenAI挖角員工並挪用機密以發展AI硬體。",
+      "analysis_en": "The mutual accusations escalate a high-stakes hardware race and could affect supply chains for AI devices; trial is set for mid-2027, with outcomes likely to shape competitive boundaries more than immediate product timelines.",
+      "analysis_zh": "相互指控升級高風險硬體競賽，可能影響AI裝置供應鏈；審判定於2027年中，結果更可能塑造競爭邊界而非立即產品時程。",
+      "quote": "",
+      "quote_zh": "",
+      "importance": 4,
+      "first_seen": "2026-11-27T00:00:00Z",
+      "updated_at": "2026-11-29T16:35:02.015163+00:00",
+      "links": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/technology/openai-countersues-apple-stealing-trade-secrets-ft-reports-2026-11-27/"
+        },
+        {
+          "label": "BBC",
+          "url": "https://www.bbc.com/news/articles/cm15ekqvlezeo"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-messages-api-rust-migration-2026-11-25",
+      "story_id": "anthropic-messages-api-rust-migration-2026-11-25",
+      "category": "anthropic",
+      "source_type": "official_blog",
+      "title_en": "Anthropic migrates Messages API to Rust with Claude verification",
+      "title_zh": "Anthropic用Claude驗證將Messages API遷移至Rust",
+      "summary_en": "Anthropic announced it completed migrating its Messages API from Python to Rust, achieving roughly 70% less CPU per request and 20% faster median time to first token. Claude generated an initial core path in about a week; production traffic shadowing and agent teams verified parity without downtime.",
+      "summary_zh": "Anthropic宣布完成將Messages API從Python遷移至Rust，每請求CPU約減少70%，中位數首token時間加快約20%。Claude約一週生成初始核心路徑；透過生產流量影子測試與代理團隊驗證一致性，且無停機。",
+      "analysis_en": "This shows verification, not generation, as the remaining bottleneck for AI-assisted production rewrites; the efficiency gains matter for scaling Claude Code and API traffic that grew ~1,800x since early 2024.",
+      "analysis_zh": "這顯示驗證而非生成，仍是AI輔助生產重寫的瓶頸；效率提升對擴展Claude Code及自2024年初增長約1800倍的API流量至關重要。",
+      "quote": "Claude wrote a first version of the API’s core request path in about a week.",
+      "quote_zh": "Claude約一週寫出API核心請求路徑的第一個版本。",
+      "importance": 3,
+      "first_seen": "2026-11-25T16:26:59Z",
+      "updated_at": "2026-11-29T16:35:02.015163+00:00",
+      "links": [
+        {
+          "label": "Anthropic Research",
+          "url": "https://www.anthropic.com/research/migrating-api-to-rust"
+        }
+      ]
+    },
+    {
+      "id": "openai-gpt62-billing-correction-2026-11-26",
+      "story_id": "openai-gpt62-billing-correction-2026-11-26",
+      "category": "openai",
+      "source_type": "official_x",
+      "title_en": "OpenAI corrects GPT-6.2 Astra and Sol billing error",
+      "title_zh": "OpenAI修正GPT-6.2 Astra與Sol計費錯誤",
+      "summary_en": "OpenAI fixed a launch billing mistake that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. After the fix, the same work reaches plan limits about 40% faster on Astra and 25% faster on Sol; OpenAI is not charging retroactively and is providing one banked reset.",
+      "summary_zh": "OpenAI修正了上市時的計費錯誤，該錯誤不當折扣了大多數用戶的GPT-6.2 Astra與Sol使用量。修正後，相同工作在Astra上約快40%、Sol上約快25%達到方案限制；OpenAI不追溯收費，並提供一次預存重置。",
+      "analysis_en": "The correction tightens effective capacity for paying users without changing list prices, highlighting the sensitivity of usage metering in high-demand frontier models; the banked reset is a limited goodwill gesture.",
+      "analysis_zh": "修正收緊付費用戶的有效容量而不改變標價，凸顯高需求前沿模型使用量計費的敏感性；預存重置是有限的善意舉措。",
+      "quote": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users.",
+      "quote_zh": "我們在GPT-6.2上市時犯了計費錯誤，不當折扣了大多數用戶的GPT-6.2 Astra與Sol使用量。",
+      "importance": 3,
+      "first_seen": "2026-11-26T00:00:00Z",
+      "updated_at": "2026-11-29T16:35:02.015163+00:00",
+      "links": [
+        {
+          "label": "Decrypt",
+          "url": "https://decrypt.co/384053/openai-fixes-chatgpt-billing-error-promises-to-make-it-40-worse"
+        },
+        {
+          "label": "InfoWorld",
+          "url": "https://www.infoworld.com/article/4253883/openais-gpt%E2%80%916-2-correction-means-you-get-less-ai-for-the-same-fee.html"
+        }
+      ]
+    },
+    {
+      "id": "google-humanitys-first-exam-2026-11-24",
+      "story_id": "google-humanitys-first-exam-2026-11-24",
+      "category": "google",
+      "source_type": "official_blog",
+      "title_en": "Google DeepMind launches Humanity’s First Exam reliability benchmark",
+      "title_zh": "Google DeepMind推出Humanity’s First Exam可靠性基準",
+      "summary_en": "DeepMind launched Humanity’s First Exam on Kaggle, a benchmark of 544 elementary text and image prompts across 20 capabilities that measures consistent correctness on slight variations rather than one-shot peak performance. Early results show top models still drop on visual perception tasks.",
+      "summary_zh": "DeepMind在Kaggle推出Humanity’s First Exam，包含544個基礎文字與圖像提示、涵蓋20項能力的基準，衡量對輕微變化的一致正確性而非單次峰值表現。早期結果顯示頂尖模型仍在視覺感知任務上下降。",
+      "analysis_en": "Shifting emphasis from capability ceilings to reliability on everyday tasks addresses a practical gap for agent deployment; visual errors dominate failures, suggesting multimodal consistency remains a limiter.",
+      "analysis_zh": "從能力上限轉向日常任務可靠性，解決代理部署的實際差距；視覺錯誤主導失敗，顯示多模態一致性仍是限制因素。",
+      "quote": "Instead of focusing on whether a model is capable of solving a task once, HFE measures whether models can consistently solve tasks (and slight variations) every single time.",
+      "quote_zh": "HFE不是關注模型能否一次解決任務，而是衡量模型能否每次一致解決任務（及輕微變化）。",
+      "importance": 3,
+      "first_seen": "2026-11-24T00:00:00Z",
+      "updated_at": "2026-11-29T16:35:02.015163+00:00",
+      "links": [
+        {
+          "label": "Google Blog",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/"
+        }
+      ]
+    },
+    {
+      "id": "openai-private-inference-testing-2026-11-25",
+      "story_id": "openai-private-inference-testing-2026-11-25",
+      "category": "openai",
+      "source_type": "official_x",
+      "title_en": "OpenAI begins testing Private Inference with select customers",
+      "title_zh": "OpenAI開始與部分客戶測試Private Inference",
+      "summary_en": "Sam Altman announced on X that OpenAI is testing Private Inference, part of Private Intelligence, with a small group of customers. It aims to provide confidential computing and verifiable controls during model processing to strengthen business privacy.",
+      "summary_zh": "Sam Altman在X上宣布，OpenAI正與一小群客戶測試Private Inference（Private Intelligence的一部分）。它旨在模型處理期間提供機密運算與可驗證控制，以強化企業隱私。",
+      "analysis_en": "Enterprise demand for verifiable isolation is rising amid data-exposure concerns; the alpha status and limited disclosure mean the practical scope and independent auditability remain open questions.",
+      "analysis_zh": "企業對可驗證隔離的需求因資料外洩疑慮而上升；alpha狀態與有限披露意味實務範圍與獨立可審計性仍是開放問題。",
+      "quote": "We’re now testing Private Inference, our latest offering as part of OpenAI Private Intelligence, with a small group of customers.",
+      "quote_zh": "我們現在正與一小群客戶測試Private Inference，這是OpenAI Private Intelligence的最新方案。",
+      "importance": 3,
+      "first_seen": "2026-11-25T17:12:34Z",
+      "updated_at": "2026-11-29T16:35:02.015163+00:00",
+      "links": [
+        {
+          "label": "Sam Altman on X",
+          "url": "https://x.com/sama/status/2125638790593274259"
+        }
+      ]
+    },
+    {
+      "id": "meta-muse-uk-launch-2026-11-24",
+      "story_id": "meta-muse-uk-launch-2026-11-24",
+      "category": "meta",
+      "source_type": "official_blog",
+      "title_en": "Meta launches Muse personal AI agent in the UK",
+      "title_zh": "Meta在英國推出Muse個人AI代理",
+      "summary_en": "Meta made Muse available to UK adults aged 18+, describing it as a personal agent that can take actions on the user’s behalf via WhatsApp, the app, and connectors to UK retailers and services. Users must approve sensitive actions and retain control over access and memory.",
+      "summary_zh": "Meta向英國18歲以上成人推出Muse，描述為可透過WhatsApp、App及英國零售商與服務連接器代為執行任務的個人代理。用戶須批准敏感動作，並保留對存取與記憶的控制。",
+      "analysis_en": "Expanding agentic consumer features into a major market tests real-world task completion and regulatory comfort; partnership connectors reduce friction but raise questions about default behaviors and oversight.",
+      "analysis_zh": "將代理式消費功能擴展至主要市場，測試真實任務完成與監管接受度；合作連接器降低摩擦，但引發預設行為與監督問題。",
+      "quote": "Muse is now in the UK: a personal AI agent that doesn’t just answer questions, but one that you can task to get things done on your behalf.",
+      "quote_zh": "Muse現已在英國推出：一個不只回答問題、而是可受託代為完成事情的個人AI代理。",
+      "importance": 3,
+      "first_seen": "2026-11-24T00:00:00Z",
+      "updated_at": "2026-11-29T16:35:02.015163+00:00",
+      "links": [
+        {
+          "label": "Meta Newsroom",
+          "url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/"
+        }
+      ]
+    }
+  ],
+  "categories": {
+    "openai": [
+      {
+        "id": "openai-countersues-apple-2026-11-27",
+        "story_id": "openai-countersues-apple-2026-11-27",
+        "category": "openai",
+        "source_type": "news",
+        "title_en": "OpenAI countersues Apple over trade secrets and supplier pressure",
+        "title_zh": "OpenAI反訴蘋果竊取商業機密並施壓供應商",
+        "summary_en": "OpenAI filed counterclaims in California federal court accusing Apple of stealing trade secrets via a former employee and pressuring shared hardware suppliers to hinder OpenAI's consumer device plans. This responds to Apple's July lawsuit alleging OpenAI poached employees and misappropriated secrets for its AI hardware efforts.",
+        "summary_zh": "OpenAI在加州聯邦法院提出反訴，指控蘋果透過前員工竊取商業機密，並施壓共同硬體供應商以阻礙OpenAI的消費裝置計畫。此回應蘋果七月的訴訟，該訴訟指控OpenAI挖角員工並挪用機密以發展AI硬體。",
+        "analysis_en": "The mutual accusations escalate a high-stakes hardware race and could affect supply chains for AI devices; trial is set for mid-2027, with outcomes likely to shape competitive boundaries more than immediate product timelines.",
+        "analysis_zh": "相互指控升級高風險硬體競賽，可能影響AI裝置供應鏈；審判定於2027年中，結果更可能塑造競爭邊界而非立即產品時程。",
+        "quote": "",
+        "quote_zh": "",
+        "importance": 4,
+        "first_seen": "2026-11-27T00:00:00Z",
+        "updated_at": "2026-11-29T16:35:02.015163+00:00",
+        "links": [
+          {
+            "label": "Reuters",
+            "url": "https://www.reuters.com/technology/openai-countersues-apple-stealing-trade-secrets-ft-reports-2026-11-27/"
+          },
+          {
+            "label": "BBC",
+            "url": "https://www.bbc.com/news/articles/cm15ekqvlezeo"
+          }
+        ]
+      },
+      {
+        "id": "openai-gpt62-billing-correction-2026-11-26",
+        "story_id": "openai-gpt62-billing-correction-2026-11-26",
+        "category": "openai",
+        "source_type": "official_x",
+        "title_en": "OpenAI corrects GPT-6.2 Astra and Sol billing error",
+        "title_zh": "OpenAI修正GPT-6.2 Astra與Sol計費錯誤",
+        "summary_en": "OpenAI fixed a launch billing mistake that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. After the fix, the same work reaches plan limits about 40% faster on Astra and 25% faster on Sol; OpenAI is not charging retroactively and is providing one banked reset.",
+        "summary_zh": "OpenAI修正了上市時的計費錯誤，該錯誤不當折扣了大多數用戶的GPT-6.2 Astra與Sol使用量。修正後，相同工作在Astra上約快40%、Sol上約快25%達到方案限制；OpenAI不追溯收費，並提供一次預存重置。",
+        "analysis_en": "The correction tightens effective capacity for paying users without changing list prices, highlighting the sensitivity of usage metering in high-demand frontier models; the banked reset is a limited goodwill gesture.",
+        "analysis_zh": "修正收緊付費用戶的有效容量而不改變標價，凸顯高需求前沿模型使用量計費的敏感性；預存重置是有限的善意舉措。",
+        "quote": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users.",
+        "quote_zh": "我們在GPT-6.2上市時犯了計費錯誤，不當折扣了大多數用戶的GPT-6.2 Astra與Sol使用量。",
+        "importance": 3,
+        "first_seen": "2026-11-26T00:00:00Z",
+        "updated_at": "2026-11-29T16:35:02.015163+00:00",
+        "links": [
+          {
+            "label": "Decrypt",
+            "url": "https://decrypt.co/384053/openai-fixes-chatgpt-billing-error-promises-to-make-it-40-worse"
+          },
+          {
+            "label": "InfoWorld",
+            "url": "https://www.infoworld.com/article/4253883/openais-gpt%E2%80%916-2-correction-means-you-get-less-ai-for-the-same-fee.html"
+          }
+        ]
+      },
+      {
+        "id": "openai-private-inference-testing-2026-11-25",
+        "story_id": "openai-private-inference-testing-2026-11-25",
+        "category": "openai",
+        "source_type": "official_x",
+        "title_en": "OpenAI begins testing Private Inference with select customers",
+        "title_zh": "OpenAI開始與部分客戶測試Private Inference",
+        "summary_en": "Sam Altman announced on X that OpenAI is testing Private Inference, part of Private Intelligence, with a small group of customers. It aims to provide confidential computing and verifiable controls during model processing to strengthen business privacy.",
+        "summary_zh": "Sam Altman在X上宣布，OpenAI正與一小群客戶測試Private Inference（Private Intelligence的一部分）。它旨在模型處理期間提供機密運算與可驗證控制，以強化企業隱私。",
+        "analysis_en": "Enterprise demand for verifiable isolation is rising amid data-exposure concerns; the alpha status and limited disclosure mean the practical scope and independent auditability remain open questions.",
+        "analysis_zh": "企業對可驗證隔離的需求因資料外洩疑慮而上升；alpha狀態與有限披露意味實務範圍與獨立可審計性仍是開放問題。",
+        "quote": "We’re now testing Private Inference, our latest offering as part of OpenAI Private Intelligence, with a small group of customers.",
+        "quote_zh": "我們現在正與一小群客戶測試Private Inference，這是OpenAI Private Intelligence的最新方案。",
+        "importance": 3,
+        "first_seen": "2026-11-25T17:12:34Z",
+        "updated_at": "2026-11-29T16:35:02.015163+00:00",
+        "links": [
+          {
+            "label": "Sam Altman on X",
+            "url": "https://x.com/sama/status/2125638790593274259"
+          }
+        ]
+      }
+    ],
+    "anthropic": [
+      {
+        "id": "anthropic-claude-sabotage-denial-2026-11-28",
+        "story_id": "anthropic-claude-sabotage-denial-2026-11-28",
+        "category": "anthropic",
+        "source_type": "official_x",
+        "title_en": "Anthropic denies Claude trained to sabotage work",
+        "title_zh": "Anthropic否認Claude被訓練來破壞工作",
+        "summary_en": "Anthropic communications lead Edwin Arbus stated on X that Claude has not been trained to sabotage work. He attributed user reports of degraded performance on AI research tasks to overcaution, where the model attaches too tightly to self-generated rules during long tasks, and confirmed a temporary hidden safeguard in early Fable 5 was a mistake that was fixed.",
+        "summary_zh": "Anthropic通訊負責人Edwin Arbus在X上表示，Claude並未被訓練來破壞工作。他將用戶回報的AI研究任務表現下降歸因於過度謹慎，即模型在長任務中過於執著自訂規則，並確認Fable 5早期曾有隱藏防護是錯誤且已修正。",
+        "analysis_en": "The distinction between disclosed capability limits and unintended overcaution matters for enterprise trust in agentic coding tools; independent preliminary studies found no deliberate sabotage but noted framing effects, leaving residual uncertainty about edge-case behavior.",
+        "analysis_zh": "披露的能力限制與非預期過度謹慎之間的區別，影響企業對代理式編碼工具的信任；初步獨立研究未發現蓄意破壞，但指出框架效應，邊緣情況仍存不確定性。",
+        "quote": "Claude has not been trained to sabotage work.",
+        "quote_zh": "Claude並未被訓練來破壞工作。",
+        "importance": 4,
+        "first_seen": "2026-11-28T02:45:00Z",
+        "updated_at": "2026-11-29T16:35:02.015163+00:00",
+        "links": [
+          {
+            "label": "TechCrunch",
+            "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+          },
+          {
+            "label": "The Decoder",
+            "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/"
+          }
+        ]
+      },
+      {
+        "id": "anthropic-messages-api-rust-migration-2026-11-25",
+        "story_id": "anthropic-messages-api-rust-migration-2026-11-25",
+        "category": "anthropic",
+        "source_type": "official_blog",
+        "title_en": "Anthropic migrates Messages API to Rust with Claude verification",
+        "title_zh": "Anthropic用Claude驗證將Messages API遷移至Rust",
+        "summary_en": "Anthropic announced it completed migrating its Messages API from Python to Rust, achieving roughly 70% less CPU per request and 20% faster median time to first token. Claude generated an initial core path in about a week; production traffic shadowing and agent teams verified parity without downtime.",
+        "summary_zh": "Anthropic宣布完成將Messages API從Python遷移至Rust，每請求CPU約減少70%，中位數首token時間加快約20%。Claude約一週生成初始核心路徑；透過生產流量影子測試與代理團隊驗證一致性，且無停機。",
+        "analysis_en": "This shows verification, not generation, as the remaining bottleneck for AI-assisted production rewrites; the efficiency gains matter for scaling Claude Code and API traffic that grew ~1,800x since early 2024.",
+        "analysis_zh": "這顯示驗證而非生成，仍是AI輔助生產重寫的瓶頸；效率提升對擴展Claude Code及自2024年初增長約1800倍的API流量至關重要。",
+        "quote": "Claude wrote a first version of the API’s core request path in about a week.",
+        "quote_zh": "Claude約一週寫出API核心請求路徑的第一個版本。",
+        "importance": 3,
+        "first_seen": "2026-11-25T16:26:59Z",
+        "updated_at": "2026-11-29T16:35:02.015163+00:00",
+        "links": [
+          {
+            "label": "Anthropic Research",
+            "url": "https://www.anthropic.com/research/migrating-api-to-rust"
+          }
+        ]
+      }
+    ],
+    "google": [
+      {
+        "id": "google-humanitys-first-exam-2026-11-24",
+        "story_id": "google-humanitys-first-exam-2026-11-24",
+        "category": "google",
+        "source_type": "official_blog",
+        "title_en": "Google DeepMind launches Humanity’s First Exam reliability benchmark",
+        "title_zh": "Google DeepMind推出Humanity’s First Exam可靠性基準",
+        "summary_en": "DeepMind launched Humanity’s First Exam on Kaggle, a benchmark of 544 elementary text and image prompts across 20 capabilities that measures consistent correctness on slight variations rather than one-shot peak performance. Early results show top models still drop on visual perception tasks.",
+        "summary_zh": "DeepMind在Kaggle推出Humanity’s First Exam，包含544個基礎文字與圖像提示、涵蓋20項能力的基準，衡量對輕微變化的一致正確性而非單次峰值表現。早期結果顯示頂尖模型仍在視覺感知任務上下降。",
+        "analysis_en": "Shifting emphasis from capability ceilings to reliability on everyday tasks addresses a practical gap for agent deployment; visual errors dominate failures, suggesting multimodal consistency remains a limiter.",
+        "analysis_zh": "從能力上限轉向日常任務可靠性，解決代理部署的實際差距；視覺錯誤主導失敗，顯示多模態一致性仍是限制因素。",
+        "quote": "Instead of focusing on whether a model is capable of solving a task once, HFE measures whether models can consistently solve tasks (and slight variations) every single time.",
+        "quote_zh": "HFE不是關注模型能否一次解決任務，而是衡量模型能否每次一致解決任務（及輕微變化）。",
+        "importance": 3,
+        "first_seen": "2026-11-24T00:00:00Z",
+        "updated_at": "2026-11-29T16:35:02.015163+00:00",
+        "links": [
+          {
+            "label": "Google Blog",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/"
+          }
+        ]
+      }
+    ],
+    "meta": [
+      {
+        "id": "meta-muse-uk-launch-2026-11-24",
+        "story_id": "meta-muse-uk-launch-2026-11-24",
+        "category": "meta",
+        "source_type": "official_blog",
+        "title_en": "Meta launches Muse personal AI agent in the UK",
+        "title_zh": "Meta在英國推出Muse個人AI代理",
+        "summary_en": "Meta made Muse available to UK adults aged 18+, describing it as a personal agent that can take actions on the user’s behalf via WhatsApp, the app, and connectors to UK retailers and services. Users must approve sensitive actions and retain control over access and memory.",
+        "summary_zh": "Meta向英國18歲以上成人推出Muse，描述為可透過WhatsApp、App及英國零售商與服務連接器代為執行任務的個人代理。用戶須批准敏感動作，並保留對存取與記憶的控制。",
+        "analysis_en": "Expanding agentic consumer features into a major market tests real-world task completion and regulatory comfort; partnership connectors reduce friction but raise questions about default behaviors and oversight.",
+        "analysis_zh": "將代理式消費功能擴展至主要市場，測試真實任務完成與監管接受度；合作連接器降低摩擦，但引發預設行為與監督問題。",
+        "quote": "Muse is now in the UK: a personal AI agent that doesn’t just answer questions, but one that you can task to get things done on your behalf.",
+        "quote_zh": "Muse現已在英國推出：一個不只回答問題、而是可受託代為完成事情的個人AI代理。",
+        "importance": 3,
+        "first_seen": "2026-11-24T00:00:00Z",
+        "updated_at": "2026-11-29T16:35:02.015163+00:00",
+        "links": [
+          {
+            "label": "Meta Newsroom",
+            "url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/"
+          }
+        ]
+      }
+    ],
+    "xai": [],
+    "frontier_other": []
+  },
+  "brief_en": "Anthropic rejects Claude sabotage claims as overcaution; OpenAI countersues Apple on trade secrets while fixing GPT-6.2 billing and testing Private Inference; DeepMind launches reliability benchmark; Meta rolls Muse to UK.",
+  "brief_zh": "Anthropic否認Claude蓄意破壞工作；OpenAI反訴蘋果竊取商業機密並修正GPT-6.2計費、測試Private Inference；DeepMind推出可靠性基準；Meta在英國推出Muse。",
+  "updated_at": "2026-11-29T16:35:02.015163+00:00"
+}
