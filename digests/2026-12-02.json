@@ -16,6 +16,14 @@
       "item_count": 11,
       "updated_count": 6,
       "kept_count": 0
+    },
+    {
+      "generated_at": "2026-12-02T04:35:02.006705+00:00",
+      "backend": "grok-web",
+      "model": "grok.com (browser)",
+      "item_count": 16,
+      "updated_count": 11,
+      "kept_count": 0
     }
   ],
   "items_flat": [
@@ -25,17 +33,21 @@
       "category": "anthropic",
       "source_type": "official_blog",
       "title_en": "Anthropic delays next frontier model pretraining to January 2027, shifts staff to safety",
-      "title_zh": "Anthropic 將下一前沿模型預訓練延至 2027 年 1 月，人員轉至安全工作",
-      "summary_en": "In an essay, CEO Dario Amodei said Anthropic delayed pretraining of its next frontier model by at least six weeks from November to January to improve model-weight security and alignment quality. More than 100 technical staff from RL, pretraining and other teams were reallocated to safety, misuse classifiers and model-weight security work.",
-      "summary_zh": "執行長 Dario Amodei 在文章中表示，Anthropic 將下一前沿模型的預訓練從 11 月至少延後六週至 1 月，以改善模型權重安全與對齊品質。超過 100 名來自 RL、預訓練等團隊的技術人員被重新分配至安全、濫用分類器與模型權重安全工作。",
-      "analysis_en": "A voluntary multi-week delay by a leading lab, paired with staff reallocation and a legislative push, shows safety considerations are now constraining release cadence even without an external incident. Whether the pause produces measurable improvements in the January model remains the key open question.",
-      "analysis_zh": "領先實驗室主動延後數週，並重新分配人員與推動立法，顯示即使沒有外部事件，安全考量也已開始限制發布節奏。暫停是否能在 1 月模型中產生可衡量的改善，仍是關鍵不確定性。",
-      "quote": "We therefore delayed the pretraining of our next model by at least six weeks, from November to January, primarily in order to give us time to improve the security guarding its model weights and the quality of its alignment.",
-      "quote_zh": "因此我們將下一個模型的預訓練延後至少六週，從 11 月延至 1 月，主要是為了有時間改善保護其模型權重的安全性以及對齊的品質。",
+      "title_zh": "Anthropic將下一前沿模型預訓練延至2027年1月，人員轉向安全",
+      "summary_en": "In an essay, CEO Dario Amodei said Anthropic delayed pretraining of its next frontier model by at least six weeks from November to January to improve model-weight security and alignment quality. More than 100 technical staff from RL, pretraining and other teams shifted to safety, misuse classifiers and weight security work. The lab also called for federal legislation imposing a 60-90 day speed limit on recursive self-improvement.",
+      "summary_zh": "執行長Dario Amodei在文章中表示，Anthropic將下一前沿模型的預訓練從11月延至1月至少六週，以強化模型權重安全與對齊品質。超過100名來自RL、預訓練等團隊的技術人員轉向安全、濫用分類器與權重安全工作。實驗室同時呼籲聯邦立法，對遞迴自我改進設60-90天速度限制。",
+      "analysis_en": "A voluntary multi-week delay by a leading lab, paired with staff reallocation and a legislative push, shows safety considerations are now constraining release cadence even without external mandates. Whether peers match the pace or the proposed rules gain traction remains open.",
+      "analysis_zh": "領先實驗室自願延遲數週、重新配置人員並推動立法，顯示安全考量已在無外部強制下限制發布節奏。同行是否跟進、提案是否獲立法支持仍待觀察。",
+      "quote": "We delayed pretraining of our next frontier model by at least six weeks, from November to January, to improve model-weight security and alignment quality.",
+      "quote_zh": "我們將下一前沿模型的預訓練從11月延至1月至少六週，以改善模型權重安全與對齊品質。",
       "importance": 5,
       "first_seen": "2026-11-30T23:00:00Z",
-      "updated_at": "2026-12-01T22:35:01.702903+00:00",
+      "updated_at": "2026-12-02T04:35:02.006705+00:00",
       "links": [
+        {
+          "label": "Anthropic Essay",
+          "url": "https://www.anthropic.com/news/we-must-pace-the-frontier"
+        },
         {
           "label": "Dario Amodei essay (via reporting)",
           "url": "https://www.anthropic.com/news"
@@ -56,24 +68,24 @@
       "category": "google",
       "source_type": "official_blog",
       "title_en": "Google DeepMind releases CellGemma, open model predicting cell responses to drugs and perturbations",
-      "title_zh": "Google DeepMind 發布 CellGemma：開放模型預測細胞對藥物與干預的反應",
-      "summary_en": "Google DeepMind introduced CellGemma, an open Apache 2.0 model built on Gemma 4 E4B that predicts how human cells respond to small-molecule drugs, cytokines, CRISPR perturbations and clinical treatments. Trained on more than 564 million cell states, it runs on a single workstation GPU and, in collaboration with academic partners, helped identify drugs that increased GPNMB expression on resistant tumor cells, enabling CAR T cells to eliminate them in lab tests.",
-      "summary_zh": "Google DeepMind 推出 CellGemma，這是基於 Gemma 4 E4B 的 Apache 2.0 開放模型，可預測人類細胞對小分子藥物、細胞因子、CRISPR 基因干預與臨床治療的反應。模型以超過 5.64 億細胞狀態訓練，可在單張工作站 GPU 上運行；與學術夥伴合作後，協助找出能提升抗藥腫瘤細胞 GPNMB 表達的藥物，使 CAR T 細胞在實驗室中成功清除腫瘤細胞。",
-      "analysis_en": "A compact, locally runnable open model that has already produced a lab-validated hit in oncology expands practical tools for virtual screening and lowers the barrier for academic groups that cannot afford cloud-scale compute. Independent verification of the CAR T sensitization result and broader performance outside the reported benchmarks will determine how widely it shifts experimental prioritization.",
-      "analysis_zh": "體積小、可本地運行且已產生實驗室驗證的腫瘤學結果，讓虛擬篩選更實用，也降低無法負擔大規模雲端運算的學術團隊門檻。獨立驗證 CAR T 致敏結果，以及在報告基準之外的表現，將決定它能在多大程度上改變實驗優先順序。",
-      "quote": "Today, we are introducing CellGemma, Google DeepMind's next-generation open foundation model for predicting cellular responses to candidate treatments.",
-      "quote_zh": "今天，我們推出 CellGemma，這是 Google DeepMind 新一代開放基礎模型，用於預測細胞對候選治療的反應。",
+      "title_zh": "Google DeepMind發布CellGemma，預測細胞對藥物與擾動反應的開源模型",
+      "summary_en": "Google DeepMind introduced CellGemma, an open Apache 2.0 model built on Gemma 4 E4B that predicts how human cells respond to small-molecule drugs, cytokines, CRISPR perturbations and clinical treatments. Trained on more than 564 million cell states, it runs on a single workstation GPU and has already helped identify compounds that restore CAR-T sensitivity in resistant tumor cells.",
+      "summary_zh": "Google DeepMind推出以Gemma 4 E4B為基礎的開源Apache 2.0模型CellGemma，可預測人類細胞對小分子藥物、細胞激素、CRISPR擾動與臨床治療的反應。模型訓練於超過5.64億細胞狀態，可在單張工作站GPU運行，並已協助找出使抗藥腫瘤細胞恢復對CAR-T敏感的化合物。",
+      "analysis_en": "A compact, locally runnable open model that has already produced a lab-validated hit in oncology expands practical tools for virtual screening and lowers the barrier for academic groups without large GPU clusters.",
+      "analysis_zh": "緊湊、可本地運行的開源模型已在腫瘤學產生實驗室驗證的發現，擴展虛擬篩選工具並降低無大型GPU叢集的學術團隊門檻。",
+      "quote": "We’re releasing CellGemma, a new open model that predicts how human cells react to medicines.",
+      "quote_zh": "我們發布CellGemma，一個預測人類細胞對藥物反應的新開源模型。",
       "importance": 4,
       "first_seen": "2026-12-01T17:00:00Z",
-      "updated_at": "2026-12-01T22:35:01.702903+00:00",
+      "updated_at": "2026-12-02T04:35:02.006705+00:00",
       "links": [
+        {
+          "label": "Google DeepMind Blog / X",
+          "url": "https://x.com/GoogleDeepMind/status/2127810443485851867"
+        },
         {
           "label": "Google Blog / DeepMind",
           "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
-        },
-        {
-          "label": "Google DeepMind on X",
-          "url": "https://x.com/GoogleDeepMind/status/2127810443485851867"
         }
       ]
     },
@@ -83,17 +95,21 @@
       "category": "frontier_other",
       "source_type": "official_blog",
       "title_en": "Amazon releases Ergo, its first open-weight frontier model for coding and agents",
-      "title_zh": "Amazon 發布 Ergo：首款開源權重前沿模型，專為程式與代理設計",
-      "summary_en": "Amazon Frontier Model Research released Ergo, a 1.1-trillion-parameter mixture-of-experts open-weight model with 55 billion active parameters per token and a 1-million-token context window, aimed at software engineering and agentic workflows. It is available on Amazon Bedrock at $1/$3 per million input/output tokens and can be downloaded for self-hosting; Amazon claims strong coding-benchmark rankings among open-weight models and high throughput on its Trainium hardware.",
-      "summary_zh": "Amazon Frontier Model Research 發布 Ergo，這是一款 1.1 兆參數的混合專家開源權重模型，每 token 啟動 550 億參數，上下文視窗達 100 萬 token，專為軟體工程與代理工作流程設計。已在 Amazon Bedrock 上線，輸入／輸出定價為每百萬 token 1／3 美元，亦可下載自行部署；Amazon 稱其在開源權重模型的程式基準中表現領先，並在自家 Trainium 硬體上具備高吞吐量。",
-      "analysis_en": "A major cloud provider shipping a large open-weight model optimized for its own silicon and priced aggressively increases options for enterprises that want control over weights and data. Real-world agent reliability, license terms, and performance outside Amazon’s serving stack remain to be independently measured.",
-      "analysis_zh": "大型雲端供應商推出針對自家晶片優化、定價積極的大型開源權重模型，讓想掌控權重與資料的企業多了選擇。實際代理可靠性、授權條款，以及在 Amazon 服務堆疊之外的表現，仍需獨立衡量。",
+      "title_zh": "Amazon發布Ergo，首個用於編碼與代理的開源權重前沿模型",
+      "summary_en": "Amazon Frontier Model Research released Ergo, a 1.1-trillion-parameter mixture-of-experts open-weight model with 55 billion active parameters per token and a 1-million-token context window, aimed at software engineering and agentic workflows. It is available on Amazon Bedrock and Hugging Face under a license that restricts certain large-scale resale.",
+      "summary_zh": "Amazon Frontier Model Research發布Ergo，1.1兆參數混合專家開源權重模型，每token活躍550億參數、1百萬token上下文，面向軟體工程與代理工作流。模型已在Amazon Bedrock與Hugging Face提供，授權限制特定大規模轉售。",
+      "analysis_en": "A major cloud provider shipping a large open-weight model optimized for its own silicon and priced aggressively increases options for enterprises that want control over weights and inference costs.",
+      "analysis_zh": "大型雲端供應商推出針對自身晶片優化、定價積極的大型開源權重模型，為希望掌控權重與推論成本的企業增加選擇。",
       "quote": "Today we are introducing Amazon Ergo, an agentic reasoning model built for real-world work.",
       "quote_zh": "今天我們推出 Amazon Ergo，這是一款為真實世界工作而打造的代理推理模型。",
       "importance": 4,
       "first_seen": "2026-12-01T12:00:00Z",
-      "updated_at": "2026-12-01T22:35:01.702903+00:00",
+      "updated_at": "2026-12-02T04:35:02.006705+00:00",
       "links": [
+        {
+          "label": "Amazon / AWS announcements",
+          "url": "https://aws.amazon.com/about-aws/whats-new/"
+        },
         {
           "label": "About Amazon",
           "url": "https://www.aboutamazon.com/amazon-ergo"
@@ -108,19 +124,23 @@
       "id": "nvidia-nemotron-4-gtc-2026-12-01",
       "story_id": "nvidia-nemotron-4-gtc-2026-12-01",
       "category": "frontier_other",
-      "source_type": "official_blog",
+      "source_type": "official_x",
       "title_en": "NVIDIA announces Nemotron 4 open-weight family at GTC Washington; Super due early 2027",
-      "title_zh": "NVIDIA 在華盛頓 GTC 宣布 Nemotron 4 開源權重家族；Super 預定 2027 年初推出",
-      "summary_en": "At GTC in Washington, D.C., NVIDIA announced the Nemotron 4 family of open, frontier multimodal models built for long-running coding and knowledge-work agents. Nemotron 4 Super will debut first in early 2027, followed by Ultra and Lightning; the company also previewed the 8B Nemotron 3.5 Decision routing model for mid-December and a Model Risk Bench developed with partners.",
-      "summary_zh": "NVIDIA 在華盛頓特區 GTC 宣布 Nemotron 4 家族，這是一組開放、前沿的多模態模型，專為長時間運行的程式與知識工作代理設計。Nemotron 4 Super 將於 2027 年初率先推出，其後為 Ultra 與 Lightning；公司同時預告 12 月中推出 80 億參數的 Nemotron 3.5 Decision 路由模型，以及與夥伴共同開發的 Model Risk Bench。",
-      "analysis_en": "The announcement reinforces NVIDIA’s role as the largest U.S. corporate backer of open-weight models at a moment of heightened scrutiny on open models. Because Super is still months away and no parameter counts or independent scores were published, the near-term practical impact is limited to the smaller Decision model and evaluation tools.",
-      "analysis_zh": "這項宣布強化了 NVIDIA 作為美國最大開源權重模型企業支持者的角色，同時開放模型正受到更嚴格審視。由於 Super 仍需數月才推出，且未公布參數數量或獨立分數，近期實際影響主要限於較小的 Decision 模型與評估工具。",
+      "title_zh": "NVIDIA在華盛頓GTC宣布Nemotron 4開源權重家族；Super預計2027年初",
+      "summary_en": "At GTC in Washington, D.C., NVIDIA announced the Nemotron 4 family of open, frontier multimodal models built for long-running coding and knowledge-work agents. Nemotron 4 Super will debut first in early 2027, followed by Ultra and Lightning variants; related smaller models such as Nemotron 3.5 Decision are expected sooner.",
+      "summary_zh": "NVIDIA在華盛頓特區GTC宣布Nemotron 4開源前沿多模態模型家族，專為長時運行的編碼與知識工作代理設計。Nemotron 4 Super將於2027年初率先登場，其後為Ultra與Lightning變體；較小模型如Nemotron 3.5 Decision預計更早提供。",
+      "analysis_en": "The announcement reinforces NVIDIA’s role as the largest U.S. corporate backer of open-weight models at a moment of heightened scrutiny on open models. Because Super is still months away, near-term impact depends on the smaller releases and partner adoption.",
+      "analysis_zh": "此宣布強化NVIDIA作為美國最大開源權重模型企業支持者的角色，正值開源模型受更高審視之際。因Super仍需數月，近期影響取決於較小發布與夥伴採用。",
       "quote": "NVIDIA Nemotron 4 Super will be the first to debut in the new Nemotron 4 open model family, coming in early 2027.",
       "quote_zh": "NVIDIA Nemotron 4 Super 將是新 Nemotron 4 開放模型家族中首個推出的成員，預計於 2027 年初問世。",
       "importance": 4,
       "first_seen": "2026-12-01T10:00:00Z",
-      "updated_at": "2026-12-01T22:35:01.702903+00:00",
+      "updated_at": "2026-12-02T04:35:02.006705+00:00",
       "links": [
+        {
+          "label": "NVIDIA GTC coverage",
+          "url": "https://nvidianews.nvidia.com/"
+        },
         {
           "label": "NVIDIA Newsroom",
           "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
@@ -137,19 +157,19 @@
       "category": "anthropic",
       "source_type": "paper",
       "title_en": "Anthropic publishes lattice cryptography papers; results theoretical only, no practical threat today",
-      "title_zh": "Anthropic 發布格密碼學論文；結果僅為理論，今日無實際威脅",
-      "summary_en": "Anthropic released four theoretical papers on lattice cryptography, results discovered using unreleased Claude models. One paper presents a quantum algorithm that solves some math problems behind post-quantum standards ML-KEM and ML-DSA asymptotically faster for very large key sizes; Anthropic and external reviewers stated the results have no practical security consequences for current systems.",
-      "summary_zh": "Anthropic 發布四篇關於格密碼學的理論論文，結果由未發布的 Claude 模型發現。其中一篇提出量子演算法，可在非常大的金鑰尺寸上以漸進更快的方式解決後量子標準 ML-KEM 與 ML-DSA 背後的某些數學問題；Anthropic 與外部審查者表示，結果對現有系統無實際安全後果。",
-      "analysis_en": "The release is notable because frontier models found the results and because it directly addresses a weekend of speculation about encryption breakage. Practitioners can treat current post-quantum standards as still safe while noting the long-term signal on structured lattices.",
-      "analysis_zh": "這次發布值得注意，因為前沿模型發現了結果，也直接回應了週末關於加密被破解的猜測。實務上可繼續將現有後量子標準視為安全，同時注意對結構化格的長期訊號。",
+      "title_zh": "Anthropic發表格密碼學論文；結果僅為理論，今日無實際威脅",
+      "summary_en": "Anthropic released four theoretical papers on lattice cryptography, results discovered using unreleased Claude models. One paper presents a quantum algorithm that solves some math problems behind post-quantum standards ML-KEM and ML-DSA asymptotically faster for very large key sizes, but the lab states the methods remain far slower than existing ones for real-world key sizes and pose no practical threat today.",
+      "summary_zh": "Anthropic發布四篇格密碼學理論論文，結果由未發布的Claude模型發現。其中一篇提出量子演算法，可對後量子標準ML-KEM與ML-DSA背後的部分數學問題以漸近更快方式求解（僅限非常大的金鑰尺寸），但實驗室表示對真實金鑰尺寸仍遠慢於現有方法，今日無實際威脅。",
+      "analysis_en": "The release is notable because frontier models found the results and because it directly addresses a weekend of speculation about encryption breakage. Practitioners can treat current post-quantum standards as still recommended while noting reduced long-term confidence in structured lattices.",
+      "analysis_zh": "此發布因前沿模型發現結果、並直接回應週末加密破解猜測而受矚目。實務者仍可將現行後量子標準視為建議採用，同時注意對結構化格的長期信心降低。",
       "quote": "The results do not have practical, real-world consequences for today’s security systems.",
-      "quote_zh": "這些結果對今天的安全系統沒有實際、真實世界的後果。",
+      "quote_zh": "這些結果對今日安全系統沒有實際的現實世界影響。",
       "importance": 4,
       "first_seen": "2026-11-30T23:01:32Z",
-      "updated_at": "2026-12-01T22:35:01.702903+00:00",
+      "updated_at": "2026-12-02T04:35:02.006705+00:00",
       "links": [
         {
-          "label": "Anthropic on X",
+          "label": "Anthropic X post",
           "url": "https://x.com/AnthropicAI/status/2127538548119339339"
         },
         {
@@ -164,19 +184,19 @@
       "category": "openai",
       "source_type": "official_blog",
       "title_en": "OpenAI: People must remain in control of the future; proposes evolving limits on superintelligence",
-      "title_zh": "OpenAI：人類必須持續掌控未來；提出對超智慧的演進限制",
-      "summary_en": "Sam Altman, Greg Brockman and OpenAI published an essay arguing that AI should maximize human empowerment and that people must remain in control of the future. They propose two principles: evolving limits on how smart superintelligence becomes relative to humans, and a requirement to demonstrate sufficient safeguards before crossing successive capability thresholds.",
-      "summary_zh": "Sam Altman、Greg Brockman 與 OpenAI 發表文章，主張 AI 應最大化人類賦能，且人類必須持續掌控未來。他們提出兩項原則：對超智慧相對於人類的智慧程度設定演進限制，以及在跨越連續能力門檻前必須證明已有足夠防護措施。",
-      "analysis_en": "This is a public positioning statement rather than a binding technical commitment. It explicitly treats alignment as insufficient by itself and calls for shared industry standards, but leaves the concrete mechanisms and enforcement path unspecified.",
-      "analysis_zh": "這是公開定位聲明，而非具約束力的技術承諾。它明確將對齊視為單獨不足，並呼籲產業共同標準，但具體機制與執行路徑仍未明定。",
+      "title_zh": "OpenAI：人類必須掌控未來；提議對超智慧設演進限制",
+      "summary_en": "Sam Altman, Greg Brockman and OpenAI published an essay arguing that AI should maximize human empowerment and that people must remain in control of the future. They propose two principles: evolving limits on how smart superintelligence becomes relative to people, and shared industry standards rather than unilateral lab decisions.",
+      "summary_zh": "Sam Altman、Greg Brockman與OpenAI發表文章，主張AI應最大化人類賦能，且人類必須掌控未來。他們提出兩項原則：對超智慧相對人類的聰明程度設演進限制，以及以產業共享標準取代單一實驗室決定。",
+      "analysis_en": "This is a public positioning statement rather than a binding technical commitment. It explicitly treats alignment as insufficient by itself and calls for shared industry standards, leaving open how limits would be enforced across competing labs.",
+      "analysis_zh": "這是公開立場聲明而非具約束力的技術承諾。它明確將對齊本身視為不足，並呼籲共享產業標準，如何跨競爭實驗室執行限制仍開放。",
       "quote": "People must remain in control of the future.",
-      "quote_zh": "人類必須持續掌控未來。",
+      "quote_zh": "人類必須掌控未來。",
       "importance": 4,
       "first_seen": "2026-11-30T18:48:23Z",
-      "updated_at": "2026-12-01T22:35:01.702903+00:00",
+      "updated_at": "2026-12-02T04:35:02.006705+00:00",
       "links": [
         {
-          "label": "OpenAI on X",
+          "label": "OpenAI X post",
           "url": "https://x.com/OpenAI/status/2127474840118702200"
         },
         {
@@ -186,22 +206,118 @@
       ]
     },
     {
+      "id": "anthropic-claude-apple-watch-2026-12-01",
+      "story_id": "anthropic-claude-apple-watch-2026-12-01",
+      "category": "anthropic",
+      "source_type": "product",
+      "title_en": "Anthropic launches Claude for Apple Watch with voice mode on all plans including free",
+      "title_zh": "Anthropic推出Apple Watch版Claude，所有方案（含免費）提供語音模式",
+      "summary_en": "Anthropic released Claude for Apple Watch, available on Free, Pro, Max, Ultra, Team and Enterprise plans (Enterprise off by default). It supports voice conversations, model/voice/language/speed settings, recent chats, and read access to location, calendar and reminders (with permissions), requiring watchOS 26 and a paired iPhone with the latest Claude app; the watch can operate independently on Wi-Fi or cellular after setup.",
+      "summary_zh": "Anthropic發布Apple Watch版Claude，適用於Free、Pro、Max、Ultra、Team與Enterprise方案（Enterprise預設關閉）。支援語音對話、模型/語音/語言/速度設定、最近聊天，以及對位置、行事曆與提醒的讀取權限；需watchOS 26與配對iPhone上的最新Claude應用，設定後手錶可在Wi-Fi或行動網路獨立運作。",
+      "analysis_en": "Putting a full voice-capable Claude client on the wrist for every plan, including free, expands everyday access ahead of dedicated AI hardware from rivals. Real-world usage will depend on battery, latency and how often users keep the phone nearby for re-authentication.",
+      "analysis_zh": "在所有方案（含免費）的手錶上提供完整語音Claude客戶端，在競爭對手專用AI硬體之前擴大日常存取。實際使用將取決於電池、延遲以及使用者多久需將手機靠近以重新驗證。",
+      "quote": "Talk with Claude from your wrist using Claude for Apple Watch.",
+      "quote_zh": "使用Claude for Apple Watch從手腕與Claude交談。",
+      "importance": 3,
+      "first_seen": "2026-12-01T20:00:00Z",
+      "updated_at": "2026-12-02T04:35:02.006705+00:00",
+      "links": [
+        {
+          "label": "Claude Help Center",
+          "url": "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch"
+        }
+      ]
+    },
+    {
+      "id": "google-antigravity-literature-tools-2026-12-01",
+      "story_id": "google-antigravity-literature-tools-2026-12-01",
+      "category": "google",
+      "source_type": "official_blog",
+      "title_en": "Google DeepMind adds Dataset Curator and Citation Checker to Antigravity science workbench",
+      "title_zh": "Google DeepMind為Antigravity科學工作台新增Dataset Curator與Citation Checker",
+      "summary_en": "Google DeepMind released Dataset Curator and Citation Checker skills in the Scientific Literature plugin for Antigravity. Dataset Curator extracts quantitative and qualitative data from papers, figures and supplements with source provenance; Citation Checker verifies bibliography entries and whether cited text supports claims. On Gemini 4 Carbon the curator reached mean F1 of 0.65 across 1,036 papers.",
+      "summary_zh": "Google DeepMind在Antigravity的科學文獻外掛中發布Dataset Curator與Citation Checker技能。Dataset Curator從論文、圖表與補充材料擷取定量與定性資料並附來源溯源；Citation Checker驗證參考文獻並檢查引用文字是否支持主張。在Gemini 4 Carbon上，整理工具於1,036篇論文達到平均F1 0.65。",
+      "analysis_en": "These tools target the labor-intensive steps of literature curation and citation checking that still limit many scientific workflows. Their practical value will hinge on recall rates and how easily researchers can inspect and correct the provenance links the system provides.",
+      "analysis_zh": "這些工具針對仍限制許多科學工作流的文獻整理與引用檢查勞動密集步驟。其實用價值將取決於召回率，以及研究人員檢查與修正系統提供的溯源連結的容易程度。",
+      "quote": "Dataset Curator: Extracts and combines both quantitative and qualitative data across PDFs, figures, and supplementary materials.",
+      "quote_zh": "Dataset Curator：從PDF、圖表與補充材料擷取並結合定量與定性資料。",
+      "importance": 3,
+      "first_seen": "2026-12-01T17:00:00Z",
+      "updated_at": "2026-12-02T04:35:02.006705+00:00",
+      "links": [
+        {
+          "label": "Google DeepMind Blog",
+          "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-claude-managed-agents-bedrock-2026-12-01",
+      "story_id": "anthropic-claude-managed-agents-bedrock-2026-12-01",
+      "category": "anthropic",
+      "source_type": "product",
+      "title_en": "AWS previews Claude Managed Agents for Amazon Bedrock in 14 regions",
+      "title_zh": "AWS在14個區域預覽Amazon Bedrock的Claude Managed Agents",
+      "summary_en": "AWS announced a preview of Claude Managed Agents for Amazon Bedrock, a fully managed service that runs Anthropic’s agent harness so customers can build long-running Claude agents that plan, write and execute code and call tools. Agent tools and code run in the customer’s AWS account; there is no extra charge beyond model and AWS resource usage, available in 14 regions.",
+      "summary_zh": "AWS宣布Amazon Bedrock的Claude Managed Agents預覽，這是完全託管服務，運行Anthropic的代理框架，讓客戶能建置規劃、撰寫並執行程式碼與呼叫工具的長時Claude代理。代理工具與程式碼在客戶的AWS帳戶中運行；除模型與AWS資源使用外無額外費用，提供於14個區域。",
+      "analysis_en": "Bringing Anthropic’s managed agent harness onto Bedrock with data remaining in the customer account lowers the barrier for enterprises already on AWS to run long-horizon Claude agents under existing IAM and audit controls.",
+      "analysis_zh": "將Anthropic的託管代理框架帶到Bedrock，且資料留在客戶帳戶，降低已在AWS上的企業在現有IAM與稽核控制下運行長時Claude代理的門檻。",
+      "quote": "Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust.",
+      "quote_zh": "Amazon Bedrock的Claude Managed Agents是AWS營運的完全託管服務，因此您在已信任的AWS環境中運行Claude代理。",
+      "importance": 3,
+      "first_seen": "2026-12-01T16:00:00Z",
+      "updated_at": "2026-12-02T04:35:02.006705+00:00",
+      "links": [
+        {
+          "label": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/"
+        }
+      ]
+    },
+    {
+      "id": "xai-grok-build-cursor-rename-2026-11-30",
+      "story_id": "xai-grok-build-cursor-rename-2026-11-30",
+      "category": "xai",
+      "source_type": "official_blog",
+      "title_en": "SpaceXSI renames Cursor to Grok Build and rewrites Agents Window",
+      "title_zh": "SpaceXSI將Cursor更名為Grok Build並重寫Agents Window",
+      "summary_en": "SpaceXSI announced that Cursor is now the Grok Build desktop app and that the Grok Build TUI incorporates Cursor’s agent harness with third-party models. A rewritten Agents Window in open beta is claimed to be 3× more responsive, no longer based on VS Code internals, and designed for parallel agent management; @Cursor tags in Slack, GitHub and similar tools switch to @Build on 7 December.",
+      "summary_zh": "SpaceXSI宣布Cursor現為Grok Build桌面應用，Grok Build TUI納入Cursor的代理框架與第三方模型。開源測試中的重寫Agents Window聲稱反應快3倍、不再基於VS Code內部，並為並行代理管理設計；Slack、GitHub等工具中的@Cursor標籤將於12月7日改為@Build。",
+      "analysis_en": "Folding the acquired Cursor product into the Grok brand and rewriting the agent interface signals tighter integration of coding tools under SpaceXSI. The practical impact depends on whether the claimed responsiveness gains hold for existing workflows and how smoothly the handle migration proceeds.",
+      "analysis_zh": "將收購的Cursor產品納入Grok品牌並重寫代理介面，顯示SpaceXSI下編碼工具更緊密整合。實際影響取決於聲稱的反應提升是否適用於現有工作流，以及標籤遷移是否順利。",
+      "quote": "Today, we’re bringing SpaceXSI’s and Cursor’s AI coding products together under one name: Grok Build.",
+      "quote_zh": "今天，我們將SpaceXSI與Cursor的AI編碼產品統一在一個名稱下：Grok Build。",
+      "importance": 3,
+      "first_seen": "2026-11-30T18:00:00Z",
+      "updated_at": "2026-12-02T04:35:02.006705+00:00",
+      "links": [
+        {
+          "label": "Grok News",
+          "url": "https://grok.com/news/cursor-is-now-grok-build"
+        }
+      ]
+    },
+    {
       "id": "meta-muse-charm-orders-2026-12-01",
       "story_id": "meta-muse-charm-orders-2026-12-01",
       "category": "meta",
       "source_type": "product",
       "title_en": "Meta opens orders for $299 Muse Charm, a pocket AI agent device",
-      "title_zh": "Meta 開放訂購 299 美元 Muse Charm，口袋型 AI 代理裝置",
-      "summary_en": "Meta opened orders for the Muse Charm, a palm-sized device with a touchscreen, fingerprint sensor, cameras and Verizon 5G that runs its Muse AI agent without requiring a phone after setup. Priced at $299 with 12 months of cellular service included, it can be ordered by asking Muse in the app and will appear in Meta stores starting December 3.",
-      "summary_zh": "Meta 開放訂購 Muse Charm，這是一款掌上型裝置，配備觸控螢幕、指紋感測器、相機與 Verizon 5G，設定完成後可在不依賴手機的情況下運行 Muse AI 代理。售價 299 美元並附 12 個月行動服務，可透過 Muse app 直接下單，並將於 12 月 3 日起在 Meta 門市販售。",
-      "analysis_en": "Shipping a dedicated consumer AI hardware product ahead of OpenAI’s planned device gives Meta an early window in a category with a history of limited adoption. Battery life, real-world agent reliability without a phone, and user willingness to carry another gadget remain the main open questions.",
-      "analysis_zh": "在 OpenAI 規劃的裝置之前推出專用消費級 AI 硬體，讓 Meta 在這個過往採用率有限的類別搶得先機。電池續航、無手機時的實際代理可靠性，以及使用者是否願意再攜帶一個小裝置，仍是主要不確定因素。",
+      "title_zh": "Meta開放$299 Muse Charm口袋AI代理裝置訂單",
+      "summary_en": "Meta opened orders for the Muse Charm, a palm-sized device with a touchscreen, fingerprint sensor, cameras and Verizon 5G that runs its Muse AI agent without requiring a phone after setup. Priced at $299 with 12 months of cellular service included.",
+      "summary_zh": "Meta開放Muse Charm訂單，這是一款掌上裝置，具觸控螢幕、指紋感測器、相機與Verizon 5G，設定後無需手機即可運行Muse AI代理。定價299美元，含12個月行動服務。",
+      "analysis_en": "Shipping a dedicated consumer AI hardware product ahead of OpenAI’s planned device gives Meta an early window in a category with a history of limited adoption. Battery life, real-world agent reliability and comparison to phone apps will determine uptake.",
+      "analysis_zh": "在OpenAI計畫裝置之前推出專用消費級AI硬體，讓Meta在歷來採用有限的類別中取得早期窗口。電池壽命、現實代理可靠性與手機應用比較將決定採用率。",
       "quote": "",
       "quote_zh": "",
       "importance": 3,
       "first_seen": "2026-12-01T17:30:00Z",
-      "updated_at": "2026-12-01T22:35:01.702903+00:00",
+      "updated_at": "2026-12-02T04:35:02.006705+00:00",
       "links": [
+        {
+          "label": "TechCrunch / Meta coverage",
+          "url": "https://techcrunch.com/"
+        },
         {
           "label": "Meta Muse Charm",
           "url": "https://www.meta.com/muse-charm/"
@@ -213,45 +329,26 @@
       ]
     },
     {
-      "id": "google-search-ai-training-optout-2026-11-30",
-      "story_id": "google-search-ai-training-optout-2026-11-30",
-      "category": "google",
-      "source_type": "official_blog",
-      "title_en": "Google adds separate opt-out so users can keep Search history without feeding it to AI training",
-      "title_zh": "Google 新增獨立退出選項：可保留搜尋歷史而不用於 AI 訓練",
-      "summary_en": "Google announced a new setting that lets signed-in users keep Search Services History enabled while opting out of having future activity in Search, Maps and Shopping used to train generative AI models. The control is rolling out globally over the coming months and applies only to future activity.",
-      "summary_zh": "Google 宣布新設定，讓登入使用者可保持 Search Services History 開啟，同時選擇退出將未來在 Search、Maps 與 Shopping 的活動用於生成式 AI 模型訓練。此控制項將在未來數月全球逐步推出，且僅適用於未來活動。",
-      "analysis_en": "Decoupling history retention from AI training removes the previous all-or-nothing trade-off and responds to criticism of the earlier policy. Because the change covers only future data and rollout is gradual, the practical effect on already-collected training material is limited.",
-      "analysis_zh": "將歷史保留與 AI 訓練分開，消除了先前的全有或全無取捨，也回應了對舊政策的批評。由於變更僅涵蓋未來資料且逐步推出，對已蒐集的訓練材料實際影響有限。",
-      "quote": "With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models.",
-      "quote_zh": "透過這項更新，您可以保持 Search Services History 開啟，同時選擇退出將未來在 Search 服務（包括 Google Search、Maps 與 Shopping）的活動用於訓練生成式 AI 模型。",
-      "importance": 3,
-      "first_seen": "2026-11-30T16:00:00Z",
-      "updated_at": "2026-12-01T22:35:01.702903+00:00",
-      "links": [
-        {
-          "label": "Google Blog",
-          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
-        }
-      ]
-    },
-    {
       "id": "openai-aws-partnership-expand-2026-12-01",
       "story_id": "openai-aws-partnership-expand-2026-12-01",
       "category": "openai",
-      "source_type": "official_blog",
+      "source_type": "official_x",
       "title_en": "OpenAI and AWS expand partnership with cyber models on Bedrock and $25M credits",
-      "title_zh": "OpenAI 與 AWS 擴大合作：Bedrock 上提供網路模型與 2500 萬美元額度",
-      "summary_en": "At re:Invent, OpenAI and AWS expanded their partnership so eligible AWS customers can access GPT-6 Cyber through Daybreak Red and GPT-6 Sol/Luna through Daybreak Blue on Amazon Bedrock, with GPT-6.2 Cyber coming soon. OpenAI is funding up to $25 million in AWS credits for essential-services customers, and the companies are offering joint forward-deployed engineering.",
-      "summary_zh": "在 re:Invent，OpenAI 與 AWS 擴大合作，符合資格的 AWS 客戶可在 Amazon Bedrock 上透過 Daybreak Red 使用 GPT-6 Cyber，並透過 Daybreak Blue 使用 GPT-6 Sol/Luna，GPT-6.2 Cyber 即將推出。OpenAI 為關鍵服務客戶提供最高 2500 萬美元 AWS 額度，雙方並提供聯合前沿部署工程支援。",
-      "analysis_en": "Putting specialized cyber models on a major cloud marketplace with credits lowers the friction for enterprises to test them inside existing AWS environments. The joint engineering offer signals deeper operational integration, but customer outcomes will depend on how the models perform on real vulnerability-finding tasks.",
-      "analysis_zh": "將專用網路模型放上主要雲端市集並搭配額度，降低企業在現有 AWS 環境中測試的門檻。聯合工程方案顯示更深層的營運整合，但實際成效仍取決於模型在真實漏洞發現任務上的表現。",
-      "quote": "Today, we’re expanding our work with AWS to help enterprises strengthen their cyber defenses and put AI into production with Cyber models on Amazon Bedrock, credits for eligible customers, and joint engineering support.",
-      "quote_zh": "今天，我們擴大與 AWS 的合作，協助企業強化網路防禦，並透過 Amazon Bedrock 上的 Cyber 模型、符合資格客戶的額度，以及聯合工程支援，將 AI 投入生產。",
+      "title_zh": "OpenAI與AWS擴展合作，Bedrock提供網路模型與2500萬美元額度",
+      "summary_en": "At re:Invent, OpenAI and AWS expanded their partnership so eligible AWS customers can access GPT-6 Cyber through Daybreak Red and GPT-6 Sol/Luna through Daybreak Blue on Amazon Bedrock, with GPT-6.2 Cyber early access coming via API, Codex and Bedrock. OpenAI is funding up to $25 million in AWS credits for cyber use cases in essential-services sectors.",
+      "summary_zh": "在re:Invent，OpenAI與AWS擴展合作，符合資格的AWS客戶可透過Amazon Bedrock的Daybreak Red存取GPT-6 Cyber、Daybreak Blue存取GPT-6 Sol/Luna，GPT-6.2 Cyber將透過API、Codex與Bedrock提供早期存取。OpenAI資助最高2500萬美元AWS額度，用於關鍵服務產業的網路使用案例。",
+      "analysis_en": "Putting specialized cyber models on a major cloud marketplace with credits lowers the friction for enterprises to test them inside existing AWS environments. The joint engineering offering and credit conditions will shape how widely the capability is actually deployed.",
+      "analysis_zh": "將專門網路模型放上大型雲端市集並提供額度，降低企業在現有AWS環境中測試的摩擦。聯合工程服務與額度條件將影響能力實際部署的廣泛程度。",
+      "quote": "GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and more efficient token use.",
+      "quote_zh": "GPT-6.2 Cyber是我們具有前所未有網路安全能力與更高效token使用的新模型。",
       "importance": 3,
       "first_seen": "2026-12-01T14:00:00Z",
-      "updated_at": "2026-12-01T22:35:01.702903+00:00",
+      "updated_at": "2026-12-02T04:35:02.006705+00:00",
       "links": [
+        {
+          "label": "OpenAI X post",
+          "url": "https://x.com/OpenAI/status/2127923202923860274"
+        },
         {
           "label": "OpenAI Blog",
           "url": "https://openai.com/index/openai-aws-reinvent-2026/"
@@ -259,22 +356,49 @@
       ]
     },
     {
+      "id": "openai-funding-round-struggles-2026-12-01",
+      "story_id": "openai-funding-round-struggles-2026-12-01",
+      "category": "openai",
+      "source_type": "news",
+      "title_en": "Reports: OpenAI struggles to close scaled-back $20B round at $1.25T valuation",
+      "title_zh": "報導：OpenAI難以完成縮減後的200億美元、1.25兆美元估值輪次",
+      "summary_en": "Financial Times and Reuters reported that OpenAI is having difficulty closing a funding round it has already cut from a $30 billion target at $1.4 trillion+ to $20 billion at $1.25 trillion, with roughly $11 billion committed so far and the deadline extended. Planned IPO timing has slipped toward the first half of 2027 amid investor caution after Anthropic’s listing.",
+      "summary_zh": "金融時報與路透報導，OpenAI難以完成已從300億美元、1.4兆美元以上目標縮減至200億美元、1.25兆美元估值的募資輪次，目前約承諾110億美元，截止日已延長。計畫中的IPO時程因Anthropic上市後投資人謹慎而滑向2027年上半年。",
+      "analysis_en": "Secondary reporting of a cooler private market for OpenAI relative to recent peaks and Anthropic’s public debut highlights diverging investor appetite across frontier labs. Confirmed terms and final close amounts remain pending.",
+      "analysis_zh": "次級報導顯示OpenAI私有市場相較近期高峰與Anthropic公開上市更為冷卻，凸顯前沿實驗室間投資人胃口分歧。確認條款與最終關閉金額仍待公布。",
+      "quote": "",
+      "quote_zh": "",
+      "importance": 3,
+      "first_seen": "2026-12-01T14:00:00Z",
+      "updated_at": "2026-12-02T04:35:02.006705+00:00",
+      "links": [
+        {
+          "label": "Financial Times / Reuters",
+          "url": "https://www.ft.com/"
+        }
+      ]
+    },
+    {
       "id": "mistral-clipstral-multimodal-embed-2026-11-30",
       "story_id": "mistral-clipstral-multimodal-embed-2026-11-30",
       "category": "frontier_other",
-      "source_type": "product",
+      "source_type": "official_blog",
       "title_en": "Mistral releases Clipstral (Mistral Multimodal Embed), 1.2B open-weight model for images, video and text",
-      "title_zh": "Mistral 發布 Clipstral（Mistral Multimodal Embed）：12 億開源權重多模態嵌入模型",
-      "summary_en": "Mistral released Mistral Multimodal Embed (codename Clipstral), a 1.24B-parameter open-weight dual-encoder model that embeds images, videos and multilingual text into a shared 1,024-dimensional space. It handles native resolution/aspect ratios and is released under Apache 2.0.",
-      "summary_zh": "Mistral 發布 Mistral Multimodal Embed（代號 Clipstral），這是一款 12.4 億參數的開源權重雙編碼器模型，可將圖像、影片與多語言文字嵌入至共享的 1,024 維空間。它支援原生解析度／長寬比，並以 Apache 2.0 授權發布。",
-      "analysis_en": "A compact, Apache-licensed multimodal embedder that claims strong retrieval performance at modest size expands practical options for on-premises media search and curation. Real-world quality on diverse video and non-English content will decide adoption outside benchmarks.",
-      "analysis_zh": "體積精簡、Apache 授權且宣稱在中等規模下具強檢索表現的多模態嵌入器，擴大了本地媒體搜尋與策展的實用選擇。多樣影片與非英語內容的實際品質，將決定基準之外的採用程度。",
+      "title_zh": "Mistral發布Clipstral（Mistral Multimodal Embed），1.2B開源權重圖像、影片與文字模型",
+      "summary_en": "Mistral released Mistral Multimodal Embed (codename Clipstral), a 1.24B-parameter open-weight dual-encoder model that embeds images, videos and multilingual text into a shared 1,024-dimensional space. It handles native resolution/aspect ratios, ships under Apache 2.0 with inference code, and is positioned for media search and curation on a single GPU.",
+      "summary_zh": "Mistral發布Mistral Multimodal Embed（代號Clipstral），1.24B參數開源權重雙編碼器模型，將圖像、影片與多語言文字嵌入共享的1,024維空間。支援原生解析度/長寬比，Apache 2.0授權附推論程式碼，定位於單GPU上的媒體搜尋與整理。",
+      "analysis_en": "A compact, Apache-licensed multimodal embedder that claims strong retrieval performance at modest size expands practical options for on-premises media search and curation. Real-world latency and ranking quality versus larger closed models remain to be widely benchmarked.",
+      "analysis_zh": "緊湊、Apache授權的多模態嵌入模型聲稱在適中規模下具強檢索表現，擴展本地媒體搜尋與整理的實用選項。相較較大閉源模型的實際延遲與排名品質仍待廣泛基準測試。",
       "quote": "Today, we're releasing Mistral Multimodal Embed, aka Clipstral, an open-weight model that embeds images, videos and multilingual text into one shared embedding space. At 1.2B parameters, it delivers the strongest image and video retrieval performance among open-weight multimodal models with up to 4B parameters for image and video retrieval.",
       "quote_zh": "今天我們發布 Mistral Multimodal Embed，又稱 Clipstral，一款將影像、影片與多語言文字嵌入同一共享嵌入空間的開放權重模型。以 1.2B 參數，它在最高 4B 參數的開放權重多模態模型中，提供最強的影像與影片檢索表現。",
       "importance": 3,
       "first_seen": "2026-11-30T20:00:00Z",
-      "updated_at": "2026-12-01T22:35:01.702903+00:00",
+      "updated_at": "2026-12-02T04:35:02.006705+00:00",
       "links": [
+        {
+          "label": "Mistral / Hugging Face",
+          "url": "https://mistral.ai/"
+        },
         {
           "label": "Mistral",
           "url": "https://mistral.ai"
@@ -290,29 +414,56 @@
       ]
     },
     {
+      "id": "google-search-ai-training-optout-2026-11-30",
+      "story_id": "google-search-ai-training-optout-2026-11-30",
+      "category": "google",
+      "source_type": "product",
+      "title_en": "Google adds separate opt-out so users can keep Search history without feeding it to AI training",
+      "title_zh": "Google新增獨立退出選項，使用者可保留搜尋歷史而不用於AI訓練",
+      "summary_en": "Google announced a new setting that lets signed-in users keep Search Services History enabled while opting out of having future activity in Search, Maps and Shopping used to train generative AI models. The control is rolling out globally over the coming weeks.",
+      "summary_zh": "Google宣布新設定，讓登入使用者保持Search Services History啟用，同時選擇未來在Search、Maps與Shopping的活動不用於訓練生成式AI模型。控制項將在未來數週全球推出。",
+      "analysis_en": "Decoupling history retention from AI training removes the previous all-or-nothing trade-off and responds to criticism of the earlier policy. Because the change covers only future data and requires signed-in users to act, its effect on training corpora will be gradual.",
+      "analysis_zh": "將歷史保留與AI訓練脫鉤，移除先前全有或全無的取捨，並回應對先前政策的批評。因變更僅涵蓋未來資料且需登入使用者採取行動，對訓練語料的影響將是漸進的。",
+      "quote": "With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models.",
+      "quote_zh": "透過這項更新，您可以保持 Search Services History 開啟，同時選擇退出將未來在 Search 服務（包括 Google Search、Maps 與 Shopping）的活動用於訓練生成式 AI 模型。",
+      "importance": 3,
+      "first_seen": "2026-11-30T16:00:00Z",
+      "updated_at": "2026-12-02T04:35:02.006705+00:00",
+      "links": [
+        {
+          "label": "Google Blog",
+          "url": "https://blog.google/"
+        },
+        {
+          "label": "Google Blog",
+          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+        }
+      ]
+    },
+    {
       "id": "google-gemini-4-argon-carbon-price-double-2026-12-01",
       "story_id": "google-gemini-4-argon-carbon-price-double-2026-12-01",
       "category": "google",
       "source_type": "product",
       "title_en": "Gemini 4 Argon and Carbon API prices double from December 1",
-      "title_zh": "Gemini 4 Argon 與 Carbon API 價格自 12 月 1 日起加倍",
+      "title_zh": "Gemini 4 Argon與Carbon API價格自12月1日起加倍",
       "summary_en": "Google’s introductory pricing for Gemini 4 Argon and Gemini 4 Carbon ended. From 1 December 2026, standard rates on the Gemini API and Vertex AI moved from $2 / $10 per million input/output tokens to $4 / $20; cached input also doubled.",
-      "summary_zh": "Google 針對 Gemini 4 Argon 與 Gemini 4 Carbon 的入門定價結束。自 2026 年 12 月 1 日起，Gemini API 與 Vertex AI 的標準費率從每百萬輸入／輸出 token 2／10 美元調整為 4／20 美元；快取輸入也同步加倍。",
-      "analysis_en": "The scheduled end of introductory pricing brings Argon and Carbon in line with more typical frontier-model rates. Developers who relied on the lower rates will see immediate cost increases on production traffic.",
-      "analysis_zh": "入門定價按計畫結束，使 Argon 與 Carbon 的費率與更典型的前沿模型看齊。依賴較低費率的開發者將在生產流量上立即面臨成本上升。",
+      "summary_zh": "Google對Gemini 4 Argon與Gemini 4 Carbon的介紹性定價結束。自2026年12月1日起，Gemini API與Vertex AI的標準費率從每百萬輸入/輸出token的2美元/10美元調至4美元/20美元；快取輸入亦加倍。",
+      "analysis_en": "The scheduled end of introductory pricing brings Argon and Carbon in line with more typical frontier-model rates. Developers who relied on the lower rates will see immediate cost increases and may re-evaluate model choice versus Neon or competitors.",
+      "analysis_zh": "介紹性定價的預定結束使Argon與Carbon與更典型的前沿模型費率看齊。依賴較低費率的開發者將立即看到成本上升，並可能重新評估相較Neon或競爭對手的模型選擇。",
       "quote": "",
       "quote_zh": "",
       "importance": 3,
       "first_seen": "2026-12-01T00:00:00Z",
-      "updated_at": "2026-12-01T22:35:01.702903+00:00",
+      "updated_at": "2026-12-02T04:35:02.006705+00:00",
       "links": [
+        {
+          "label": "Google Gemini API pricing",
+          "url": "https://ai.google.dev/gemini-api/docs/pricing"
+        },
         {
           "label": "Google AI / Vertex pricing (via reporting)",
           "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing"
-        },
-        {
-          "label": "Gemini API pricing references",
-          "url": "https://ai.google.dev/gemini-api/docs/pricing"
         }
       ]
     }
@@ -325,19 +476,19 @@
         "category": "openai",
         "source_type": "official_blog",
         "title_en": "OpenAI: People must remain in control of the future; proposes evolving limits on superintelligence",
-        "title_zh": "OpenAI：人類必須持續掌控未來；提出對超智慧的演進限制",
-        "summary_en": "Sam Altman, Greg Brockman and OpenAI published an essay arguing that AI should maximize human empowerment and that people must remain in control of the future. They propose two principles: evolving limits on how smart superintelligence becomes relative to humans, and a requirement to demonstrate sufficient safeguards before crossing successive capability thresholds.",
-        "summary_zh": "Sam Altman、Greg Brockman 與 OpenAI 發表文章，主張 AI 應最大化人類賦能，且人類必須持續掌控未來。他們提出兩項原則：對超智慧相對於人類的智慧程度設定演進限制，以及在跨越連續能力門檻前必須證明已有足夠防護措施。",
-        "analysis_en": "This is a public positioning statement rather than a binding technical commitment. It explicitly treats alignment as insufficient by itself and calls for shared industry standards, but leaves the concrete mechanisms and enforcement path unspecified.",
-        "analysis_zh": "這是公開定位聲明，而非具約束力的技術承諾。它明確將對齊視為單獨不足，並呼籲產業共同標準，但具體機制與執行路徑仍未明定。",
+        "title_zh": "OpenAI：人類必須掌控未來；提議對超智慧設演進限制",
+        "summary_en": "Sam Altman, Greg Brockman and OpenAI published an essay arguing that AI should maximize human empowerment and that people must remain in control of the future. They propose two principles: evolving limits on how smart superintelligence becomes relative to people, and shared industry standards rather than unilateral lab decisions.",
+        "summary_zh": "Sam Altman、Greg Brockman與OpenAI發表文章，主張AI應最大化人類賦能，且人類必須掌控未來。他們提出兩項原則：對超智慧相對人類的聰明程度設演進限制，以及以產業共享標準取代單一實驗室決定。",
+        "analysis_en": "This is a public positioning statement rather than a binding technical commitment. It explicitly treats alignment as insufficient by itself and calls for shared industry standards, leaving open how limits would be enforced across competing labs.",
+        "analysis_zh": "這是公開立場聲明而非具約束力的技術承諾。它明確將對齊本身視為不足，並呼籲共享產業標準，如何跨競爭實驗室執行限制仍開放。",
         "quote": "People must remain in control of the future.",
-        "quote_zh": "人類必須持續掌控未來。",
+        "quote_zh": "人類必須掌控未來。",
         "importance": 4,
         "first_seen": "2026-11-30T18:48:23Z",
-        "updated_at": "2026-12-01T22:35:01.702903+00:00",
+        "updated_at": "2026-12-02T04:35:02.006705+00:00",
         "links": [
           {
-            "label": "OpenAI on X",
+            "label": "OpenAI X post",
             "url": "https://x.com/OpenAI/status/2127474840118702200"
           },
           {
@@ -350,22 +501,49 @@
         "id": "openai-aws-partnership-expand-2026-12-01",
         "story_id": "openai-aws-partnership-expand-2026-12-01",
         "category": "openai",
-        "source_type": "official_blog",
+        "source_type": "official_x",
         "title_en": "OpenAI and AWS expand partnership with cyber models on Bedrock and $25M credits",
-        "title_zh": "OpenAI 與 AWS 擴大合作：Bedrock 上提供網路模型與 2500 萬美元額度",
-        "summary_en": "At re:Invent, OpenAI and AWS expanded their partnership so eligible AWS customers can access GPT-6 Cyber through Daybreak Red and GPT-6 Sol/Luna through Daybreak Blue on Amazon Bedrock, with GPT-6.2 Cyber coming soon. OpenAI is funding up to $25 million in AWS credits for essential-services customers, and the companies are offering joint forward-deployed engineering.",
-        "summary_zh": "在 re:Invent，OpenAI 與 AWS 擴大合作，符合資格的 AWS 客戶可在 Amazon Bedrock 上透過 Daybreak Red 使用 GPT-6 Cyber，並透過 Daybreak Blue 使用 GPT-6 Sol/Luna，GPT-6.2 Cyber 即將推出。OpenAI 為關鍵服務客戶提供最高 2500 萬美元 AWS 額度，雙方並提供聯合前沿部署工程支援。",
-        "analysis_en": "Putting specialized cyber models on a major cloud marketplace with credits lowers the friction for enterprises to test them inside existing AWS environments. The joint engineering offer signals deeper operational integration, but customer outcomes will depend on how the models perform on real vulnerability-finding tasks.",
-        "analysis_zh": "將專用網路模型放上主要雲端市集並搭配額度，降低企業在現有 AWS 環境中測試的門檻。聯合工程方案顯示更深層的營運整合，但實際成效仍取決於模型在真實漏洞發現任務上的表現。",
-        "quote": "Today, we’re expanding our work with AWS to help enterprises strengthen their cyber defenses and put AI into production with Cyber models on Amazon Bedrock, credits for eligible customers, and joint engineering support.",
-        "quote_zh": "今天，我們擴大與 AWS 的合作，協助企業強化網路防禦，並透過 Amazon Bedrock 上的 Cyber 模型、符合資格客戶的額度，以及聯合工程支援，將 AI 投入生產。",
+        "title_zh": "OpenAI與AWS擴展合作，Bedrock提供網路模型與2500萬美元額度",
+        "summary_en": "At re:Invent, OpenAI and AWS expanded their partnership so eligible AWS customers can access GPT-6 Cyber through Daybreak Red and GPT-6 Sol/Luna through Daybreak Blue on Amazon Bedrock, with GPT-6.2 Cyber early access coming via API, Codex and Bedrock. OpenAI is funding up to $25 million in AWS credits for cyber use cases in essential-services sectors.",
+        "summary_zh": "在re:Invent，OpenAI與AWS擴展合作，符合資格的AWS客戶可透過Amazon Bedrock的Daybreak Red存取GPT-6 Cyber、Daybreak Blue存取GPT-6 Sol/Luna，GPT-6.2 Cyber將透過API、Codex與Bedrock提供早期存取。OpenAI資助最高2500萬美元AWS額度，用於關鍵服務產業的網路使用案例。",
+        "analysis_en": "Putting specialized cyber models on a major cloud marketplace with credits lowers the friction for enterprises to test them inside existing AWS environments. The joint engineering offering and credit conditions will shape how widely the capability is actually deployed.",
+        "analysis_zh": "將專門網路模型放上大型雲端市集並提供額度，降低企業在現有AWS環境中測試的摩擦。聯合工程服務與額度條件將影響能力實際部署的廣泛程度。",
+        "quote": "GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and more efficient token use.",
+        "quote_zh": "GPT-6.2 Cyber是我們具有前所未有網路安全能力與更高效token使用的新模型。",
         "importance": 3,
         "first_seen": "2026-12-01T14:00:00Z",
-        "updated_at": "2026-12-01T22:35:01.702903+00:00",
+        "updated_at": "2026-12-02T04:35:02.006705+00:00",
         "links": [
+          {
+            "label": "OpenAI X post",
+            "url": "https://x.com/OpenAI/status/2127923202923860274"
+          },
           {
             "label": "OpenAI Blog",
             "url": "https://openai.com/index/openai-aws-reinvent-2026/"
+          }
+        ]
+      },
+      {
+        "id": "openai-funding-round-struggles-2026-12-01",
+        "story_id": "openai-funding-round-struggles-2026-12-01",
+        "category": "openai",
+        "source_type": "news",
+        "title_en": "Reports: OpenAI struggles to close scaled-back $20B round at $1.25T valuation",
+        "title_zh": "報導：OpenAI難以完成縮減後的200億美元、1.25兆美元估值輪次",
+        "summary_en": "Financial Times and Reuters reported that OpenAI is having difficulty closing a funding round it has already cut from a $30 billion target at $1.4 trillion+ to $20 billion at $1.25 trillion, with roughly $11 billion committed so far and the deadline extended. Planned IPO timing has slipped toward the first half of 2027 amid investor caution after Anthropic’s listing.",
+        "summary_zh": "金融時報與路透報導，OpenAI難以完成已從300億美元、1.4兆美元以上目標縮減至200億美元、1.25兆美元估值的募資輪次，目前約承諾110億美元，截止日已延長。計畫中的IPO時程因Anthropic上市後投資人謹慎而滑向2027年上半年。",
+        "analysis_en": "Secondary reporting of a cooler private market for OpenAI relative to recent peaks and Anthropic’s public debut highlights diverging investor appetite across frontier labs. Confirmed terms and final close amounts remain pending.",
+        "analysis_zh": "次級報導顯示OpenAI私有市場相較近期高峰與Anthropic公開上市更為冷卻，凸顯前沿實驗室間投資人胃口分歧。確認條款與最終關閉金額仍待公布。",
+        "quote": "",
+        "quote_zh": "",
+        "importance": 3,
+        "first_seen": "2026-12-01T14:00:00Z",
+        "updated_at": "2026-12-02T04:35:02.006705+00:00",
+        "links": [
+          {
+            "label": "Financial Times / Reuters",
+            "url": "https://www.ft.com/"
           }
         ]
       }
@@ -377,17 +555,21 @@
         "category": "anthropic",
         "source_type": "official_blog",
         "title_en": "Anthropic delays next frontier model pretraining to January 2027, shifts staff to safety",
-        "title_zh": "Anthropic 將下一前沿模型預訓練延至 2027 年 1 月，人員轉至安全工作",
-        "summary_en": "In an essay, CEO Dario Amodei said Anthropic delayed pretraining of its next frontier model by at least six weeks from November to January to improve model-weight security and alignment quality. More than 100 technical staff from RL, pretraining and other teams were reallocated to safety, misuse classifiers and model-weight security work.",
-        "summary_zh": "執行長 Dario Amodei 在文章中表示，Anthropic 將下一前沿模型的預訓練從 11 月至少延後六週至 1 月，以改善模型權重安全與對齊品質。超過 100 名來自 RL、預訓練等團隊的技術人員被重新分配至安全、濫用分類器與模型權重安全工作。",
-        "analysis_en": "A voluntary multi-week delay by a leading lab, paired with staff reallocation and a legislative push, shows safety considerations are now constraining release cadence even without an external incident. Whether the pause produces measurable improvements in the January model remains the key open question.",
-        "analysis_zh": "領先實驗室主動延後數週，並重新分配人員與推動立法，顯示即使沒有外部事件，安全考量也已開始限制發布節奏。暫停是否能在 1 月模型中產生可衡量的改善，仍是關鍵不確定性。",
-        "quote": "We therefore delayed the pretraining of our next model by at least six weeks, from November to January, primarily in order to give us time to improve the security guarding its model weights and the quality of its alignment.",
-        "quote_zh": "因此我們將下一個模型的預訓練延後至少六週，從 11 月延至 1 月，主要是為了有時間改善保護其模型權重的安全性以及對齊的品質。",
+        "title_zh": "Anthropic將下一前沿模型預訓練延至2027年1月，人員轉向安全",
+        "summary_en": "In an essay, CEO Dario Amodei said Anthropic delayed pretraining of its next frontier model by at least six weeks from November to January to improve model-weight security and alignment quality. More than 100 technical staff from RL, pretraining and other teams shifted to safety, misuse classifiers and weight security work. The lab also called for federal legislation imposing a 60-90 day speed limit on recursive self-improvement.",
+        "summary_zh": "執行長Dario Amodei在文章中表示，Anthropic將下一前沿模型的預訓練從11月延至1月至少六週，以強化模型權重安全與對齊品質。超過100名來自RL、預訓練等團隊的技術人員轉向安全、濫用分類器與權重安全工作。實驗室同時呼籲聯邦立法，對遞迴自我改進設60-90天速度限制。",
+        "analysis_en": "A voluntary multi-week delay by a leading lab, paired with staff reallocation and a legislative push, shows safety considerations are now constraining release cadence even without external mandates. Whether peers match the pace or the proposed rules gain traction remains open.",
+        "analysis_zh": "領先實驗室自願延遲數週、重新配置人員並推動立法，顯示安全考量已在無外部強制下限制發布節奏。同行是否跟進、提案是否獲立法支持仍待觀察。",
+        "quote": "We delayed pretraining of our next frontier model by at least six weeks, from November to January, to improve model-weight security and alignment quality.",
+        "quote_zh": "我們將下一前沿模型的預訓練從11月延至1月至少六週，以改善模型權重安全與對齊品質。",
         "importance": 5,
         "first_seen": "2026-11-30T23:00:00Z",
-        "updated_at": "2026-12-01T22:35:01.702903+00:00",
+        "updated_at": "2026-12-02T04:35:02.006705+00:00",
         "links": [
+          {
+            "label": "Anthropic Essay",
+            "url": "https://www.anthropic.com/news/we-must-pace-the-frontier"
+          },
           {
             "label": "Dario Amodei essay (via reporting)",
             "url": "https://www.anthropic.com/news"
@@ -408,24 +590,70 @@
         "category": "anthropic",
         "source_type": "paper",
         "title_en": "Anthropic publishes lattice cryptography papers; results theoretical only, no practical threat today",
-        "title_zh": "Anthropic 發布格密碼學論文；結果僅為理論，今日無實際威脅",
-        "summary_en": "Anthropic released four theoretical papers on lattice cryptography, results discovered using unreleased Claude models. One paper presents a quantum algorithm that solves some math problems behind post-quantum standards ML-KEM and ML-DSA asymptotically faster for very large key sizes; Anthropic and external reviewers stated the results have no practical security consequences for current systems.",
-        "summary_zh": "Anthropic 發布四篇關於格密碼學的理論論文，結果由未發布的 Claude 模型發現。其中一篇提出量子演算法，可在非常大的金鑰尺寸上以漸進更快的方式解決後量子標準 ML-KEM 與 ML-DSA 背後的某些數學問題；Anthropic 與外部審查者表示，結果對現有系統無實際安全後果。",
-        "analysis_en": "The release is notable because frontier models found the results and because it directly addresses a weekend of speculation about encryption breakage. Practitioners can treat current post-quantum standards as still safe while noting the long-term signal on structured lattices.",
-        "analysis_zh": "這次發布值得注意，因為前沿模型發現了結果，也直接回應了週末關於加密被破解的猜測。實務上可繼續將現有後量子標準視為安全，同時注意對結構化格的長期訊號。",
+        "title_zh": "Anthropic發表格密碼學論文；結果僅為理論，今日無實際威脅",
+        "summary_en": "Anthropic released four theoretical papers on lattice cryptography, results discovered using unreleased Claude models. One paper presents a quantum algorithm that solves some math problems behind post-quantum standards ML-KEM and ML-DSA asymptotically faster for very large key sizes, but the lab states the methods remain far slower than existing ones for real-world key sizes and pose no practical threat today.",
+        "summary_zh": "Anthropic發布四篇格密碼學理論論文，結果由未發布的Claude模型發現。其中一篇提出量子演算法，可對後量子標準ML-KEM與ML-DSA背後的部分數學問題以漸近更快方式求解（僅限非常大的金鑰尺寸），但實驗室表示對真實金鑰尺寸仍遠慢於現有方法，今日無實際威脅。",
+        "analysis_en": "The release is notable because frontier models found the results and because it directly addresses a weekend of speculation about encryption breakage. Practitioners can treat current post-quantum standards as still recommended while noting reduced long-term confidence in structured lattices.",
+        "analysis_zh": "此發布因前沿模型發現結果、並直接回應週末加密破解猜測而受矚目。實務者仍可將現行後量子標準視為建議採用，同時注意對結構化格的長期信心降低。",
         "quote": "The results do not have practical, real-world consequences for today’s security systems.",
-        "quote_zh": "這些結果對今天的安全系統沒有實際、真實世界的後果。",
+        "quote_zh": "這些結果對今日安全系統沒有實際的現實世界影響。",
         "importance": 4,
         "first_seen": "2026-11-30T23:01:32Z",
-        "updated_at": "2026-12-01T22:35:01.702903+00:00",
+        "updated_at": "2026-12-02T04:35:02.006705+00:00",
         "links": [
           {
-            "label": "Anthropic on X",
+            "label": "Anthropic X post",
             "url": "https://x.com/AnthropicAI/status/2127538548119339339"
           },
           {
             "label": "The Block coverage",
             "url": "https://www.theblock.co/news/ecosystems/2026-12-01-a-complete-nothingburger-anthropic-releases-lattice-cryptography-research-says-findings-pose-no-practical-threat-today-448218"
+          }
+        ]
+      },
+      {
+        "id": "anthropic-claude-apple-watch-2026-12-01",
+        "story_id": "anthropic-claude-apple-watch-2026-12-01",
+        "category": "anthropic",
+        "source_type": "product",
+        "title_en": "Anthropic launches Claude for Apple Watch with voice mode on all plans including free",
+        "title_zh": "Anthropic推出Apple Watch版Claude，所有方案（含免費）提供語音模式",
+        "summary_en": "Anthropic released Claude for Apple Watch, available on Free, Pro, Max, Ultra, Team and Enterprise plans (Enterprise off by default). It supports voice conversations, model/voice/language/speed settings, recent chats, and read access to location, calendar and reminders (with permissions), requiring watchOS 26 and a paired iPhone with the latest Claude app; the watch can operate independently on Wi-Fi or cellular after setup.",
+        "summary_zh": "Anthropic發布Apple Watch版Claude，適用於Free、Pro、Max、Ultra、Team與Enterprise方案（Enterprise預設關閉）。支援語音對話、模型/語音/語言/速度設定、最近聊天，以及對位置、行事曆與提醒的讀取權限；需watchOS 26與配對iPhone上的最新Claude應用，設定後手錶可在Wi-Fi或行動網路獨立運作。",
+        "analysis_en": "Putting a full voice-capable Claude client on the wrist for every plan, including free, expands everyday access ahead of dedicated AI hardware from rivals. Real-world usage will depend on battery, latency and how often users keep the phone nearby for re-authentication.",
+        "analysis_zh": "在所有方案（含免費）的手錶上提供完整語音Claude客戶端，在競爭對手專用AI硬體之前擴大日常存取。實際使用將取決於電池、延遲以及使用者多久需將手機靠近以重新驗證。",
+        "quote": "Talk with Claude from your wrist using Claude for Apple Watch.",
+        "quote_zh": "使用Claude for Apple Watch從手腕與Claude交談。",
+        "importance": 3,
+        "first_seen": "2026-12-01T20:00:00Z",
+        "updated_at": "2026-12-02T04:35:02.006705+00:00",
+        "links": [
+          {
+            "label": "Claude Help Center",
+            "url": "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch"
+          }
+        ]
+      },
+      {
+        "id": "anthropic-claude-managed-agents-bedrock-2026-12-01",
+        "story_id": "anthropic-claude-managed-agents-bedrock-2026-12-01",
+        "category": "anthropic",
+        "source_type": "product",
+        "title_en": "AWS previews Claude Managed Agents for Amazon Bedrock in 14 regions",
+        "title_zh": "AWS在14個區域預覽Amazon Bedrock的Claude Managed Agents",
+        "summary_en": "AWS announced a preview of Claude Managed Agents for Amazon Bedrock, a fully managed service that runs Anthropic’s agent harness so customers can build long-running Claude agents that plan, write and execute code and call tools. Agent tools and code run in the customer’s AWS account; there is no extra charge beyond model and AWS resource usage, available in 14 regions.",
+        "summary_zh": "AWS宣布Amazon Bedrock的Claude Managed Agents預覽，這是完全託管服務，運行Anthropic的代理框架，讓客戶能建置規劃、撰寫並執行程式碼與呼叫工具的長時Claude代理。代理工具與程式碼在客戶的AWS帳戶中運行；除模型與AWS資源使用外無額外費用，提供於14個區域。",
+        "analysis_en": "Bringing Anthropic’s managed agent harness onto Bedrock with data remaining in the customer account lowers the barrier for enterprises already on AWS to run long-horizon Claude agents under existing IAM and audit controls.",
+        "analysis_zh": "將Anthropic的託管代理框架帶到Bedrock，且資料留在客戶帳戶，降低已在AWS上的企業在現有IAM與稽核控制下運行長時Claude代理的門檻。",
+        "quote": "Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust.",
+        "quote_zh": "Amazon Bedrock的Claude Managed Agents是AWS營運的完全託管服務，因此您在已信任的AWS環境中運行Claude代理。",
+        "importance": 3,
+        "first_seen": "2026-12-01T16:00:00Z",
+        "updated_at": "2026-12-02T04:35:02.006705+00:00",
+        "links": [
+          {
+            "label": "AWS What's New",
+            "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/"
           }
         ]
       }
@@ -437,24 +665,47 @@
         "category": "google",
         "source_type": "official_blog",
         "title_en": "Google DeepMind releases CellGemma, open model predicting cell responses to drugs and perturbations",
-        "title_zh": "Google DeepMind 發布 CellGemma：開放模型預測細胞對藥物與干預的反應",
-        "summary_en": "Google DeepMind introduced CellGemma, an open Apache 2.0 model built on Gemma 4 E4B that predicts how human cells respond to small-molecule drugs, cytokines, CRISPR perturbations and clinical treatments. Trained on more than 564 million cell states, it runs on a single workstation GPU and, in collaboration with academic partners, helped identify drugs that increased GPNMB expression on resistant tumor cells, enabling CAR T cells to eliminate them in lab tests.",
-        "summary_zh": "Google DeepMind 推出 CellGemma，這是基於 Gemma 4 E4B 的 Apache 2.0 開放模型，可預測人類細胞對小分子藥物、細胞因子、CRISPR 基因干預與臨床治療的反應。模型以超過 5.64 億細胞狀態訓練，可在單張工作站 GPU 上運行；與學術夥伴合作後，協助找出能提升抗藥腫瘤細胞 GPNMB 表達的藥物，使 CAR T 細胞在實驗室中成功清除腫瘤細胞。",
-        "analysis_en": "A compact, locally runnable open model that has already produced a lab-validated hit in oncology expands practical tools for virtual screening and lowers the barrier for academic groups that cannot afford cloud-scale compute. Independent verification of the CAR T sensitization result and broader performance outside the reported benchmarks will determine how widely it shifts experimental prioritization.",
-        "analysis_zh": "體積小、可本地運行且已產生實驗室驗證的腫瘤學結果，讓虛擬篩選更實用，也降低無法負擔大規模雲端運算的學術團隊門檻。獨立驗證 CAR T 致敏結果，以及在報告基準之外的表現，將決定它能在多大程度上改變實驗優先順序。",
-        "quote": "Today, we are introducing CellGemma, Google DeepMind's next-generation open foundation model for predicting cellular responses to candidate treatments.",
-        "quote_zh": "今天，我們推出 CellGemma，這是 Google DeepMind 新一代開放基礎模型，用於預測細胞對候選治療的反應。",
+        "title_zh": "Google DeepMind發布CellGemma，預測細胞對藥物與擾動反應的開源模型",
+        "summary_en": "Google DeepMind introduced CellGemma, an open Apache 2.0 model built on Gemma 4 E4B that predicts how human cells respond to small-molecule drugs, cytokines, CRISPR perturbations and clinical treatments. Trained on more than 564 million cell states, it runs on a single workstation GPU and has already helped identify compounds that restore CAR-T sensitivity in resistant tumor cells.",
+        "summary_zh": "Google DeepMind推出以Gemma 4 E4B為基礎的開源Apache 2.0模型CellGemma，可預測人類細胞對小分子藥物、細胞激素、CRISPR擾動與臨床治療的反應。模型訓練於超過5.64億細胞狀態，可在單張工作站GPU運行，並已協助找出使抗藥腫瘤細胞恢復對CAR-T敏感的化合物。",
+        "analysis_en": "A compact, locally runnable open model that has already produced a lab-validated hit in oncology expands practical tools for virtual screening and lowers the barrier for academic groups without large GPU clusters.",
+        "analysis_zh": "緊湊、可本地運行的開源模型已在腫瘤學產生實驗室驗證的發現，擴展虛擬篩選工具並降低無大型GPU叢集的學術團隊門檻。",
+        "quote": "We’re releasing CellGemma, a new open model that predicts how human cells react to medicines.",
+        "quote_zh": "我們發布CellGemma，一個預測人類細胞對藥物反應的新開源模型。",
         "importance": 4,
         "first_seen": "2026-12-01T17:00:00Z",
-        "updated_at": "2026-12-01T22:35:01.702903+00:00",
+        "updated_at": "2026-12-02T04:35:02.006705+00:00",
         "links": [
+          {
+            "label": "Google DeepMind Blog / X",
+            "url": "https://x.com/GoogleDeepMind/status/2127810443485851867"
+          },
           {
             "label": "Google Blog / DeepMind",
             "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
-          },
+          }
+        ]
+      },
+      {
+        "id": "google-antigravity-literature-tools-2026-12-01",
+        "story_id": "google-antigravity-literature-tools-2026-12-01",
+        "category": "google",
+        "source_type": "official_blog",
+        "title_en": "Google DeepMind adds Dataset Curator and Citation Checker to Antigravity science workbench",
+        "title_zh": "Google DeepMind為Antigravity科學工作台新增Dataset Curator與Citation Checker",
+        "summary_en": "Google DeepMind released Dataset Curator and Citation Checker skills in the Scientific Literature plugin for Antigravity. Dataset Curator extracts quantitative and qualitative data from papers, figures and supplements with source provenance; Citation Checker verifies bibliography entries and whether cited text supports claims. On Gemini 4 Carbon the curator reached mean F1 of 0.65 across 1,036 papers.",
+        "summary_zh": "Google DeepMind在Antigravity的科學文獻外掛中發布Dataset Curator與Citation Checker技能。Dataset Curator從論文、圖表與補充材料擷取定量與定性資料並附來源溯源；Citation Checker驗證參考文獻並檢查引用文字是否支持主張。在Gemini 4 Carbon上，整理工具於1,036篇論文達到平均F1 0.65。",
+        "analysis_en": "These tools target the labor-intensive steps of literature curation and citation checking that still limit many scientific workflows. Their practical value will hinge on recall rates and how easily researchers can inspect and correct the provenance links the system provides.",
+        "analysis_zh": "這些工具針對仍限制許多科學工作流的文獻整理與引用檢查勞動密集步驟。其實用價值將取決於召回率，以及研究人員檢查與修正系統提供的溯源連結的容易程度。",
+        "quote": "Dataset Curator: Extracts and combines both quantitative and qualitative data across PDFs, figures, and supplementary materials.",
+        "quote_zh": "Dataset Curator：從PDF、圖表與補充材料擷取並結合定量與定性資料。",
+        "importance": 3,
+        "first_seen": "2026-12-01T17:00:00Z",
+        "updated_at": "2026-12-02T04:35:02.006705+00:00",
+        "links": [
           {
-            "label": "Google DeepMind on X",
-            "url": "https://x.com/GoogleDeepMind/status/2127810443485851867"
+            "label": "Google DeepMind Blog",
+            "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
           }
         ]
       },
@@ -462,19 +713,23 @@
         "id": "google-search-ai-training-optout-2026-11-30",
         "story_id": "google-search-ai-training-optout-2026-11-30",
         "category": "google",
-        "source_type": "official_blog",
+        "source_type": "product",
         "title_en": "Google adds separate opt-out so users can keep Search history without feeding it to AI training",
-        "title_zh": "Google 新增獨立退出選項：可保留搜尋歷史而不用於 AI 訓練",
-        "summary_en": "Google announced a new setting that lets signed-in users keep Search Services History enabled while opting out of having future activity in Search, Maps and Shopping used to train generative AI models. The control is rolling out globally over the coming months and applies only to future activity.",
-        "summary_zh": "Google 宣布新設定，讓登入使用者可保持 Search Services History 開啟，同時選擇退出將未來在 Search、Maps 與 Shopping 的活動用於生成式 AI 模型訓練。此控制項將在未來數月全球逐步推出，且僅適用於未來活動。",
-        "analysis_en": "Decoupling history retention from AI training removes the previous all-or-nothing trade-off and responds to criticism of the earlier policy. Because the change covers only future data and rollout is gradual, the practical effect on already-collected training material is limited.",
-        "analysis_zh": "將歷史保留與 AI 訓練分開，消除了先前的全有或全無取捨，也回應了對舊政策的批評。由於變更僅涵蓋未來資料且逐步推出，對已蒐集的訓練材料實際影響有限。",
+        "title_zh": "Google新增獨立退出選項，使用者可保留搜尋歷史而不用於AI訓練",
+        "summary_en": "Google announced a new setting that lets signed-in users keep Search Services History enabled while opting out of having future activity in Search, Maps and Shopping used to train generative AI models. The control is rolling out globally over the coming weeks.",
+        "summary_zh": "Google宣布新設定，讓登入使用者保持Search Services History啟用，同時選擇未來在Search、Maps與Shopping的活動不用於訓練生成式AI模型。控制項將在未來數週全球推出。",
+        "analysis_en": "Decoupling history retention from AI training removes the previous all-or-nothing trade-off and responds to criticism of the earlier policy. Because the change covers only future data and requires signed-in users to act, its effect on training corpora will be gradual.",
+        "analysis_zh": "將歷史保留與AI訓練脫鉤，移除先前全有或全無的取捨，並回應對先前政策的批評。因變更僅涵蓋未來資料且需登入使用者採取行動，對訓練語料的影響將是漸進的。",
         "quote": "With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models.",
         "quote_zh": "透過這項更新，您可以保持 Search Services History 開啟，同時選擇退出將未來在 Search 服務（包括 Google Search、Maps 與 Shopping）的活動用於訓練生成式 AI 模型。",
         "importance": 3,
         "first_seen": "2026-11-30T16:00:00Z",
-        "updated_at": "2026-12-01T22:35:01.702903+00:00",
+        "updated_at": "2026-12-02T04:35:02.006705+00:00",
         "links": [
+          {
+            "label": "Google Blog",
+            "url": "https://blog.google/"
+          },
           {
             "label": "Google Blog",
             "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
@@ -487,24 +742,24 @@
         "category": "google",
         "source_type": "product",
         "title_en": "Gemini 4 Argon and Carbon API prices double from December 1",
-        "title_zh": "Gemini 4 Argon 與 Carbon API 價格自 12 月 1 日起加倍",
+        "title_zh": "Gemini 4 Argon與Carbon API價格自12月1日起加倍",
         "summary_en": "Google’s introductory pricing for Gemini 4 Argon and Gemini 4 Carbon ended. From 1 December 2026, standard rates on the Gemini API and Vertex AI moved from $2 / $10 per million input/output tokens to $4 / $20; cached input also doubled.",
-        "summary_zh": "Google 針對 Gemini 4 Argon 與 Gemini 4 Carbon 的入門定價結束。自 2026 年 12 月 1 日起，Gemini API 與 Vertex AI 的標準費率從每百萬輸入／輸出 token 2／10 美元調整為 4／20 美元；快取輸入也同步加倍。",
-        "analysis_en": "The scheduled end of introductory pricing brings Argon and Carbon in line with more typical frontier-model rates. Developers who relied on the lower rates will see immediate cost increases on production traffic.",
-        "analysis_zh": "入門定價按計畫結束，使 Argon 與 Carbon 的費率與更典型的前沿模型看齊。依賴較低費率的開發者將在生產流量上立即面臨成本上升。",
+        "summary_zh": "Google對Gemini 4 Argon與Gemini 4 Carbon的介紹性定價結束。自2026年12月1日起，Gemini API與Vertex AI的標準費率從每百萬輸入/輸出token的2美元/10美元調至4美元/20美元；快取輸入亦加倍。",
+        "analysis_en": "The scheduled end of introductory pricing brings Argon and Carbon in line with more typical frontier-model rates. Developers who relied on the lower rates will see immediate cost increases and may re-evaluate model choice versus Neon or competitors.",
+        "analysis_zh": "介紹性定價的預定結束使Argon與Carbon與更典型的前沿模型費率看齊。依賴較低費率的開發者將立即看到成本上升，並可能重新評估相較Neon或競爭對手的模型選擇。",
         "quote": "",
         "quote_zh": "",
         "importance": 3,
         "first_seen": "2026-12-01T00:00:00Z",
-        "updated_at": "2026-12-01T22:35:01.702903+00:00",
+        "updated_at": "2026-12-02T04:35:02.006705+00:00",
         "links": [
+          {
+            "label": "Google Gemini API pricing",
+            "url": "https://ai.google.dev/gemini-api/docs/pricing"
+          },
           {
             "label": "Google AI / Vertex pricing (via reporting)",
             "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing"
-          },
-          {
-            "label": "Gemini API pricing references",
-            "url": "https://ai.google.dev/gemini-api/docs/pricing"
           }
         ]
       }
@@ -516,17 +771,21 @@
         "category": "meta",
         "source_type": "product",
         "title_en": "Meta opens orders for $299 Muse Charm, a pocket AI agent device",
-        "title_zh": "Meta 開放訂購 299 美元 Muse Charm，口袋型 AI 代理裝置",
-        "summary_en": "Meta opened orders for the Muse Charm, a palm-sized device with a touchscreen, fingerprint sensor, cameras and Verizon 5G that runs its Muse AI agent without requiring a phone after setup. Priced at $299 with 12 months of cellular service included, it can be ordered by asking Muse in the app and will appear in Meta stores starting December 3.",
-        "summary_zh": "Meta 開放訂購 Muse Charm，這是一款掌上型裝置，配備觸控螢幕、指紋感測器、相機與 Verizon 5G，設定完成後可在不依賴手機的情況下運行 Muse AI 代理。售價 299 美元並附 12 個月行動服務，可透過 Muse app 直接下單，並將於 12 月 3 日起在 Meta 門市販售。",
-        "analysis_en": "Shipping a dedicated consumer AI hardware product ahead of OpenAI’s planned device gives Meta an early window in a category with a history of limited adoption. Battery life, real-world agent reliability without a phone, and user willingness to carry another gadget remain the main open questions.",
-        "analysis_zh": "在 OpenAI 規劃的裝置之前推出專用消費級 AI 硬體，讓 Meta 在這個過往採用率有限的類別搶得先機。電池續航、無手機時的實際代理可靠性，以及使用者是否願意再攜帶一個小裝置，仍是主要不確定因素。",
+        "title_zh": "Meta開放$299 Muse Charm口袋AI代理裝置訂單",
+        "summary_en": "Meta opened orders for the Muse Charm, a palm-sized device with a touchscreen, fingerprint sensor, cameras and Verizon 5G that runs its Muse AI agent without requiring a phone after setup. Priced at $299 with 12 months of cellular service included.",
+        "summary_zh": "Meta開放Muse Charm訂單，這是一款掌上裝置，具觸控螢幕、指紋感測器、相機與Verizon 5G，設定後無需手機即可運行Muse AI代理。定價299美元，含12個月行動服務。",
+        "analysis_en": "Shipping a dedicated consumer AI hardware product ahead of OpenAI’s planned device gives Meta an early window in a category with a history of limited adoption. Battery life, real-world agent reliability and comparison to phone apps will determine uptake.",
+        "analysis_zh": "在OpenAI計畫裝置之前推出專用消費級AI硬體，讓Meta在歷來採用有限的類別中取得早期窗口。電池壽命、現實代理可靠性與手機應用比較將決定採用率。",
         "quote": "",
         "quote_zh": "",
         "importance": 3,
         "first_seen": "2026-12-01T17:30:00Z",
-        "updated_at": "2026-12-01T22:35:01.702903+00:00",
+        "updated_at": "2026-12-02T04:35:02.006705+00:00",
         "links": [
+          {
+            "label": "TechCrunch / Meta coverage",
+            "url": "https://techcrunch.com/"
+          },
           {
             "label": "Meta Muse Charm",
             "url": "https://www.meta.com/muse-charm/"
@@ -538,7 +797,31 @@
         ]
       }
     ],
-    "xai": [],
+    "xai": [
+      {
+        "id": "xai-grok-build-cursor-rename-2026-11-30",
+        "story_id": "xai-grok-build-cursor-rename-2026-11-30",
+        "category": "xai",
+        "source_type": "official_blog",
+        "title_en": "SpaceXSI renames Cursor to Grok Build and rewrites Agents Window",
+        "title_zh": "SpaceXSI將Cursor更名為Grok Build並重寫Agents Window",
+        "summary_en": "SpaceXSI announced that Cursor is now the Grok Build desktop app and that the Grok Build TUI incorporates Cursor’s agent harness with third-party models. A rewritten Agents Window in open beta is claimed to be 3× more responsive, no longer based on VS Code internals, and designed for parallel agent management; @Cursor tags in Slack, GitHub and similar tools switch to @Build on 7 December.",
+        "summary_zh": "SpaceXSI宣布Cursor現為Grok Build桌面應用，Grok Build TUI納入Cursor的代理框架與第三方模型。開源測試中的重寫Agents Window聲稱反應快3倍、不再基於VS Code內部，並為並行代理管理設計；Slack、GitHub等工具中的@Cursor標籤將於12月7日改為@Build。",
+        "analysis_en": "Folding the acquired Cursor product into the Grok brand and rewriting the agent interface signals tighter integration of coding tools under SpaceXSI. The practical impact depends on whether the claimed responsiveness gains hold for existing workflows and how smoothly the handle migration proceeds.",
+        "analysis_zh": "將收購的Cursor產品納入Grok品牌並重寫代理介面，顯示SpaceXSI下編碼工具更緊密整合。實際影響取決於聲稱的反應提升是否適用於現有工作流，以及標籤遷移是否順利。",
+        "quote": "Today, we’re bringing SpaceXSI’s and Cursor’s AI coding products together under one name: Grok Build.",
+        "quote_zh": "今天，我們將SpaceXSI與Cursor的AI編碼產品統一在一個名稱下：Grok Build。",
+        "importance": 3,
+        "first_seen": "2026-11-30T18:00:00Z",
+        "updated_at": "2026-12-02T04:35:02.006705+00:00",
+        "links": [
+          {
+            "label": "Grok News",
+            "url": "https://grok.com/news/cursor-is-now-grok-build"
+          }
+        ]
+      }
+    ],
     "frontier_other": [
       {
         "id": "amazon-ergo-open-weights-2026-12-01",
@@ -546,17 +829,21 @@
         "category": "frontier_other",
         "source_type": "official_blog",
         "title_en": "Amazon releases Ergo, its first open-weight frontier model for coding and agents",
-        "title_zh": "Amazon 發布 Ergo：首款開源權重前沿模型，專為程式與代理設計",
-        "summary_en": "Amazon Frontier Model Research released Ergo, a 1.1-trillion-parameter mixture-of-experts open-weight model with 55 billion active parameters per token and a 1-million-token context window, aimed at software engineering and agentic workflows. It is available on Amazon Bedrock at $1/$3 per million input/output tokens and can be downloaded for self-hosting; Amazon claims strong coding-benchmark rankings among open-weight models and high throughput on its Trainium hardware.",
-        "summary_zh": "Amazon Frontier Model Research 發布 Ergo，這是一款 1.1 兆參數的混合專家開源權重模型，每 token 啟動 550 億參數，上下文視窗達 100 萬 token，專為軟體工程與代理工作流程設計。已在 Amazon Bedrock 上線，輸入／輸出定價為每百萬 token 1／3 美元，亦可下載自行部署；Amazon 稱其在開源權重模型的程式基準中表現領先，並在自家 Trainium 硬體上具備高吞吐量。",
-        "analysis_en": "A major cloud provider shipping a large open-weight model optimized for its own silicon and priced aggressively increases options for enterprises that want control over weights and data. Real-world agent reliability, license terms, and performance outside Amazon’s serving stack remain to be independently measured.",
-        "analysis_zh": "大型雲端供應商推出針對自家晶片優化、定價積極的大型開源權重模型，讓想掌控權重與資料的企業多了選擇。實際代理可靠性、授權條款，以及在 Amazon 服務堆疊之外的表現，仍需獨立衡量。",
+        "title_zh": "Amazon發布Ergo，首個用於編碼與代理的開源權重前沿模型",
+        "summary_en": "Amazon Frontier Model Research released Ergo, a 1.1-trillion-parameter mixture-of-experts open-weight model with 55 billion active parameters per token and a 1-million-token context window, aimed at software engineering and agentic workflows. It is available on Amazon Bedrock and Hugging Face under a license that restricts certain large-scale resale.",
+        "summary_zh": "Amazon Frontier Model Research發布Ergo，1.1兆參數混合專家開源權重模型，每token活躍550億參數、1百萬token上下文，面向軟體工程與代理工作流。模型已在Amazon Bedrock與Hugging Face提供，授權限制特定大規模轉售。",
+        "analysis_en": "A major cloud provider shipping a large open-weight model optimized for its own silicon and priced aggressively increases options for enterprises that want control over weights and inference costs.",
+        "analysis_zh": "大型雲端供應商推出針對自身晶片優化、定價積極的大型開源權重模型，為希望掌控權重與推論成本的企業增加選擇。",
         "quote": "Today we are introducing Amazon Ergo, an agentic reasoning model built for real-world work.",
         "quote_zh": "今天我們推出 Amazon Ergo，這是一款為真實世界工作而打造的代理推理模型。",
         "importance": 4,
         "first_seen": "2026-12-01T12:00:00Z",
-        "updated_at": "2026-12-01T22:35:01.702903+00:00",
+        "updated_at": "2026-12-02T04:35:02.006705+00:00",
         "links": [
+          {
+            "label": "Amazon / AWS announcements",
+            "url": "https://aws.amazon.com/about-aws/whats-new/"
+          },
           {
             "label": "About Amazon",
             "url": "https://www.aboutamazon.com/amazon-ergo"
@@ -571,19 +858,23 @@
         "id": "nvidia-nemotron-4-gtc-2026-12-01",
         "story_id": "nvidia-nemotron-4-gtc-2026-12-01",
         "category": "frontier_other",
-        "source_type": "official_blog",
+        "source_type": "official_x",
         "title_en": "NVIDIA announces Nemotron 4 open-weight family at GTC Washington; Super due early 2027",
-        "title_zh": "NVIDIA 在華盛頓 GTC 宣布 Nemotron 4 開源權重家族；Super 預定 2027 年初推出",
-        "summary_en": "At GTC in Washington, D.C., NVIDIA announced the Nemotron 4 family of open, frontier multimodal models built for long-running coding and knowledge-work agents. Nemotron 4 Super will debut first in early 2027, followed by Ultra and Lightning; the company also previewed the 8B Nemotron 3.5 Decision routing model for mid-December and a Model Risk Bench developed with partners.",
-        "summary_zh": "NVIDIA 在華盛頓特區 GTC 宣布 Nemotron 4 家族，這是一組開放、前沿的多模態模型，專為長時間運行的程式與知識工作代理設計。Nemotron 4 Super 將於 2027 年初率先推出，其後為 Ultra 與 Lightning；公司同時預告 12 月中推出 80 億參數的 Nemotron 3.5 Decision 路由模型，以及與夥伴共同開發的 Model Risk Bench。",
-        "analysis_en": "The announcement reinforces NVIDIA’s role as the largest U.S. corporate backer of open-weight models at a moment of heightened scrutiny on open models. Because Super is still months away and no parameter counts or independent scores were published, the near-term practical impact is limited to the smaller Decision model and evaluation tools.",
-        "analysis_zh": "這項宣布強化了 NVIDIA 作為美國最大開源權重模型企業支持者的角色，同時開放模型正受到更嚴格審視。由於 Super 仍需數月才推出，且未公布參數數量或獨立分數，近期實際影響主要限於較小的 Decision 模型與評估工具。",
+        "title_zh": "NVIDIA在華盛頓GTC宣布Nemotron 4開源權重家族；Super預計2027年初",
+        "summary_en": "At GTC in Washington, D.C., NVIDIA announced the Nemotron 4 family of open, frontier multimodal models built for long-running coding and knowledge-work agents. Nemotron 4 Super will debut first in early 2027, followed by Ultra and Lightning variants; related smaller models such as Nemotron 3.5 Decision are expected sooner.",
+        "summary_zh": "NVIDIA在華盛頓特區GTC宣布Nemotron 4開源前沿多模態模型家族，專為長時運行的編碼與知識工作代理設計。Nemotron 4 Super將於2027年初率先登場，其後為Ultra與Lightning變體；較小模型如Nemotron 3.5 Decision預計更早提供。",
+        "analysis_en": "The announcement reinforces NVIDIA’s role as the largest U.S. corporate backer of open-weight models at a moment of heightened scrutiny on open models. Because Super is still months away, near-term impact depends on the smaller releases and partner adoption.",
+        "analysis_zh": "此宣布強化NVIDIA作為美國最大開源權重模型企業支持者的角色，正值開源模型受更高審視之際。因Super仍需數月，近期影響取決於較小發布與夥伴採用。",
         "quote": "NVIDIA Nemotron 4 Super will be the first to debut in the new Nemotron 4 open model family, coming in early 2027.",
         "quote_zh": "NVIDIA Nemotron 4 Super 將是新 Nemotron 4 開放模型家族中首個推出的成員，預計於 2027 年初問世。",
         "importance": 4,
         "first_seen": "2026-12-01T10:00:00Z",
-        "updated_at": "2026-12-01T22:35:01.702903+00:00",
+        "updated_at": "2026-12-02T04:35:02.006705+00:00",
         "links": [
+          {
+            "label": "NVIDIA GTC coverage",
+            "url": "https://nvidianews.nvidia.com/"
+          },
           {
             "label": "NVIDIA Newsroom",
             "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
@@ -598,19 +889,23 @@
         "id": "mistral-clipstral-multimodal-embed-2026-11-30",
         "story_id": "mistral-clipstral-multimodal-embed-2026-11-30",
         "category": "frontier_other",
-        "source_type": "product",
+        "source_type": "official_blog",
         "title_en": "Mistral releases Clipstral (Mistral Multimodal Embed), 1.2B open-weight model for images, video and text",
-        "title_zh": "Mistral 發布 Clipstral（Mistral Multimodal Embed）：12 億開源權重多模態嵌入模型",
-        "summary_en": "Mistral released Mistral Multimodal Embed (codename Clipstral), a 1.24B-parameter open-weight dual-encoder model that embeds images, videos and multilingual text into a shared 1,024-dimensional space. It handles native resolution/aspect ratios and is released under Apache 2.0.",
-        "summary_zh": "Mistral 發布 Mistral Multimodal Embed（代號 Clipstral），這是一款 12.4 億參數的開源權重雙編碼器模型，可將圖像、影片與多語言文字嵌入至共享的 1,024 維空間。它支援原生解析度／長寬比，並以 Apache 2.0 授權發布。",
-        "analysis_en": "A compact, Apache-licensed multimodal embedder that claims strong retrieval performance at modest size expands practical options for on-premises media search and curation. Real-world quality on diverse video and non-English content will decide adoption outside benchmarks.",
-        "analysis_zh": "體積精簡、Apache 授權且宣稱在中等規模下具強檢索表現的多模態嵌入器，擴大了本地媒體搜尋與策展的實用選擇。多樣影片與非英語內容的實際品質，將決定基準之外的採用程度。",
+        "title_zh": "Mistral發布Clipstral（Mistral Multimodal Embed），1.2B開源權重圖像、影片與文字模型",
+        "summary_en": "Mistral released Mistral Multimodal Embed (codename Clipstral), a 1.24B-parameter open-weight dual-encoder model that embeds images, videos and multilingual text into a shared 1,024-dimensional space. It handles native resolution/aspect ratios, ships under Apache 2.0 with inference code, and is positioned for media search and curation on a single GPU.",
+        "summary_zh": "Mistral發布Mistral Multimodal Embed（代號Clipstral），1.24B參數開源權重雙編碼器模型，將圖像、影片與多語言文字嵌入共享的1,024維空間。支援原生解析度/長寬比，Apache 2.0授權附推論程式碼，定位於單GPU上的媒體搜尋與整理。",
+        "analysis_en": "A compact, Apache-licensed multimodal embedder that claims strong retrieval performance at modest size expands practical options for on-premises media search and curation. Real-world latency and ranking quality versus larger closed models remain to be widely benchmarked.",
+        "analysis_zh": "緊湊、Apache授權的多模態嵌入模型聲稱在適中規模下具強檢索表現，擴展本地媒體搜尋與整理的實用選項。相較較大閉源模型的實際延遲與排名品質仍待廣泛基準測試。",
         "quote": "Today, we're releasing Mistral Multimodal Embed, aka Clipstral, an open-weight model that embeds images, videos and multilingual text into one shared embedding space. At 1.2B parameters, it delivers the strongest image and video retrieval performance among open-weight multimodal models with up to 4B parameters for image and video retrieval.",
         "quote_zh": "今天我們發布 Mistral Multimodal Embed，又稱 Clipstral，一款將影像、影片與多語言文字嵌入同一共享嵌入空間的開放權重模型。以 1.2B 參數，它在最高 4B 參數的開放權重多模態模型中，提供最強的影像與影片檢索表現。",
         "importance": 3,
         "first_seen": "2026-11-30T20:00:00Z",
-        "updated_at": "2026-12-01T22:35:01.702903+00:00",
+        "updated_at": "2026-12-02T04:35:02.006705+00:00",
         "links": [
+          {
+            "label": "Mistral / Hugging Face",
+            "url": "https://mistral.ai/"
+          },
           {
             "label": "Mistral",
             "url": "https://mistral.ai"
@@ -627,7 +922,7 @@
       }
     ]
   },
-  "brief_en": "Dec 1 brought Google’s open CellGemma for cell-response prediction, Amazon’s first open-weight Ergo coding model, NVIDIA’s Nemotron 4 family preview, Meta’s Muse Charm orders, and Google’s search-history AI-training opt-out, alongside Anthropic’s pretraining delay and OpenAI’s control essay.",
-  "brief_zh": "12月1日：Google 開放 CellGemma 細胞反應模型、Amazon 首款開源權重 Ergo、NVIDIA 預告 Nemotron 4、Meta Muse Charm 開放訂購、Google 搜尋歷史 AI 訓練可單獨退出；Anthropic 延遲預訓練、OpenAI 強調人類控制。",
-  "updated_at": "2026-12-01T22:35:01.702903+00:00"
+  "brief_en": "Anthropic delayed its next frontier model to January while shipping Claude on Apple Watch and Managed Agents on Bedrock. Google released CellGemma and scientific literature tools; Amazon and NVIDIA advanced open models. OpenAI expanded cyber access with AWS amid funding headwinds; Meta sold Muse Charm.",
+  "brief_zh": "Anthropic將下一前沿模型延至一月，同時推出Apple Watch版Claude與Bedrock託管代理。Google發布CellGemma與文獻工具；Amazon與NVIDIA推進開源模型。OpenAI擴展AWS網路能力但募資承壓；Meta開賣Muse Charm。",
+  "updated_at": "2026-12-02T04:35:02.006705+00:00"
 }
