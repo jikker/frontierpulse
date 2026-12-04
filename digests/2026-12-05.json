@@ -1,0 +1,360 @@
+{
+  "date": "2026-12-05",
+  "runs": [
+    {
+      "generated_at": "2026-12-04T16:35:02.378515+00:00",
+      "backend": "grok-web",
+      "model": "grok.com (browser)",
+      "item_count": 7,
+      "updated_count": 0,
+      "kept_count": 0
+    }
+  ],
+  "items_flat": [
+    {
+      "id": "google-gemini-4-live-translate-2026-12-02",
+      "story_id": "google-gemini-4-live-translate-2026-12-02",
+      "category": "google",
+      "source_type": "official_blog",
+      "title_en": "Google launches Gemini 4 Live and Gemini 4 Live Translate",
+      "title_zh": "Google推出Gemini 4 Live與Gemini 4 Live Translate",
+      "summary_en": "Google announced Gemini 4 Live and Gemini 4 Live Translate on December 2. Gemini 4 Live cuts time-to-first-audio by over 3x to 0.39 seconds versus the prior generation and adds optional high thinking, proactive video, and 2,000+ voices. Live Translate halves initial translation latency across 70+ languages with improved accuracy and echo handling. Both are rolling out in the Gemini app, Search, Translate, Meet, AI Studio, and the Gemini Live API, with intelligent eyewear support on December 10.",
+      "summary_zh": "Google於12月2日宣布Gemini 4 Live與Gemini 4 Live Translate。Gemini 4 Live將首次音訊回應時間縮短超過3倍至0.39秒，並新增可選高階思考、主動影片與超過2000種聲音。Live Translate將70多種語言的初始翻譯延遲減半，準確度提升並改善回音處理。兩者已在Gemini應用、Search、Translate、Meet、AI Studio與Gemini Live API推出，智慧眼鏡將於12月10日支援。",
+      "analysis_en": "Faster native audio with optional reasoning and proactive vision narrows the gap between conversational speed and task reliability, especially for wearables and accessibility. Real-world latency and interruption quality outside controlled benchmarks remain the main open variables.",
+      "analysis_zh": "更快的原生音訊搭配可選推理與主動視覺，縮短對話速度與任務可靠性的落差，尤其有利穿戴裝置與無障礙應用。真實場景的延遲與打斷品質仍是主要待觀察變數。",
+      "quote": "Gemini 4 Live: Cuts time to first audio by over 3x compared to Gemini 3.8 Live, with an optional high thinking level that improves multi-step reasoning for more reliable task completion.",
+      "quote_zh": "Gemini 4 Live：相較Gemini 3.8 Live將首次音訊時間縮短超過3倍，並提供可選高階思考層級，提升多步驟推理以完成更可靠的任務。",
+      "importance": 5,
+      "first_seen": "2026-12-04T16:35:02Z",
+      "updated_at": "2026-12-04T16:35:02.378515+00:00",
+      "links": [
+        {
+          "label": "Google Blog",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+        }
+      ]
+    },
+    {
+      "id": "google-medgemma-2-2026-12-03",
+      "story_id": "google-medgemma-2-2026-12-03",
+      "category": "google",
+      "source_type": "official_blog",
+      "title_en": "Google releases open MedGemma 2 for healthcare developers",
+      "title_zh": "Google發布開源MedGemma 2醫療開發者模型",
+      "summary_en": "Google Research released MedGemma 2 on December 3 as its most capable open model for health AI developers, built on Gemma 4. It adds native tool calling for querying FHIR patient records, generating code for clinical scores, and citing guidelines. Two sizes are available: a 26B MoE (4B active) for servers and an E4B optimized for offline mobile and edge use. It is available on Hugging Face and multiple inference frameworks.",
+      "summary_zh": "Google Research於12月3日發布MedGemma 2，這是其面向醫療AI開發者的最先進開源模型，基於Gemma 4。新增原生工具呼叫能力，可查詢FHIR病歷、生成臨床評分程式碼並引用指引。提供兩種規格：26B MoE（啟用4B）伺服器版與E4B離線行動／邊緣版。已在Hugging Face等多個推理框架提供。",
+      "analysis_en": "Open weights with tool use and dual deployment sizes lower the barrier for privacy-sensitive clinical agents that stay on-premises or on-device. Validation against local protocols and regulatory acceptance will determine actual clinical impact.",
+      "analysis_zh": "開源權重搭配工具使用與雙規格部署，降低在地端或裝置上建置重視隱私的臨床代理門檻。實際臨床影響仍取決於對在地指引的驗證與法規接受度。",
+      "quote": "Today, we’re releasing MedGemma 2, our most advanced open model for health AI developers. Built on Gemma 4 and trained on an expanded body of clinical knowledge, MedGemma 2 goes beyond simple question-answering to enable tools that assist healthcare clinicians in real-world clinical workflows.",
+      "quote_zh": "今天，我們發布MedGemma 2，這是我們面向醫療AI開發者最先進的開源模型。基於Gemma 4並訓練於擴充的臨床知識，MedGemma 2超越簡單問答，能建置協助臨床醫師在真實工作流程中使用的工具。",
+      "importance": 4,
+      "first_seen": "2026-12-04T16:35:02Z",
+      "updated_at": "2026-12-04T16:35:02.378515+00:00",
+      "links": [
+        {
+          "label": "Google Blog",
+          "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"
+        }
+      ]
+    },
+    {
+      "id": "google-cellgemma-2026-12-01",
+      "story_id": "google-cellgemma-2026-12-01",
+      "category": "google",
+      "source_type": "official_blog",
+      "title_en": "Google DeepMind open-sources CellGemma for cellular response prediction",
+      "title_zh": "Google DeepMind開源CellGemma預測細胞對藥物反應",
+      "summary_en": "Google DeepMind introduced CellGemma on December 1, an open foundation model built on Gemma 4 E4B that predicts how human cells respond to drugs, cytokines, CRISPR perturbations, and treatments. Trained on over 564 million cell states, it prioritizes true treatment-driven gene changes. In collaboration with academic partners, virtual screens identified drugs that increased GPNMB expression and sensitized resistant thyroid cancer cells to CAR-T therapy in lab tests. Weights are available under Apache 2.0.",
+      "summary_zh": "Google DeepMind於12月1日推出CellGemma，這是基於Gemma 4 E4B的開源基礎模型，可預測人類細胞對藥物、細胞激素、CRISPR干擾與治療的反應。訓練於超過5.64億細胞狀態，優先捕捉真正由治療驅動的基因變化。與學術夥伴合作的虛擬篩選找出能提升GPNMB表達並使抗藥性甲狀腺癌細胞對CAR-T療法敏感的藥物，實驗室測試已驗證。權重以Apache 2.0提供。",
+      "analysis_en": "A lightweight open model that generalizes across perturbations could accelerate early virtual screening in oncology and reduce wet-lab cycles. Transfer to other diseases and independent replication of the CAR-T sensitization results will be key next tests.",
+      "analysis_zh": "輕量開源模型能跨干擾類型泛化，有望加速腫瘤學早期虛擬篩選並減少濕實驗循環。向其他疾病的遷移與CAR-T敏感化結果的獨立重現，將是關鍵下一步驗證。",
+      "quote": "Today, we are introducing CellGemma, Google DeepMind's next-generation open foundation model for predicting cellular responses to candidate treatments.",
+      "quote_zh": "今天，我們推出CellGemma，這是Google DeepMind的下一代開源基礎模型，用於預測細胞對候選治療的反應。",
+      "importance": 4,
+      "first_seen": "2026-12-04T16:35:02Z",
+      "updated_at": "2026-12-04T16:35:02.378515+00:00",
+      "links": [
+        {
+          "label": "Google Blog",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-aws-claude-on-prem-ai-factories-2026-12-02",
+      "story_id": "anthropic-aws-claude-on-prem-ai-factories-2026-12-02",
+      "category": "anthropic",
+      "source_type": "official_blog",
+      "title_en": "Anthropic and AWS bring Claude on-premises via AI Factories",
+      "title_zh": "Anthropic與AWS透過AI Factories讓Claude可在地端運行",
+      "summary_en": "At AWS re:Invent on December 2, Anthropic and AWS announced that Claude models can now run on-premises inside customer data centers through AWS AI Factories and Amazon Bedrock. Inference stays within the customer’s perimeter using Nitro v7 zero-operator-access isolation. Claude Managed Agents for Amazon Bedrock was also introduced in preview. Customers provide space and power; AWS deploys and operates the infrastructure. Model availability varies by geography.",
+      "summary_zh": "12月2日AWS re:Invent上，Anthropic與AWS宣布Claude模型現可透過AWS AI Factories與Amazon Bedrock在客戶自有資料中心內地端運行。推論全程在客戶邊界內，使用Nitro v7零操作者存取隔離。同時預覽推出Claude Managed Agents for Amazon Bedrock。客戶提供空間與電力，AWS負責部署與營運。模型可用性依地區而異。",
+      "analysis_en": "This expands Claude to regulated and sovereignty-constrained workloads that previously could not leave customer premises. Deployment timelines, pricing, and exact model availability by region remain unspecified and will shape adoption speed.",
+      "analysis_zh": "此舉讓Claude能進入先前無法將資料移出客戶場域的受監管與主權限制工作負載。部署時程、定價與各地區確切模型可用性仍未公布，將影響採用速度。",
+      "quote": "Claude via AWS AI Factories is now available, allowing enterprises to run Claude in their own data center, on a dedicated deployment that AWS builds and operates.",
+      "quote_zh": "Claude透過AWS AI Factories現已可用，企業可在自有資料中心運行Claude，由AWS建置並營運的專用部署。",
+      "importance": 4,
+      "first_seen": "2026-12-04T16:35:02Z",
+      "updated_at": "2026-12-04T16:35:02.378515+00:00",
+      "links": [
+        {
+          "label": "Anthropic",
+          "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories"
+        },
+        {
+          "label": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/"
+        }
+      ]
+    },
+    {
+      "id": "mistral-crashtral-physics-model-2026-12-03",
+      "story_id": "mistral-crashtral-physics-model-2026-12-03",
+      "category": "frontier_other",
+      "source_type": "official_blog",
+      "title_en": "Mistral launches Crashtral physics foundation model for crash simulation",
+      "title_zh": "Mistral推出Crashtral車輛碰撞物理基礎模型",
+      "summary_en": "Mistral announced Mistral Crash Dynamics (Crashtral) on December 3, its first physics foundation model. Trained on 40,000 full-vehicle frontal-impact simulations across eight designs, the largest 1.5B-parameter version predicts deformation, stress, and strain in seconds with millimeter-scale accuracy and generalizes across vehicles. It is available as an early preview; open weights are planned for Hugging Face in January 2027. Stellantis is evaluating it against internal crash data.",
+      "summary_zh": "Mistral於12月3日宣布Mistral Crash Dynamics（Crashtral），這是其首個物理基礎模型。訓練於八種車型共4萬次全車正面碰撞模擬，最大1.5B參數版本能在數秒內以毫米級精度預測變形、應力與應變，並跨車型泛化。目前以早期預覽提供；開源權重預計2027年1月上架Hugging Face。Stellantis正以內部碰撞數據評估。",
+      "analysis_en": "Demonstrating scaling laws in a non-language physics domain suggests foundation models can accelerate industrial design loops beyond text. Scope is currently limited to frontal impacts, and certification still requires conventional simulation and physical testing.",
+      "analysis_zh": "在非語言物理領域展現縮放法則，顯示基礎模型可加速文字以外的工業設計循環。目前範圍限於正面碰撞，認證仍需傳統模擬與實車測試。",
+      "quote": "Today we're announcing Mistral Crash Dynamics, aka Crashtral, our first physics foundation model and the next model in our Forged family.",
+      "quote_zh": "今天我們宣布Mistral Crash Dynamics（即Crashtral），這是我們的首個物理基礎模型，也是Forged系列的下一個模型。",
+      "importance": 4,
+      "first_seen": "2026-12-04T16:35:02Z",
+      "updated_at": "2026-12-04T16:35:02.378515+00:00",
+      "links": [
+        {
+          "label": "Mistral Blog",
+          "url": "https://mistral.ai/news/mistral-crash-dynamics/"
+        }
+      ]
+    },
+    {
+      "id": "openai-foundation-frontier-for-all-2026-12-03",
+      "story_id": "openai-foundation-frontier-for-all-2026-12-03",
+      "category": "openai",
+      "source_type": "official_x",
+      "title_en": "OpenAI Foundation commits $100M to Frontier for All nonprofit program",
+      "title_zh": "OpenAI基金會承諾1億美元投入Frontier for All非營利計畫",
+      "summary_en": "On December 3 the OpenAI Foundation announced Frontier for All, a $100 million commitment to help mission-driven organizations build lasting AI capabilities. The program combines embedded technical talent, flexible funding, and hands-on expertise. Nonprofits can choose any AI tools; OpenAI experts will support implementation. Applications opened for the first cohort of OpenAI Foundation Fellows.",
+      "summary_zh": "12月3日OpenAI基金會宣布Frontier for All，承諾投入1億美元協助使命導向組織建立持久AI能力。計畫結合嵌入式技術人才、彈性資金與實作專業支援。非營利組織可選擇任何AI工具，OpenAI專家將協助落地。第一屆OpenAI Foundation Fellows申請已開放。",
+      "analysis_en": "A large dedicated nonprofit capacity-building pool is distinct from product grants or research partnerships. Outcomes will depend on how effectively technical talent and funding translate into sustained operational use outside OpenAI’s own stack.",
+      "analysis_zh": "專門面向非營利組織的大型能力建設資金池，與產品補助或研究合作不同。成效取決於技術人才與資金能否轉化為在OpenAI生態以外的持續營運使用。",
+      "quote": "We’re announcing Frontier for All, a new $100M OpenAI Foundation commitment to help mission-driven organizations around the world build lasting AI capabilities.",
+      "quote_zh": "我們宣布Frontier for All，這是OpenAI基金會新的1億美元承諾，協助全球使命導向組織建立持久的AI能力。",
+      "importance": 3,
+      "first_seen": "2026-12-04T16:35:02Z",
+      "updated_at": "2026-12-04T16:35:02.378515+00:00",
+      "links": [
+        {
+          "label": "OpenAI on X",
+          "url": "https://x.com/OpenAI/status/2128580034936087028"
+        }
+      ]
+    },
+    {
+      "id": "openai-spacex-grok-build-agreement-2026-12-02",
+      "story_id": "openai-spacex-grok-build-agreement-2026-12-02",
+      "category": "openai",
+      "source_type": "official_x",
+      "title_en": "OpenAI and SpaceX reach new agreement to keep models in Grok Build",
+      "title_zh": "OpenAI與SpaceX達成新協議，模型繼續留在Grok Build",
+      "summary_en": "On December 2 OpenAI announced a new agreement with SpaceX that keeps OpenAI models, including Astra, available in Grok Build (formerly Cursor). The companies cited technical progress that allows continued access in a widely used developer tool. This reverses an earlier plan to end the arrangement after SpaceX’s acquisition of the coding product.",
+      "summary_zh": "12月2日OpenAI宣布與SpaceX達成新協議，OpenAI模型（包括Astra）將繼續在Grok Build（原Cursor）中可用。雙方表示技術進展使開發者常用工具能持續存取。此舉逆轉SpaceX收購該編碼產品後原本計畫終止合作的安排。",
+      "analysis_en": "Preserving multi-model access in a popular coding environment reduces immediate fragmentation for developers. The durability of the technical safeguards and commercial terms was not detailed.",
+      "analysis_zh": "在熱門編碼環境中維持多模型存取，可減少開發者立即面臨的碎片化。技術保障與商業條款的持久性並未詳細說明。",
+      "quote": "Good news for builders, the teams at OpenAI and SpaceX have worked hard to reach a new agreement that brings OpenAI models, including Astra, to @Build (formerly Cursor).",
+      "quote_zh": "對開發者是好消息，OpenAI與SpaceX團隊努力達成新協議，讓包括Astra在內的OpenAI模型進入@Build（原Cursor）。",
+      "importance": 3,
+      "first_seen": "2026-12-04T16:35:02Z",
+      "updated_at": "2026-12-04T16:35:02.378515+00:00",
+      "links": [
+        {
+          "label": "OpenAI on X",
+          "url": "https://x.com/OpenAI/status/2128275305320399293"
+        }
+      ]
+    }
+  ],
+  "categories": {
+    "openai": [
+      {
+        "id": "openai-foundation-frontier-for-all-2026-12-03",
+        "story_id": "openai-foundation-frontier-for-all-2026-12-03",
+        "category": "openai",
+        "source_type": "official_x",
+        "title_en": "OpenAI Foundation commits $100M to Frontier for All nonprofit program",
+        "title_zh": "OpenAI基金會承諾1億美元投入Frontier for All非營利計畫",
+        "summary_en": "On December 3 the OpenAI Foundation announced Frontier for All, a $100 million commitment to help mission-driven organizations build lasting AI capabilities. The program combines embedded technical talent, flexible funding, and hands-on expertise. Nonprofits can choose any AI tools; OpenAI experts will support implementation. Applications opened for the first cohort of OpenAI Foundation Fellows.",
+        "summary_zh": "12月3日OpenAI基金會宣布Frontier for All，承諾投入1億美元協助使命導向組織建立持久AI能力。計畫結合嵌入式技術人才、彈性資金與實作專業支援。非營利組織可選擇任何AI工具，OpenAI專家將協助落地。第一屆OpenAI Foundation Fellows申請已開放。",
+        "analysis_en": "A large dedicated nonprofit capacity-building pool is distinct from product grants or research partnerships. Outcomes will depend on how effectively technical talent and funding translate into sustained operational use outside OpenAI’s own stack.",
+        "analysis_zh": "專門面向非營利組織的大型能力建設資金池，與產品補助或研究合作不同。成效取決於技術人才與資金能否轉化為在OpenAI生態以外的持續營運使用。",
+        "quote": "We’re announcing Frontier for All, a new $100M OpenAI Foundation commitment to help mission-driven organizations around the world build lasting AI capabilities.",
+        "quote_zh": "我們宣布Frontier for All，這是OpenAI基金會新的1億美元承諾，協助全球使命導向組織建立持久的AI能力。",
+        "importance": 3,
+        "first_seen": "2026-12-04T16:35:02Z",
+        "updated_at": "2026-12-04T16:35:02.378515+00:00",
+        "links": [
+          {
+            "label": "OpenAI on X",
+            "url": "https://x.com/OpenAI/status/2128580034936087028"
+          }
+        ]
+      },
+      {
+        "id": "openai-spacex-grok-build-agreement-2026-12-02",
+        "story_id": "openai-spacex-grok-build-agreement-2026-12-02",
+        "category": "openai",
+        "source_type": "official_x",
+        "title_en": "OpenAI and SpaceX reach new agreement to keep models in Grok Build",
+        "title_zh": "OpenAI與SpaceX達成新協議，模型繼續留在Grok Build",
+        "summary_en": "On December 2 OpenAI announced a new agreement with SpaceX that keeps OpenAI models, including Astra, available in Grok Build (formerly Cursor). The companies cited technical progress that allows continued access in a widely used developer tool. This reverses an earlier plan to end the arrangement after SpaceX’s acquisition of the coding product.",
+        "summary_zh": "12月2日OpenAI宣布與SpaceX達成新協議，OpenAI模型（包括Astra）將繼續在Grok Build（原Cursor）中可用。雙方表示技術進展使開發者常用工具能持續存取。此舉逆轉SpaceX收購該編碼產品後原本計畫終止合作的安排。",
+        "analysis_en": "Preserving multi-model access in a popular coding environment reduces immediate fragmentation for developers. The durability of the technical safeguards and commercial terms was not detailed.",
+        "analysis_zh": "在熱門編碼環境中維持多模型存取，可減少開發者立即面臨的碎片化。技術保障與商業條款的持久性並未詳細說明。",
+        "quote": "Good news for builders, the teams at OpenAI and SpaceX have worked hard to reach a new agreement that brings OpenAI models, including Astra, to @Build (formerly Cursor).",
+        "quote_zh": "對開發者是好消息，OpenAI與SpaceX團隊努力達成新協議，讓包括Astra在內的OpenAI模型進入@Build（原Cursor）。",
+        "importance": 3,
+        "first_seen": "2026-12-04T16:35:02Z",
+        "updated_at": "2026-12-04T16:35:02.378515+00:00",
+        "links": [
+          {
+            "label": "OpenAI on X",
+            "url": "https://x.com/OpenAI/status/2128275305320399293"
+          }
+        ]
+      }
+    ],
+    "anthropic": [
+      {
+        "id": "anthropic-aws-claude-on-prem-ai-factories-2026-12-02",
+        "story_id": "anthropic-aws-claude-on-prem-ai-factories-2026-12-02",
+        "category": "anthropic",
+        "source_type": "official_blog",
+        "title_en": "Anthropic and AWS bring Claude on-premises via AI Factories",
+        "title_zh": "Anthropic與AWS透過AI Factories讓Claude可在地端運行",
+        "summary_en": "At AWS re:Invent on December 2, Anthropic and AWS announced that Claude models can now run on-premises inside customer data centers through AWS AI Factories and Amazon Bedrock. Inference stays within the customer’s perimeter using Nitro v7 zero-operator-access isolation. Claude Managed Agents for Amazon Bedrock was also introduced in preview. Customers provide space and power; AWS deploys and operates the infrastructure. Model availability varies by geography.",
+        "summary_zh": "12月2日AWS re:Invent上，Anthropic與AWS宣布Claude模型現可透過AWS AI Factories與Amazon Bedrock在客戶自有資料中心內地端運行。推論全程在客戶邊界內，使用Nitro v7零操作者存取隔離。同時預覽推出Claude Managed Agents for Amazon Bedrock。客戶提供空間與電力，AWS負責部署與營運。模型可用性依地區而異。",
+        "analysis_en": "This expands Claude to regulated and sovereignty-constrained workloads that previously could not leave customer premises. Deployment timelines, pricing, and exact model availability by region remain unspecified and will shape adoption speed.",
+        "analysis_zh": "此舉讓Claude能進入先前無法將資料移出客戶場域的受監管與主權限制工作負載。部署時程、定價與各地區確切模型可用性仍未公布，將影響採用速度。",
+        "quote": "Claude via AWS AI Factories is now available, allowing enterprises to run Claude in their own data center, on a dedicated deployment that AWS builds and operates.",
+        "quote_zh": "Claude透過AWS AI Factories現已可用，企業可在自有資料中心運行Claude，由AWS建置並營運的專用部署。",
+        "importance": 4,
+        "first_seen": "2026-12-04T16:35:02Z",
+        "updated_at": "2026-12-04T16:35:02.378515+00:00",
+        "links": [
+          {
+            "label": "Anthropic",
+            "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories"
+          },
+          {
+            "label": "AWS What's New",
+            "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/"
+          }
+        ]
+      }
+    ],
+    "google": [
+      {
+        "id": "google-gemini-4-live-translate-2026-12-02",
+        "story_id": "google-gemini-4-live-translate-2026-12-02",
+        "category": "google",
+        "source_type": "official_blog",
+        "title_en": "Google launches Gemini 4 Live and Gemini 4 Live Translate",
+        "title_zh": "Google推出Gemini 4 Live與Gemini 4 Live Translate",
+        "summary_en": "Google announced Gemini 4 Live and Gemini 4 Live Translate on December 2. Gemini 4 Live cuts time-to-first-audio by over 3x to 0.39 seconds versus the prior generation and adds optional high thinking, proactive video, and 2,000+ voices. Live Translate halves initial translation latency across 70+ languages with improved accuracy and echo handling. Both are rolling out in the Gemini app, Search, Translate, Meet, AI Studio, and the Gemini Live API, with intelligent eyewear support on December 10.",
+        "summary_zh": "Google於12月2日宣布Gemini 4 Live與Gemini 4 Live Translate。Gemini 4 Live將首次音訊回應時間縮短超過3倍至0.39秒，並新增可選高階思考、主動影片與超過2000種聲音。Live Translate將70多種語言的初始翻譯延遲減半，準確度提升並改善回音處理。兩者已在Gemini應用、Search、Translate、Meet、AI Studio與Gemini Live API推出，智慧眼鏡將於12月10日支援。",
+        "analysis_en": "Faster native audio with optional reasoning and proactive vision narrows the gap between conversational speed and task reliability, especially for wearables and accessibility. Real-world latency and interruption quality outside controlled benchmarks remain the main open variables.",
+        "analysis_zh": "更快的原生音訊搭配可選推理與主動視覺，縮短對話速度與任務可靠性的落差，尤其有利穿戴裝置與無障礙應用。真實場景的延遲與打斷品質仍是主要待觀察變數。",
+        "quote": "Gemini 4 Live: Cuts time to first audio by over 3x compared to Gemini 3.8 Live, with an optional high thinking level that improves multi-step reasoning for more reliable task completion.",
+        "quote_zh": "Gemini 4 Live：相較Gemini 3.8 Live將首次音訊時間縮短超過3倍，並提供可選高階思考層級，提升多步驟推理以完成更可靠的任務。",
+        "importance": 5,
+        "first_seen": "2026-12-04T16:35:02Z",
+        "updated_at": "2026-12-04T16:35:02.378515+00:00",
+        "links": [
+          {
+            "label": "Google Blog",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+          }
+        ]
+      },
+      {
+        "id": "google-medgemma-2-2026-12-03",
+        "story_id": "google-medgemma-2-2026-12-03",
+        "category": "google",
+        "source_type": "official_blog",
+        "title_en": "Google releases open MedGemma 2 for healthcare developers",
+        "title_zh": "Google發布開源MedGemma 2醫療開發者模型",
+        "summary_en": "Google Research released MedGemma 2 on December 3 as its most capable open model for health AI developers, built on Gemma 4. It adds native tool calling for querying FHIR patient records, generating code for clinical scores, and citing guidelines. Two sizes are available: a 26B MoE (4B active) for servers and an E4B optimized for offline mobile and edge use. It is available on Hugging Face and multiple inference frameworks.",
+        "summary_zh": "Google Research於12月3日發布MedGemma 2，這是其面向醫療AI開發者的最先進開源模型，基於Gemma 4。新增原生工具呼叫能力，可查詢FHIR病歷、生成臨床評分程式碼並引用指引。提供兩種規格：26B MoE（啟用4B）伺服器版與E4B離線行動／邊緣版。已在Hugging Face等多個推理框架提供。",
+        "analysis_en": "Open weights with tool use and dual deployment sizes lower the barrier for privacy-sensitive clinical agents that stay on-premises or on-device. Validation against local protocols and regulatory acceptance will determine actual clinical impact.",
+        "analysis_zh": "開源權重搭配工具使用與雙規格部署，降低在地端或裝置上建置重視隱私的臨床代理門檻。實際臨床影響仍取決於對在地指引的驗證與法規接受度。",
+        "quote": "Today, we’re releasing MedGemma 2, our most advanced open model for health AI developers. Built on Gemma 4 and trained on an expanded body of clinical knowledge, MedGemma 2 goes beyond simple question-answering to enable tools that assist healthcare clinicians in real-world clinical workflows.",
+        "quote_zh": "今天，我們發布MedGemma 2，這是我們面向醫療AI開發者最先進的開源模型。基於Gemma 4並訓練於擴充的臨床知識，MedGemma 2超越簡單問答，能建置協助臨床醫師在真實工作流程中使用的工具。",
+        "importance": 4,
+        "first_seen": "2026-12-04T16:35:02Z",
+        "updated_at": "2026-12-04T16:35:02.378515+00:00",
+        "links": [
+          {
+            "label": "Google Blog",
+            "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"
+          }
+        ]
+      },
+      {
+        "id": "google-cellgemma-2026-12-01",
+        "story_id": "google-cellgemma-2026-12-01",
+        "category": "google",
+        "source_type": "official_blog",
+        "title_en": "Google DeepMind open-sources CellGemma for cellular response prediction",
+        "title_zh": "Google DeepMind開源CellGemma預測細胞對藥物反應",
+        "summary_en": "Google DeepMind introduced CellGemma on December 1, an open foundation model built on Gemma 4 E4B that predicts how human cells respond to drugs, cytokines, CRISPR perturbations, and treatments. Trained on over 564 million cell states, it prioritizes true treatment-driven gene changes. In collaboration with academic partners, virtual screens identified drugs that increased GPNMB expression and sensitized resistant thyroid cancer cells to CAR-T therapy in lab tests. Weights are available under Apache 2.0.",
+        "summary_zh": "Google DeepMind於12月1日推出CellGemma，這是基於Gemma 4 E4B的開源基礎模型，可預測人類細胞對藥物、細胞激素、CRISPR干擾與治療的反應。訓練於超過5.64億細胞狀態，優先捕捉真正由治療驅動的基因變化。與學術夥伴合作的虛擬篩選找出能提升GPNMB表達並使抗藥性甲狀腺癌細胞對CAR-T療法敏感的藥物，實驗室測試已驗證。權重以Apache 2.0提供。",
+        "analysis_en": "A lightweight open model that generalizes across perturbations could accelerate early virtual screening in oncology and reduce wet-lab cycles. Transfer to other diseases and independent replication of the CAR-T sensitization results will be key next tests.",
+        "analysis_zh": "輕量開源模型能跨干擾類型泛化，有望加速腫瘤學早期虛擬篩選並減少濕實驗循環。向其他疾病的遷移與CAR-T敏感化結果的獨立重現，將是關鍵下一步驗證。",
+        "quote": "Today, we are introducing CellGemma, Google DeepMind's next-generation open foundation model for predicting cellular responses to candidate treatments.",
+        "quote_zh": "今天，我們推出CellGemma，這是Google DeepMind的下一代開源基礎模型，用於預測細胞對候選治療的反應。",
+        "importance": 4,
+        "first_seen": "2026-12-04T16:35:02Z",
+        "updated_at": "2026-12-04T16:35:02.378515+00:00",
+        "links": [
+          {
+            "label": "Google Blog",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+          }
+        ]
+      }
+    ],
+    "meta": [],
+    "xai": [],
+    "frontier_other": [
+      {
+        "id": "mistral-crashtral-physics-model-2026-12-03",
+        "story_id": "mistral-crashtral-physics-model-2026-12-03",
+        "category": "frontier_other",
+        "source_type": "official_blog",
+        "title_en": "Mistral launches Crashtral physics foundation model for crash simulation",
+        "title_zh": "Mistral推出Crashtral車輛碰撞物理基礎模型",
+        "summary_en": "Mistral announced Mistral Crash Dynamics (Crashtral) on December 3, its first physics foundation model. Trained on 40,000 full-vehicle frontal-impact simulations across eight designs, the largest 1.5B-parameter version predicts deformation, stress, and strain in seconds with millimeter-scale accuracy and generalizes across vehicles. It is available as an early preview; open weights are planned for Hugging Face in January 2027. Stellantis is evaluating it against internal crash data.",
+        "summary_zh": "Mistral於12月3日宣布Mistral Crash Dynamics（Crashtral），這是其首個物理基礎模型。訓練於八種車型共4萬次全車正面碰撞模擬，最大1.5B參數版本能在數秒內以毫米級精度預測變形、應力與應變，並跨車型泛化。目前以早期預覽提供；開源權重預計2027年1月上架Hugging Face。Stellantis正以內部碰撞數據評估。",
+        "analysis_en": "Demonstrating scaling laws in a non-language physics domain suggests foundation models can accelerate industrial design loops beyond text. Scope is currently limited to frontal impacts, and certification still requires conventional simulation and physical testing.",
+        "analysis_zh": "在非語言物理領域展現縮放法則，顯示基礎模型可加速文字以外的工業設計循環。目前範圍限於正面碰撞，認證仍需傳統模擬與實車測試。",
+        "quote": "Today we're announcing Mistral Crash Dynamics, aka Crashtral, our first physics foundation model and the next model in our Forged family.",
+        "quote_zh": "今天我們宣布Mistral Crash Dynamics（即Crashtral），這是我們的首個物理基礎模型，也是Forged系列的下一個模型。",
+        "importance": 4,
+        "first_seen": "2026-12-04T16:35:02Z",
+        "updated_at": "2026-12-04T16:35:02.378515+00:00",
+        "links": [
+          {
+            "label": "Mistral Blog",
+            "url": "https://mistral.ai/news/mistral-crash-dynamics/"
+          }
+        ]
+      }
+    ]
+  },
+  "brief_en": "Google ships Gemini 4 Live/Translate audio models plus open MedGemma 2 and CellGemma; Anthropic and AWS enable Claude on-premises via AI Factories; Mistral launches Crashtral physics model for crash simulation; OpenAI Foundation commits $100M to nonprofits.",
+  "brief_zh": "Google推出Gemini 4 Live音訊模型、MedGemma 2與CellGemma開源模型；Anthropic與AWS讓Claude可在地端AI Factories運行；Mistral發布Crashtral車輛碰撞物理模型；OpenAI基金會承諾1億美元支持非營利組織。",
+  "updated_at": "2026-12-04T16:35:02.378515+00:00"
+}
