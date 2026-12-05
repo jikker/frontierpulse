@@ -1,69 +1,60 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "runs": [
     {
-      "generated_at": "2026-12-04T16:35:02.378515+00:00",
+      "generated_at": "2026-12-05T16:35:01.875133+00:00",
       "backend": "grok-web",
       "model": "grok.com (browser)",
       "item_count": 7,
       "updated_count": 0,
       "kept_count": 0
-    },
-    {
-      "generated_at": "2026-12-04T22:35:01.950070+00:00",
-      "backend": "grok-web",
-      "model": "grok.com (browser)",
-      "item_count": 10,
-      "updated_count": 7,
-      "kept_count": 0
-    },
-    {
-      "generated_at": "2026-12-05T04:35:01.657739+00:00",
-      "backend": "grok-web",
-      "model": "grok.com (browser)",
-      "item_count": 12,
-      "updated_count": 10,
-      "kept_count": 0
-    },
-    {
-      "generated_at": "2026-12-05T10:35:02.182326+00:00",
-      "backend": "grok-web",
-      "model": "grok.com (browser)",
-      "item_count": 13,
-      "updated_count": 12,
-      "kept_count": 0
     }
   ],
   "items_flat": [
+    {
+      "id": "mistral-crashtral-physics-foundation-model-2026-12-03",
+      "story_id": "mistral-crashtral-physics-foundation-model-2026-12-03",
+      "category": "frontier_other",
+      "source_type": "official_blog",
+      "title_en": "Mistral announces Crashtral, first physics foundation model for vehicle crash simulation",
+      "title_zh": "Mistral 宣布 Crashtral，首個車輛碰撞模擬物理基礎模型",
+      "summary_en": "Mistral announced Mistral Crash Dynamics (Crashtral), a 1.5B-parameter physics foundation model that predicts full-vehicle frontal crash deformation, stress, and strain in seconds rather than hours. Pretrained on 40,000 simulations across eight vehicles, it generalizes across designs and requires far fewer simulations for fine-tuning; early preview is available, with open weights planned for Hugging Face in January 2027.",
+      "summary_zh": "Mistral 宣布 Mistral Crash Dynamics（Crashtral），一款 15 億參數的物理基礎模型，可在數秒內預測完整車輛正面碰撞的變形、應力與應變，而非傳統模擬需數小時。以八款車輛的 4 萬次模擬預訓練，能跨設計泛化，微調所需模擬大幅減少；目前提供早期預覽，計畫 2027 年 1 月在 Hugging Face 開放權重。",
+      "analysis_en": "This marks a concrete step from language models into industrial physics simulation, showing foundation-model scaling can apply to finite-element crash data and cut iteration cycles for automakers. Key uncertainty remains real-world certification use, as it currently covers only frontal rigid-barrier impacts and partners like Stellantis are still evaluating against proprietary data.",
+      "analysis_zh": "這代表從語言模型跨入工業物理模擬的具體進展，顯示基礎模型縮放可套用至有限元素碰撞數據，縮短車廠迭代週期。關鍵不確定性在於實際認證用途，目前僅涵蓋正面剛性障礙撞擊，且 Stellantis 等夥伴仍在以專有數據評估。",
+      "quote": "Crashtral predicts a vehicle's full crash trajectory in a frontal impact scenario and generalizes crash physics across vehicles.",
+      "quote_zh": "Crashtral 預測車輛在正面撞擊情境下的完整碰撞軌跡，並跨車輛泛化碰撞物理。",
+      "importance": 4,
+      "first_seen": "2026-12-05T16:35:00Z",
+      "updated_at": "2026-12-05T16:35:01.875133+00:00",
+      "links": [
+        {
+          "label": "Mistral Blog",
+          "url": "https://mistral.ai/news/mistral-crash-dynamics/"
+        },
+        {
+          "label": "arXiv paper",
+          "url": "https://arxiv.org/abs/2612.04257"
+        }
+      ]
+    },
     {
       "id": "google-gemini-4-live-translate-2026-12-02",
       "story_id": "google-gemini-4-live-translate-2026-12-02",
       "category": "google",
       "source_type": "official_blog",
-      "title_en": "Google launches Gemini 4 Live and Gemini 4 Live Translate",
-      "title_zh": "Google 推出 Gemini 4 Live 與 Gemini 4 Live Translate",
-      "summary_en": "Google announced Gemini 4 Live and Gemini 4 Live Translate on December 2. Gemini 4 Live cuts time-to-first-audio by over 3x to 0.39 seconds versus the prior generation and adds optional high thinking, proactive video, and 2,000+ voices. Live Translate rolls out in Translate, Meet, and intelligent eyewear.",
-      "summary_zh": "Google 於 12 月 2 日宣布 Gemini 4 Live 與 Gemini 4 Live Translate。Gemini 4 Live 將首音時間較前代縮短超過 3 倍至 0.39 秒，並新增可選高思考、主動視訊與 2,000 多種聲音。Live Translate 在 Translate、Meet 與智慧眼鏡上推出。",
-      "analysis_en": "Faster native audio with optional reasoning and proactive vision narrows the gap between conversational speed and task reliability, especially for wearables and accessibility. Real-world latency and accuracy under noisy conditions remain the key open questions.",
-      "analysis_zh": "更快的原生音訊搭配可選推理與主動視覺，縮小對話速度與任務可靠性的差距，特別有利於穿戴裝置與無障礙場景。嘈雜環境下的實際延遲與準確度仍是關鍵未知。",
-      "quote": "Gemini 4 Live is over 3x faster (0.39s TTFA) compared to Gemini 3.8 Live",
-      "quote_zh": "Gemini 4 Live比Gemini 3.8 Live快逾3倍（0.39秒首音響應）",
-      "importance": 5,
-      "first_seen": "2026-12-04T16:35:02Z",
-      "updated_at": "2026-12-05T10:35:02.182326+00:00",
+      "title_en": "Google launches Gemini 4 Live and Gemini 4 Live Translate for faster real-time audio",
+      "title_zh": "Google 推出 Gemini 4 Live 與 Gemini 4 Live Translate，加速即時音訊",
+      "summary_en": "Google DeepMind introduced Gemini 4 Live and Gemini 4 Live Translate. Live cuts time-to-first-audio over 3x to 0.39s versus prior generation with optional high thinking and proactive video; Live Translate halves start latency across 70+ languages with better accuracy and echo reduction. Both are rolling out in AI Studio, Gemini Live API, the app, Search, Translate, Meet, and upcoming eyewear.",
+      "summary_zh": "Google DeepMind 推出 Gemini 4 Live 與 Gemini 4 Live Translate。Live 將首次音訊時間縮短超過 3 倍至 0.39 秒，並支援可選高思考與主動視訊；Live Translate 在 70 多種語言將啟動延遲減半，準確度更高並有回聲抑制。兩者正於 AI Studio、Gemini Live API、應用程式、Search、Translate、Meet 及即將推出的眼鏡中推出。",
+      "analysis_en": "Lower latency plus optional reasoning and proactive vision makes voice agents more practical for continuous tasks without awkward pauses. The broad surface rollout (Search Live, eyewear) increases reach, though real-world multilingual robustness and interruption handling still need independent verification beyond lab benchmarks.",
+      "analysis_zh": "更低延遲加上可選推理與主動視覺，讓語音代理在持續任務中更實用、減少尷尬停頓。廣泛表面推出（Search Live、眼鏡）擴大觸及，但真實世界多語言穩健性與中斷處理仍需獨立驗證。",
+      "quote": "Gemini 4 Live and Gemini 4 Live Translate deliver faster, higher-quality, real-time audio experiences with proactive video and live translation across 70+ languages and over 2,000 expressive voices.",
+      "quote_zh": "Gemini 4 Live 與 Gemini 4 Live Translate 提供更快、更高品質的即時音訊體驗，具備主動視訊與跨 70 多種語言的即時翻譯，以及超過 2000 種富表現力語音。",
+      "importance": 4,
+      "first_seen": "2026-12-05T16:35:00Z",
+      "updated_at": "2026-12-05T16:35:01.875133+00:00",
       "links": [
-        {
-          "label": "Google DeepMind / Google AI",
-          "url": "https://deepmind.google/blog/"
-        },
-        {
-          "label": "Sundar Pichai on X",
-          "url": "https://x.com/sundarpichai/status/2129009868380279120"
-        },
-        {
-          "label": "Google DeepMind Blog",
-          "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/"
-        },
         {
           "label": "Google Blog",
           "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
@@ -71,30 +62,49 @@
       ]
     },
     {
-      "id": "google-medgemma-2-2026-12-03",
-      "story_id": "google-medgemma-2-2026-12-03",
-      "category": "google",
-      "source_type": "official_blog",
-      "title_en": "Google releases open MedGemma 2 for healthcare developers",
-      "title_zh": "Google 發布開放 MedGemma 2 供醫療開發者使用",
-      "summary_en": "Google Research released MedGemma 2 on December 3 as its most capable open model for health AI developers, built on Gemma 4. It adds native tool calling for querying FHIR patient records, generating code for clinical scores, and citing guidelines, with dual deployment sizes.",
-      "summary_zh": "Google Research 於 12 月 3 日發布基於 Gemma 4 的 MedGemma 2，作為最有能力的開放健康 AI 模型。它新增原生工具呼叫以查詢 FHIR 病歷、生成臨床評分程式碼並引用指引，並提供雙部署規模。",
-      "analysis_en": "Open weights with tool use and dual deployment sizes lower the barrier for privacy-sensitive clinical agents that stay on-premises or on-device. Validation against local protocols and regulatory acceptance will determine real adoption.",
-      "analysis_zh": "開放權重搭配工具使用與雙規模部署，降低隱私敏感臨床 agent 在本地或裝置上的門檻。是否符合本地協議與監管接受度，將決定實際採用。",
-      "quote": "MedGemma 2 is our most advanced open model for health AI.",
-      "quote_zh": "MedGemma 2 是我們最先進的開放健康 AI 模型。",
+      "id": "anthropic-pretraining-loss-flops-pacing-2026-12-04",
+      "story_id": "anthropic-pretraining-loss-flops-pacing-2026-12-04",
+      "category": "anthropic",
+      "source_type": "official_x",
+      "title_en": "Anthropic discloses most 2026 Claude models trained under 1e26 FLOPs; argues loss alone insufficient for pacing",
+      "title_zh": "Anthropic 披露多數 2026 Claude 模型訓練低於 1e26 FLOPs；主張單靠損失不足以控速",
+      "summary_en": "Anthropic co-founder Sam McCandlish stated that most Claude models released in 2026, including frontier ones, were trained with less than 1e26 FLOPs. CSO Jared Kaplan published Anthropic’s pretraining loss curve in response to OpenAI’s proposal, arguing loss misses large RL-driven capability gains, can be gamed, and that compute thresholds alone are a weak proxy given algorithmic progress.",
+      "summary_zh": "Anthropic 共同創辦人 Sam McCandlish 表示，2026 年發布的多數 Claude 模型（含前沿者）訓練計算低於 1e26 FLOPs。CSO Jared Kaplan 發布 Anthropic 預訓練損失曲線回應 OpenAI 提案，主張損失錯過 RL 帶來的大幅能力提升、易被操弄，且在演算法進步下純計算門檻是弱代理。",
+      "analysis_en": "Public loss curves and FLOPs disclosure increase transparency on efficiency gains and challenge compute-only regulatory triggers such as California’s SB 53 threshold. The exchange highlights ongoing debate on multi-metric pacing (capability indices, monitor evasion, AI-accelerated research) versus single-metric limits, without resolving which framework labs will actually adopt.",
+      "analysis_zh": "公開損失曲線與 FLOPs 披露提升效率增益透明度，並挑戰純計算監管觸發（如加州 SB 53 門檻）。此交流凸顯多指標控速（能力指數、監控規避、AI 加速研究）與單指標限制的持續辯論，尚未解決實驗室實際採用哪套框架。",
+      "quote": "Most of the Claude models we released this year, including ones that have pushed the frontier of capabilities, were trained with less compute than 1e26 FLOPs.",
+      "quote_zh": "我們今年發布的多數 Claude 模型，包括推動能力前沿的那些，訓練計算低於 1e26 FLOPs。",
       "importance": 4,
-      "first_seen": "2026-12-04T16:35:02Z",
-      "updated_at": "2026-12-05T10:35:02.182326+00:00",
+      "first_seen": "2026-12-05T16:35:00Z",
+      "updated_at": "2026-12-05T16:35:01.875133+00:00",
       "links": [
         {
-          "label": "Google Research / DeepMind",
-          "url": "https://deepmind.google/blog/"
+          "label": "Sam McCandlish on X",
+          "url": "https://x.com/Sam_McCandlish/status/2128954716768104668"
         },
         {
-          "label": "Google Research Blog",
-          "url": "https://research.google/blog/medgemma-2/"
-        },
+          "label": "Coverage of Kaplan note",
+          "url": "https://cryptobriefing.com/anthropic-pretraining-loss-curve-ai-pacing/"
+        }
+      ]
+    },
+    {
+      "id": "google-medgemma-2-open-healthcare-2026-12-03",
+      "story_id": "google-medgemma-2-open-healthcare-2026-12-03",
+      "category": "google",
+      "source_type": "official_blog",
+      "title_en": "Google releases MedGemma 2, open models for clinical AI tools",
+      "title_zh": "Google 發布 MedGemma 2，開放臨床 AI 工具模型",
+      "summary_en": "Google released MedGemma 2, its most advanced open model for health AI, built on Gemma 4. The 26B MoE (activating 4B) and E4B variants support reasoning, summarization, imaging, and tool use, enabling offline or local clinical applications that query histories and guidelines while keeping data on-device or in controlled environments.",
+      "summary_zh": "Google 發布 MedGemma 2，其最先進的健康 AI 開放模型，建基於 Gemma 4。26B MoE（啟動 4B）與 E4B 變體支援推理、摘要、影像與工具使用，讓離線或本地臨床應用可查詢病歷與指引，同時將數據留在裝置或受控環境。",
+      "analysis_en": "Open weights lower the barrier for specialized healthcare tooling that can run privately, which matters for regulated or low-connectivity settings. Adoption will depend on real clinical validation and how well the models handle local guidelines and languages beyond the training distribution.",
+      "analysis_zh": "開放權重降低可私密運行的專門醫療工具門檻，對受監管或低連線環境有意義。採用將取決於真實臨床驗證，以及模型處理訓練分佈外本地指引與語言的能力。",
+      "quote": "Developers can now use MedGemma 2 to build adaptable clinical tools that clinicians can use to query patient histories and cite hospital guidelines, all while running entirely offline.",
+      "quote_zh": "開發者現在可使用 MedGemma 2 建構可適配的臨床工具，讓臨床人員查詢病患病史並引用醫院指引，且能完全離線運行。",
+      "importance": 3,
+      "first_seen": "2026-12-05T16:35:00Z",
+      "updated_at": "2026-12-05T16:35:01.875133+00:00",
+      "links": [
         {
           "label": "Google Blog",
           "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"
@@ -102,30 +112,22 @@
       ]
     },
     {
-      "id": "google-cellgemma-2026-12-01",
-      "story_id": "google-cellgemma-2026-12-01",
+      "id": "google-cellgemma-open-biology-2026-12-01",
+      "story_id": "google-cellgemma-open-biology-2026-12-01",
       "category": "google",
       "source_type": "official_blog",
-      "title_en": "Google DeepMind open-sources CellGemma for cellular response prediction",
-      "title_zh": "Google DeepMind 開源 CellGemma 用於細胞反應預測",
-      "summary_en": "Google DeepMind introduced CellGemma on December 1, an open foundation model built on Gemma 4 E4B that predicts how human cells respond to drugs, cytokines, CRISPR perturbations, and treatments. Trained on over 564 million cell states, it reports strong generalization.",
-      "summary_zh": "Google DeepMind 於 12 月 1 日推出基於 Gemma 4 E4B 的開放基礎模型 CellGemma，可預測人類細胞對藥物、細胞因子、CRISPR 干擾與治療的反應。模型在超過 5.64 億細胞狀態上訓練，並報告良好泛化能力。",
-      "analysis_en": "A lightweight open model that generalizes across perturbations could accelerate early virtual screening in oncology and reduce wet-lab cycles. Transfer to other diseases and independent validation remain the main uncertainties.",
-      "analysis_zh": "輕量開放模型若能跨干擾泛化，可加速腫瘤早期虛擬篩選並減少濕實驗週期。轉移至其他疾病與獨立驗證仍是主要不確定性。",
-      "quote": "CellGemma predicts how human cells respond to drugs, cytokines, CRISPR perturbations, and treatments.",
-      "quote_zh": "CellGemma 預測人類細胞對藥物、細胞激素、CRISPR 干擾與治療的反應。",
-      "importance": 4,
-      "first_seen": "2026-12-04T16:35:02Z",
-      "updated_at": "2026-12-05T10:35:02.182326+00:00",
+      "title_en": "Google DeepMind releases CellGemma open model for predicting cell responses",
+      "title_zh": "Google DeepMind 發布 CellGemma 開放模型，預測細胞反應",
+      "summary_en": "Google DeepMind introduced CellGemma, a small open foundation model on the Gemma 4 E4B architecture trained on over 564 million cell states. It predicts how human cells respond to drugs, cytokines, CRISPR perturbations, and real treatments, enabling virtual screening on a single workstation GPU; it helped identify candidates that sensitize resistant tumor cells to CAR-T in lab-verified work.",
+      "summary_zh": "Google DeepMind 推出 CellGemma，建基於 Gemma 4 E4B 架構的小型開放基礎模型，以超過 5.64 億細胞狀態訓練。它預測人類細胞對藥物、細胞因子、CRISPR 擾動與真實治療的反應，可在單張工作站 GPU 進行虛擬篩選；在實驗室驗證工作中協助識別使抗性腫瘤細胞對 CAR-T 敏感的候選。",
+      "analysis_en": "A lightweight, gene-tokenized open model that runs locally could broaden access to virtual drug screening for academic and smaller labs. Whether predictions consistently translate to wet-lab success beyond the reported CAR-T case remains the main open question.",
+      "analysis_zh": "輕量、以基因標記的開放模型可本地運行，可能擴大學術與較小實驗室對虛擬藥物篩選的近用。預測是否能持續轉化為濕實驗成功（超出已報導的 CAR-T 案例）仍是主要開放問題。",
+      "quote": "Our new open model predicts how human cells respond to candidate treatments.",
+      "quote_zh": "我們的新開放模型預測人類細胞如何回應候選治療。",
+      "importance": 3,
+      "first_seen": "2026-12-05T16:35:00Z",
+      "updated_at": "2026-12-05T16:35:01.875133+00:00",
       "links": [
-        {
-          "label": "Google DeepMind Blog",
-          "url": "https://deepmind.google/blog/"
-        },
-        {
-          "label": "Google DeepMind Blog",
-          "url": "https://deepmind.google/blog/cellgemma/"
-        },
         {
           "label": "Google Blog",
           "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
@@ -133,145 +135,21 @@
       ]
     },
     {
-      "id": "anthropic-aws-claude-on-prem-ai-factories-2026-12-02",
-      "story_id": "anthropic-aws-claude-on-prem-ai-factories-2026-12-02",
-      "category": "anthropic",
-      "source_type": "official_blog",
-      "title_en": "Anthropic and AWS bring Claude on-premises via AI Factories",
-      "title_zh": "Anthropic 與 AWS 透過 AI Factories 將 Claude 帶至本地部署",
-      "summary_en": "At AWS re:Invent on December 2, Anthropic and AWS announced that Claude models can now run on-premises inside customer data centers through AWS AI Factories and Amazon Bedrock. Inference stays within the customer’s perimeter using Nitro v7 isolation.",
-      "summary_zh": "12 月 2 日 AWS re:Invent 上，Anthropic 與 AWS 宣布 Claude 模型現可透過 AWS AI Factories 與 Amazon Bedrock 在客戶資料中心本地運行。推論使用 Nitro v7 隔離，全程留在客戶邊界內。",
-      "analysis_en": "This expands Claude to regulated and sovereignty-constrained workloads that previously could not leave customer premises. Deployment timelines, pricing, and exact model availability will determine how quickly enterprises adopt it.",
-      "analysis_zh": "此舉將 Claude 擴展至先前無法離開客戶端的受監管與主權限制工作負載。部署時程、定價與確切模型可用性將決定企業採用速度。",
-      "quote": "Claude models can now run on-premises inside customer data centers through AWS AI Factories.",
-      "quote_zh": "Claude 模型現在可透過 AWS AI Factories 在客戶資料中心內本地運行。",
-      "importance": 4,
-      "first_seen": "2026-12-04T16:35:02Z",
-      "updated_at": "2026-12-05T10:35:02.182326+00:00",
-      "links": [
-        {
-          "label": "Anthropic / AWS",
-          "url": "https://www.anthropic.com/news"
-        },
-        {
-          "label": "Anthropic / AWS Announcement",
-          "url": "https://www.anthropic.com/news/claude-on-premises-aws-ai-factories"
-        },
-        {
-          "label": "Anthropic",
-          "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories"
-        },
-        {
-          "label": "AWS What's New",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/"
-        }
-      ]
-    },
-    {
-      "id": "mistral-crashtral-physics-model-2026-12-03",
-      "story_id": "mistral-crashtral-physics-model-2026-12-03",
-      "category": "frontier_other",
-      "source_type": "official_x",
-      "title_en": "Mistral launches Crashtral physics foundation model for crash simulation",
-      "title_zh": "Mistral 推出 Crashtral 物理基礎模型用於碰撞模擬",
-      "summary_en": "Mistral announced Mistral Crash Dynamics (Crashtral) on December 3, its first physics foundation model. Trained on 40,000 full-vehicle frontal-impact simulations across eight designs, the largest 1.5B-parameter version predicts deformation and stress in seconds; open weights are planned for January.",
-      "summary_zh": "Mistral 於 12 月 3 日宣布首個物理基礎模型 Mistral Crash Dynamics（Crashtral）。最大 15 億參數版本在八種設計、4 萬次全車正面碰撞模擬上訓練，可在數秒內預測變形與應力；開放權重預計 1 月釋出。",
-      "analysis_en": "Demonstrating scaling laws in a non-language physics domain suggests foundation models can accelerate industrial design loops beyond text. Scope is currently limited to frontal impacts, and independent validation against physical tests is still needed.",
-      "analysis_zh": "在非語言物理領域展現縮放法則，顯示基礎模型可加速文字以外的工業設計循環。目前範圍限於正面碰撞，仍需與實體測試的獨立驗證。",
-      "quote": "Crashtral predicts a full-vehicle impact in seconds instead of up to 24 hours, including how the structure moves, deforms and carries stress in a frontal impact.",
-      "quote_zh": "Crashtral 可在數秒內預測全車碰撞，而非長達 24 小時，包含結構如何移動、變形並在正面撞擊中承載應力。",
-      "importance": 4,
-      "first_seen": "2026-12-04T16:35:02Z",
-      "updated_at": "2026-12-05T10:35:02.182326+00:00",
-      "links": [
-        {
-          "label": "Mistral AI on X",
-          "url": "https://x.com/MistralAI"
-        },
-        {
-          "label": "Mistral Blog / X",
-          "url": "https://mistral.ai/news/crashtral"
-        },
-        {
-          "label": "Mistral Blog",
-          "url": "https://mistral.ai/news/mistral-crash-dynamics/"
-        }
-      ]
-    },
-    {
-      "id": "google-gemini-4-neon-usage-metrics-2026-12-05",
-      "story_id": "google-gemini-4-neon-usage-metrics-2026-12-05",
-      "category": "google",
-      "source_type": "official_x",
-      "title_en": "Sundar Pichai reports strong Gemini 4 Neon usage metrics",
-      "title_zh": "Sundar Pichai 報告 Gemini 4 Neon 強勁使用數據",
-      "summary_en": "On December 5 Sundar Pichai posted that Gemini 4 Neon has crossed 100 trillion cumulative API tokens in under three weeks, 50% faster than prior models, with Antigravity DAUs up over 60%. Since Gemini 4 launch, Google AI Ultra paid subscriptions have more than doubled and Gemini app usage is at all-time highs.",
-      "summary_zh": "12 月 5 日 Sundar Pichai 發文表示，Gemini 4 Neon 在不到三週內累計 API token 已突破 100 兆，比先前模型快 50%，Antigravity 日活躍用戶增長超過 60%。自 Gemini 4 推出以來，Google AI Ultra 付費訂閱翻倍以上，Gemini App 使用量達歷史新高。",
-      "analysis_en": "Rapid token accumulation and subscriber growth signal commercial traction for the efficient Gemini 4 tier, but cumulative tokens alone do not reveal revenue mix or retention. Sustained growth will depend on how well Neon holds share against rivals in coding and agent workloads.",
-      "analysis_zh": "token 快速累積與訂閱成長顯示高效 Gemini 4 層級已有商業牽引力，但累計 token 無法反映營收結構或留存率。後續能否在程式與 agent 工作負載中維持份額，仍是關鍵。",
-      "quote": "Seeing amazing momentum since launching Gemini 4 Neon two weeks ago. Neon crossed 100T cumulative tokens on our APIs, 50% faster than any of our prior models, and @Antigravity daily active users are now up over 60%+ and growing!",
-      "quote_zh": "自兩週前推出 Gemini 4 Neon 以來，勢頭驚人。Neon 累計 API token 已突破 100 兆，比先前任何模型快 50%，@Antigravity 日活躍用戶增長超過 60% 且持續上升！",
-      "importance": 3,
-      "first_seen": "2026-12-05T04:35:01Z",
-      "updated_at": "2026-12-05T10:35:02.182326+00:00",
-      "links": [
-        {
-          "label": "Sundar Pichai on X",
-          "url": "https://x.com/sundarpichai/status/2129009868380279120"
-        },
-        {
-          "label": "9to5Google",
-          "url": "https://9to5google.com/2026/12/04/gemini-4-neon-pushes-usage-to-all-time-highs-sundar-pichai-says/"
-        }
-      ]
-    },
-    {
-      "id": "anthropic-nasdaq-100-inclusion-2026-12-04",
-      "story_id": "anthropic-nasdaq-100-inclusion-2026-12-04",
-      "category": "anthropic",
-      "source_type": "news",
-      "title_en": "Anthropic to join Nasdaq-100 on December 21",
-      "title_zh": "Anthropic 將於 12 月 21 日納入那斯達克 100",
-      "summary_en": "Nasdaq announced that Anthropic will join the Nasdaq-100 before the market open on December 21 under its Fast Entry rule for large new listings. The inclusion coincides with the annual December reconstitution; JPMorgan estimated roughly $12.7 billion in index fund buying.",
-      "summary_zh": "那斯達克宣布 Anthropic 將依快速納入規則，於 12 月 21 日開市前加入那斯達克 100。此次納入與年度重組同時進行，JPMorgan 估計指數基金約需買入 127 億美元。",
-      "analysis_en": "Index inclusion typically triggers mechanical buying from passive funds and raises visibility for a pure-play AI company. The actual price impact remains uncertain given limited free float and broader tech volatility.",
-      "analysis_zh": "指數納入通常會觸發被動基金機械性買盤，並提升純 AI 公司能見度。由於流通股有限且科技股波動大，實際價格影響仍不確定。",
-      "quote": "",
-      "quote_zh": "",
-      "importance": 3,
-      "first_seen": "2026-12-04T22:35:01Z",
-      "updated_at": "2026-12-05T10:35:02.182326+00:00",
-      "links": [
-        {
-          "label": "Nasdaq announcement via Bloomberg / FT",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-to-join-nasdaq-100-at-annual-index-review"
-        },
-        {
-          "label": "Nasdaq Announcement",
-          "url": "https://www.nasdaq.com"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/anthropic-secures-nasdaq-100-spot-after-volatile-post-ipo-ride-2026-12-04/"
-        }
-      ]
-    },
-    {
-      "id": "openai-california-chatgpt-enterprise-2026-12-04",
-      "story_id": "openai-california-chatgpt-enterprise-2026-12-04",
+      "id": "openai-california-chatgpt-enterprise-deal-2026-12-04",
+      "story_id": "openai-california-chatgpt-enterprise-deal-2026-12-04",
       "category": "openai",
       "source_type": "official_blog",
-      "title_en": "OpenAI offers ChatGPT Enterprise to California agencies with no platform fee and 50% usage discount",
-      "title_zh": "OpenAI 為加州機構提供無平台費、使用費半價的 ChatGPT Enterprise",
-      "summary_en": "On December 4 OpenAI announced a statewide agreement making ChatGPT Enterprise available to eligible California state and local agencies with no monthly platform fee per user and a 50% discount on usage. There is no minimum seat count or spending commitment.",
-      "summary_zh": "12 月 4 日 OpenAI 宣布與加州達成全州協議，符合資格的州與地方政府機構可使用 ChatGPT Enterprise，免收每月每用戶平台費，使用費打五折，且無最低席次或消費門檻。",
-      "analysis_en": "Removing the per-user platform fee and cutting usage pricing lowers the entry barrier for public-sector experimentation in a large state. Actual adoption will hinge on how many agencies prioritize the tools amid existing budget and security constraints.",
-      "analysis_zh": "取消每用戶平台費並降低使用定價，降低大型州公共部門實驗門檻。實際採用仍取決於各機構在預算與安全限制下的優先排序。",
+      "title_en": "OpenAI expands discounted ChatGPT Enterprise access for California agencies",
+      "title_zh": "OpenAI 擴大加州機構折扣 ChatGPT Enterprise 存取",
+      "summary_en": "OpenAI announced a statewide agreement making ChatGPT Enterprise available to eligible California state and local government agencies with no monthly per-user platform fee and a 50% discount on usage, with no minimum seats or spend. The deal sits under the broader OneGov 2.0 framework and follows a similar Anthropic arrangement.",
+      "summary_zh": "OpenAI 宣布州級協議，讓符合資格的加州州與地方機構可使用 ChatGPT Enterprise，無每月每使用者平台費、使用量 5 折，且無最低座位或花費要求。此交易屬於更廣的 OneGov 2.0 框架，並跟隨類似的 Anthropic 安排。",
+      "analysis_en": "Removing seat fees and offering usage discounts lowers the procurement barrier for public-sector pilots, potentially accelerating government AI adoption. Actual uptake and measured productivity gains are still unknown, and the arrangement exists alongside ongoing state litigation involving OpenAI.",
+      "analysis_zh": "移除座位費並提供使用折扣，降低公共部門試點採購門檻，可能加速政府 AI 採用。實際採用與可衡量生產力增益仍未知，且此安排與涉及 OpenAI 的州訴訟並存。",
       "quote": "Eligible California state and local government agencies can use ChatGPT Enterprise with no monthly platform fee per user and receive a 50% discount on usage, with no minimum seat count or spending commitment.",
-      "quote_zh": "符合資格的加州州與地方政府機構可使用 ChatGPT Enterprise，免收每月每用戶平台費，使用費享五折優惠，且無最低席次或消費承諾。",
+      "quote_zh": "符合資格的加州州與地方政府機構可使用 ChatGPT Enterprise，無每月每使用者平台費，並獲得使用量 50% 折扣，無最低座位數或花費承諾。",
       "importance": 3,
-      "first_seen": "2026-12-04T22:35:01Z",
-      "updated_at": "2026-12-05T10:35:02.182326+00:00",
+      "first_seen": "2026-12-05T16:35:00Z",
+      "updated_at": "2026-12-05T16:35:01.875133+00:00",
       "links": [
         {
           "label": "OpenAI Blog",
@@ -280,149 +158,25 @@
       ]
     },
     {
-      "id": "xai-grok-build-post-quantum-migration-2026-12-05",
-      "story_id": "xai-grok-build-post-quantum-migration-2026-12-05",
+      "id": "xai-elon-gpu-rental-prices-inference-2026-12-05",
+      "story_id": "xai-elon-gpu-rental-prices-inference-2026-12-05",
       "category": "xai",
-      "source_type": "official_blog",
-      "title_en": "Grok Build launches post-quantum cryptography migration project with $1,000 credits",
-      "title_zh": "Grok Build 推出後量子密碼遷移專案並提供 1,000 美元額度",
-      "summary_en": "On December 4–5 Grok Build released a Post-Quantum Upgrade Project template that orchestrates agents to audit codebases against NSA guidance, build migration plans, and open upgrade PRs. Eligible Teams and Enterprise organizations receive a one-time $1,000 credit for model usage on the project.",
-      "summary_zh": "12 月 4–5 日 Grok Build 推出後量子升級專案模板，協調 agent 依 NSA 指引稽核程式庫、制定遷移計畫並開立升級 PR。符合資格的 Teams 與 Enterprise 組織可獲一次性 1,000 美元模型使用額度。",
-      "analysis_en": "The template turns a multi-year cryptography migration into an agent-assisted workflow with immediate credits, lowering the practical barrier for teams responding to the NSA advisory. Effectiveness will depend on how accurately the agents inventory and prioritize real-world cryptographic dependencies.",
-      "analysis_zh": "此模板將多年密碼遷移轉為 agent 輔助流程並提供即時額度，降低團隊因應 NSA 建議的實務門檻。效果取決於 agent 能否準確盤點並優先處理真實密碼依賴。",
-      "quote": "A new Grok Build Project template coordinates agents to audit your codebase, build a prioritized migration plan, and open upgrade PRs your team can collaborate on and review.",
-      "quote_zh": "新的 Grok Build 專案模板協調 agent 稽核程式庫、建立優先遷移計畫，並開立團隊可協作審核的升級 PR。",
+      "source_type": "official_x",
+      "title_en": "Elon Musk notes rising GPU rental prices for large blocks; seeks inference capacity for Grok",
+      "title_zh": "Elon Musk 指出大型區塊 GPU 租賃價格上漲；尋求 Grok 推論容量",
+      "summary_en": "Elon Musk posted that SpaceX is seeing GPU rental prices increase significantly for large blocks with high-quality networking, while prices fall for smaller blocks under ~5000 GPUs where network speed is less critical. He stated the company wants to rent AI/SI compute for Grok inference so all unrented Colossus 2 capacity can focus on training.",
+      "summary_zh": "Elon Musk 發文表示，SpaceX 見到具備高品質網路的大型 GPU 區塊租賃價格顯著上漲，而約 5000 張以下、網路速度不那麼重要的小區塊價格則下降。他表示公司希望租用 AI/SI 計算用於 Grok 推論，以便所有未租用的 Colossus 2 容量專注訓練。",
+      "analysis_en": "The post signals continued tight supply for high-end clustered GPUs even as smaller configurations soften, and shows xAI prioritizing training capacity on its own infrastructure while outsourcing inference. Whether external rental meaningfully frees Colossus 2 or simply reflects current market pricing remains to be seen.",
+      "analysis_zh": "此帖顯示高階叢集 GPU 供應仍緊，即使較小配置價格軟化，並顯示 xAI 優先將自有基礎設施用於訓練、同時外包推論。外部租賃是否真正釋放 Colossus 2，或僅反映當前市場定價，仍有待觀察。",
+      "quote": "SpaceX is seeing GPU rental prices increase significantly for large blocks of GPUs with high-quality networking. ... We ourselves desperately want to rent AI/SI compute for Grok inference, so that we can focus all unrented Colossus 2 on training!",
+      "quote_zh": "SpaceX 見到具備高品質網路的大型 GPU 區塊租賃價格顯著上漲。……我們自己非常想租用 AI/SI 計算用於 Grok 推論，以便將所有未租用的 Colossus 2 專注於訓練！",
       "importance": 3,
-      "first_seen": "2026-12-05T10:35:02Z",
-      "updated_at": "2026-12-05T10:35:02.182326+00:00",
+      "first_seen": "2026-12-05T16:35:00Z",
+      "updated_at": "2026-12-05T16:35:01.875133+00:00",
       "links": [
         {
-          "label": "Grok / xAI Blog",
-          "url": "https://grok.com/news/post-quantum-migration-with-grok-build"
-        }
-      ]
-    },
-    {
-      "id": "anthropic-terraform-provider-2026-12-03",
-      "story_id": "anthropic-terraform-provider-2026-12-03",
-      "category": "anthropic",
-      "source_type": "official_blog",
-      "title_en": "Anthropic launches Terraform provider in beta for Claude Platform and Managed Agents",
-      "title_zh": "Anthropic 推出 Claude 平台與 Managed Agents 的 Terraform Provider 公開測試版",
-      "summary_en": "On December 3 Anthropic released its official Terraform provider (anthropics/anthropic v0.1.0) in public beta. It lets teams manage workspaces, service accounts, federation rules, and Claude Managed Agents (agents, environments, vaults, skills) as code.",
-      "summary_zh": "12 月 3 日 Anthropic 發布官方 Terraform provider（anthropics/anthropic v0.1.0）公開測試版，讓團隊以程式碼管理工作區、服務帳戶、聯邦規則與 Claude Managed Agents（agents、環境、vault、skills）。",
-      "analysis_en": "Infrastructure-as-code for agents lowers operational friction for enterprises already using Terraform, but early beta status means state-file sensitivity and limited coverage still require careful review.",
-      "analysis_zh": "為 agent 提供基礎架構即程式碼，降低已使用 Terraform 的企業營運摩擦，但早期測試版狀態代表狀態檔敏感度與覆蓋範圍有限，仍需仔細檢視。",
-      "quote": "The Anthropic Terraform provider is now in public beta. Define Claude Managed Agents, workspaces, and members as code.",
-      "quote_zh": "Anthropic Terraform提供者現已公開測試。將Claude Managed Agents、工作區與成員定義為程式碼。",
-      "importance": 3,
-      "first_seen": "2026-12-05T04:35:01Z",
-      "updated_at": "2026-12-05T10:35:02.182326+00:00",
-      "links": [
-        {
-          "label": "Anthropic Changelog / Docs",
-          "url": "https://claude.com/changelog"
-        },
-        {
-          "label": "Terraform Registry",
-          "url": "https://registry.terraform.io/providers/anthropics/anthropic/latest/docs"
-        }
-      ]
-    },
-    {
-      "id": "openai-foundation-frontier-for-all-2026-12-03",
-      "story_id": "openai-foundation-frontier-for-all-2026-12-03",
-      "category": "openai",
-      "source_type": "official_blog",
-      "title_en": "OpenAI Foundation commits $100M to Frontier for All nonprofit program",
-      "title_zh": "OpenAI Foundation 承諾 1 億美元投入 Frontier for All 非營利計畫",
-      "summary_en": "On December 3 the OpenAI Foundation announced Frontier for All, a $100 million commitment to help mission-driven organizations build lasting AI capabilities. The program combines embedded technical talent, flexible funding, and hands-on expertise.",
-      "summary_zh": "12 月 3 日 OpenAI Foundation 宣布 Frontier for All，承諾投入 1 億美元協助使命導向組織建立持久 AI 能力。計畫結合嵌入式技術人才、彈性資金與實務專業。",
-      "analysis_en": "A large dedicated nonprofit capacity-building pool is distinct from product grants or research partnerships. Outcomes will depend on how effectively technical talent and funding translate into durable internal capabilities.",
-      "analysis_zh": "大型專屬非營利能力建設池與產品補助或研究合作不同。成果取決於技術人才與資金能否有效轉化為持久內部能力。",
-      "quote": "Frontier for All is a $100 million commitment to help mission-driven organizations build lasting AI capabilities.",
-      "quote_zh": "Frontier for All 是 1 億美元的承諾，協助使命導向組織建立持久的 AI 能力。",
-      "importance": 3,
-      "first_seen": "2026-12-04T16:35:02Z",
-      "updated_at": "2026-12-05T10:35:02.182326+00:00",
-      "links": [
-        {
-          "label": "OpenAI",
-          "url": "https://openai.com/news"
-        },
-        {
-          "label": "OpenAI News",
-          "url": "https://openai.com/news/"
-        },
-        {
-          "label": "OpenAI Foundation",
-          "url": "https://openai.com/index/frontier-for-all"
-        },
-        {
-          "label": "OpenAI on X",
-          "url": "https://x.com/OpenAI/status/2128580034936087028"
-        }
-      ]
-    },
-    {
-      "id": "openai-spacex-grok-build-agreement-2026-12-02",
-      "story_id": "openai-spacex-grok-build-agreement-2026-12-02",
-      "category": "openai",
-      "source_type": "official_blog",
-      "title_en": "OpenAI and SpaceX reach new agreement to keep models in Grok Build",
-      "title_zh": "OpenAI 與 SpaceX 達成新協議，維持模型在 Grok Build 可用",
-      "summary_en": "On December 2 OpenAI announced a new agreement with SpaceX that keeps OpenAI models, including Astra, available in Grok Build (formerly Cursor). The companies cited technical progress that allows continued access in a widely used developer environment.",
-      "summary_zh": "12 月 2 日 OpenAI 宣布與 SpaceX 達成新協議，讓包含 Astra 在內的 OpenAI 模型繼續在 Grok Build（原 Cursor）可用。雙方引用技術進展，使廣用開發環境能持續存取。",
-      "analysis_en": "Preserving multi-model access in a popular coding environment reduces immediate fragmentation for developers. The durability of the technical safeguards and commercial terms was not detailed.",
-      "analysis_zh": "在熱門程式環境中維持多模型存取，降低開發者立即碎片化。技術防護與商業條款的持久性未詳述。",
-      "quote": "A new agreement with SpaceX keeps OpenAI models available in Grok Build.",
-      "quote_zh": "與 SpaceX 的新協議讓 OpenAI 模型繼續在 Grok Build 中可用。",
-      "importance": 3,
-      "first_seen": "2026-12-04T16:35:02Z",
-      "updated_at": "2026-12-05T10:35:02.182326+00:00",
-      "links": [
-        {
-          "label": "OpenAI",
-          "url": "https://openai.com/news"
-        },
-        {
-          "label": "OpenAI News",
-          "url": "https://openai.com/news/"
-        },
-        {
-          "label": "OpenAI Blog",
-          "url": "https://openai.com/index/openai-spacex-grok-build"
-        },
-        {
-          "label": "OpenAI on X",
-          "url": "https://x.com/OpenAI/status/2128275305320399293"
-        }
-      ]
-    },
-    {
-      "id": "anthropic-inference-hooks-file-checks-2026-12-04",
-      "story_id": "anthropic-inference-hooks-file-checks-2026-12-04",
-      "category": "anthropic",
-      "source_type": "official_blog",
-      "title_en": "Anthropic adds file checks to Inference hooks in beta",
-      "title_zh": "Anthropic 在 Inference hooks 新增檔案檢查（測試版）",
-      "summary_en": "On December 4 Anthropic announced that Inference hooks can now check uploaded files in beta. An organization's endpoint can deny covered file uploads in claude.ai before Claude stores them, using file details, Microsoft sensitivity labels, and other signals.",
-      "summary_zh": "12 月 4 日 Anthropic 宣布 Inference hooks 現可在測試版檢查上傳檔案。組織端點可在 Claude 儲存前，依檔案細節、Microsoft 敏感標籤等訊號拒絕 claude.ai 上的受覆蓋檔案上傳。",
-      "analysis_en": "Pre-storage file denial gives enterprises an earlier control point for sensitive uploads than post-hoc scanning. Effectiveness depends on how comprehensively the endpoint classifies content and handles edge cases.",
-      "analysis_zh": "儲存前拒絕檔案為企業提供比事後掃描更早的敏感上傳控制點。效果取決於端點分類內容的完整度與邊界情況處理。",
-      "quote": "File checks, now in beta for Inference hooks, let your organization's endpoint deny covered file uploads in claude.ai before Claude stores them.",
-      "quote_zh": "檔案檢查現在在推理 hooks 中為測試版，讓您的組織端點可在 Claude 儲存前拒絕 claude.ai 中的受覆蓋檔案上傳。",
-      "importance": 2,
-      "first_seen": "2026-12-04T22:35:01Z",
-      "updated_at": "2026-12-05T10:35:02.182326+00:00",
-      "links": [
-        {
-          "label": "Anthropic Changelog",
-          "url": "https://claude.com/changelog"
-        },
-        {
-          "label": "Claude Changelog",
-          "url": "https://claude.com/changelog/inference-hooks-check-uploaded-files"
+          "label": "Elon Musk on X",
+          "url": "https://x.com/elonmusk/status/2129238004443009475"
         }
       ]
     }
@@ -430,217 +184,54 @@
   "categories": {
     "openai": [
       {
-        "id": "openai-california-chatgpt-enterprise-2026-12-04",
-        "story_id": "openai-california-chatgpt-enterprise-2026-12-04",
+        "id": "openai-california-chatgpt-enterprise-deal-2026-12-04",
+        "story_id": "openai-california-chatgpt-enterprise-deal-2026-12-04",
         "category": "openai",
         "source_type": "official_blog",
-        "title_en": "OpenAI offers ChatGPT Enterprise to California agencies with no platform fee and 50% usage discount",
-        "title_zh": "OpenAI 為加州機構提供無平台費、使用費半價的 ChatGPT Enterprise",
-        "summary_en": "On December 4 OpenAI announced a statewide agreement making ChatGPT Enterprise available to eligible California state and local agencies with no monthly platform fee per user and a 50% discount on usage. There is no minimum seat count or spending commitment.",
-        "summary_zh": "12 月 4 日 OpenAI 宣布與加州達成全州協議，符合資格的州與地方政府機構可使用 ChatGPT Enterprise，免收每月每用戶平台費，使用費打五折，且無最低席次或消費門檻。",
-        "analysis_en": "Removing the per-user platform fee and cutting usage pricing lowers the entry barrier for public-sector experimentation in a large state. Actual adoption will hinge on how many agencies prioritize the tools amid existing budget and security constraints.",
-        "analysis_zh": "取消每用戶平台費並降低使用定價，降低大型州公共部門實驗門檻。實際採用仍取決於各機構在預算與安全限制下的優先排序。",
+        "title_en": "OpenAI expands discounted ChatGPT Enterprise access for California agencies",
+        "title_zh": "OpenAI 擴大加州機構折扣 ChatGPT Enterprise 存取",
+        "summary_en": "OpenAI announced a statewide agreement making ChatGPT Enterprise available to eligible California state and local government agencies with no monthly per-user platform fee and a 50% discount on usage, with no minimum seats or spend. The deal sits under the broader OneGov 2.0 framework and follows a similar Anthropic arrangement.",
+        "summary_zh": "OpenAI 宣布州級協議，讓符合資格的加州州與地方機構可使用 ChatGPT Enterprise，無每月每使用者平台費、使用量 5 折，且無最低座位或花費要求。此交易屬於更廣的 OneGov 2.0 框架，並跟隨類似的 Anthropic 安排。",
+        "analysis_en": "Removing seat fees and offering usage discounts lowers the procurement barrier for public-sector pilots, potentially accelerating government AI adoption. Actual uptake and measured productivity gains are still unknown, and the arrangement exists alongside ongoing state litigation involving OpenAI.",
+        "analysis_zh": "移除座位費並提供使用折扣，降低公共部門試點採購門檻，可能加速政府 AI 採用。實際採用與可衡量生產力增益仍未知，且此安排與涉及 OpenAI 的州訴訟並存。",
         "quote": "Eligible California state and local government agencies can use ChatGPT Enterprise with no monthly platform fee per user and receive a 50% discount on usage, with no minimum seat count or spending commitment.",
-        "quote_zh": "符合資格的加州州與地方政府機構可使用 ChatGPT Enterprise，免收每月每用戶平台費，使用費享五折優惠，且無最低席次或消費承諾。",
+        "quote_zh": "符合資格的加州州與地方政府機構可使用 ChatGPT Enterprise，無每月每使用者平台費，並獲得使用量 50% 折扣，無最低座位數或花費承諾。",
         "importance": 3,
-        "first_seen": "2026-12-04T22:35:01Z",
-        "updated_at": "2026-12-05T10:35:02.182326+00:00",
+        "first_seen": "2026-12-05T16:35:00Z",
+        "updated_at": "2026-12-05T16:35:01.875133+00:00",
         "links": [
           {
             "label": "OpenAI Blog",
             "url": "https://openai.com/index/expanding-ai-access-california-government/"
           }
         ]
-      },
-      {
-        "id": "openai-foundation-frontier-for-all-2026-12-03",
-        "story_id": "openai-foundation-frontier-for-all-2026-12-03",
-        "category": "openai",
-        "source_type": "official_blog",
-        "title_en": "OpenAI Foundation commits $100M to Frontier for All nonprofit program",
-        "title_zh": "OpenAI Foundation 承諾 1 億美元投入 Frontier for All 非營利計畫",
-        "summary_en": "On December 3 the OpenAI Foundation announced Frontier for All, a $100 million commitment to help mission-driven organizations build lasting AI capabilities. The program combines embedded technical talent, flexible funding, and hands-on expertise.",
-        "summary_zh": "12 月 3 日 OpenAI Foundation 宣布 Frontier for All，承諾投入 1 億美元協助使命導向組織建立持久 AI 能力。計畫結合嵌入式技術人才、彈性資金與實務專業。",
-        "analysis_en": "A large dedicated nonprofit capacity-building pool is distinct from product grants or research partnerships. Outcomes will depend on how effectively technical talent and funding translate into durable internal capabilities.",
-        "analysis_zh": "大型專屬非營利能力建設池與產品補助或研究合作不同。成果取決於技術人才與資金能否有效轉化為持久內部能力。",
-        "quote": "Frontier for All is a $100 million commitment to help mission-driven organizations build lasting AI capabilities.",
-        "quote_zh": "Frontier for All 是 1 億美元的承諾，協助使命導向組織建立持久的 AI 能力。",
-        "importance": 3,
-        "first_seen": "2026-12-04T16:35:02Z",
-        "updated_at": "2026-12-05T10:35:02.182326+00:00",
-        "links": [
-          {
-            "label": "OpenAI",
-            "url": "https://openai.com/news"
-          },
-          {
-            "label": "OpenAI News",
-            "url": "https://openai.com/news/"
-          },
-          {
-            "label": "OpenAI Foundation",
-            "url": "https://openai.com/index/frontier-for-all"
-          },
-          {
-            "label": "OpenAI on X",
-            "url": "https://x.com/OpenAI/status/2128580034936087028"
-          }
-        ]
-      },
-      {
-        "id": "openai-spacex-grok-build-agreement-2026-12-02",
-        "story_id": "openai-spacex-grok-build-agreement-2026-12-02",
-        "category": "openai",
-        "source_type": "official_blog",
-        "title_en": "OpenAI and SpaceX reach new agreement to keep models in Grok Build",
-        "title_zh": "OpenAI 與 SpaceX 達成新協議，維持模型在 Grok Build 可用",
-        "summary_en": "On December 2 OpenAI announced a new agreement with SpaceX that keeps OpenAI models, including Astra, available in Grok Build (formerly Cursor). The companies cited technical progress that allows continued access in a widely used developer environment.",
-        "summary_zh": "12 月 2 日 OpenAI 宣布與 SpaceX 達成新協議，讓包含 Astra 在內的 OpenAI 模型繼續在 Grok Build（原 Cursor）可用。雙方引用技術進展，使廣用開發環境能持續存取。",
-        "analysis_en": "Preserving multi-model access in a popular coding environment reduces immediate fragmentation for developers. The durability of the technical safeguards and commercial terms was not detailed.",
-        "analysis_zh": "在熱門程式環境中維持多模型存取，降低開發者立即碎片化。技術防護與商業條款的持久性未詳述。",
-        "quote": "A new agreement with SpaceX keeps OpenAI models available in Grok Build.",
-        "quote_zh": "與 SpaceX 的新協議讓 OpenAI 模型繼續在 Grok Build 中可用。",
-        "importance": 3,
-        "first_seen": "2026-12-04T16:35:02Z",
-        "updated_at": "2026-12-05T10:35:02.182326+00:00",
-        "links": [
-          {
-            "label": "OpenAI",
-            "url": "https://openai.com/news"
-          },
-          {
-            "label": "OpenAI News",
-            "url": "https://openai.com/news/"
-          },
-          {
-            "label": "OpenAI Blog",
-            "url": "https://openai.com/index/openai-spacex-grok-build"
-          },
-          {
-            "label": "OpenAI on X",
-            "url": "https://x.com/OpenAI/status/2128275305320399293"
-          }
-        ]
       }
     ],
     "anthropic": [
       {
-        "id": "anthropic-aws-claude-on-prem-ai-factories-2026-12-02",
-        "story_id": "anthropic-aws-claude-on-prem-ai-factories-2026-12-02",
+        "id": "anthropic-pretraining-loss-flops-pacing-2026-12-04",
+        "story_id": "anthropic-pretraining-loss-flops-pacing-2026-12-04",
         "category": "anthropic",
-        "source_type": "official_blog",
-        "title_en": "Anthropic and AWS bring Claude on-premises via AI Factories",
-        "title_zh": "Anthropic 與 AWS 透過 AI Factories 將 Claude 帶至本地部署",
-        "summary_en": "At AWS re:Invent on December 2, Anthropic and AWS announced that Claude models can now run on-premises inside customer data centers through AWS AI Factories and Amazon Bedrock. Inference stays within the customer’s perimeter using Nitro v7 isolation.",
-        "summary_zh": "12 月 2 日 AWS re:Invent 上，Anthropic 與 AWS 宣布 Claude 模型現可透過 AWS AI Factories 與 Amazon Bedrock 在客戶資料中心本地運行。推論使用 Nitro v7 隔離，全程留在客戶邊界內。",
-        "analysis_en": "This expands Claude to regulated and sovereignty-constrained workloads that previously could not leave customer premises. Deployment timelines, pricing, and exact model availability will determine how quickly enterprises adopt it.",
-        "analysis_zh": "此舉將 Claude 擴展至先前無法離開客戶端的受監管與主權限制工作負載。部署時程、定價與確切模型可用性將決定企業採用速度。",
-        "quote": "Claude models can now run on-premises inside customer data centers through AWS AI Factories.",
-        "quote_zh": "Claude 模型現在可透過 AWS AI Factories 在客戶資料中心內本地運行。",
+        "source_type": "official_x",
+        "title_en": "Anthropic discloses most 2026 Claude models trained under 1e26 FLOPs; argues loss alone insufficient for pacing",
+        "title_zh": "Anthropic 披露多數 2026 Claude 模型訓練低於 1e26 FLOPs；主張單靠損失不足以控速",
+        "summary_en": "Anthropic co-founder Sam McCandlish stated that most Claude models released in 2026, including frontier ones, were trained with less than 1e26 FLOPs. CSO Jared Kaplan published Anthropic’s pretraining loss curve in response to OpenAI’s proposal, arguing loss misses large RL-driven capability gains, can be gamed, and that compute thresholds alone are a weak proxy given algorithmic progress.",
+        "summary_zh": "Anthropic 共同創辦人 Sam McCandlish 表示，2026 年發布的多數 Claude 模型（含前沿者）訓練計算低於 1e26 FLOPs。CSO Jared Kaplan 發布 Anthropic 預訓練損失曲線回應 OpenAI 提案，主張損失錯過 RL 帶來的大幅能力提升、易被操弄，且在演算法進步下純計算門檻是弱代理。",
+        "analysis_en": "Public loss curves and FLOPs disclosure increase transparency on efficiency gains and challenge compute-only regulatory triggers such as California’s SB 53 threshold. The exchange highlights ongoing debate on multi-metric pacing (capability indices, monitor evasion, AI-accelerated research) versus single-metric limits, without resolving which framework labs will actually adopt.",
+        "analysis_zh": "公開損失曲線與 FLOPs 披露提升效率增益透明度，並挑戰純計算監管觸發（如加州 SB 53 門檻）。此交流凸顯多指標控速（能力指數、監控規避、AI 加速研究）與單指標限制的持續辯論，尚未解決實驗室實際採用哪套框架。",
+        "quote": "Most of the Claude models we released this year, including ones that have pushed the frontier of capabilities, were trained with less compute than 1e26 FLOPs.",
+        "quote_zh": "我們今年發布的多數 Claude 模型，包括推動能力前沿的那些，訓練計算低於 1e26 FLOPs。",
         "importance": 4,
-        "first_seen": "2026-12-04T16:35:02Z",
-        "updated_at": "2026-12-05T10:35:02.182326+00:00",
+        "first_seen": "2026-12-05T16:35:00Z",
+        "updated_at": "2026-12-05T16:35:01.875133+00:00",
         "links": [
           {
-            "label": "Anthropic / AWS",
-            "url": "https://www.anthropic.com/news"
+            "label": "Sam McCandlish on X",
+            "url": "https://x.com/Sam_McCandlish/status/2128954716768104668"
           },
           {
-            "label": "Anthropic / AWS Announcement",
-            "url": "https://www.anthropic.com/news/claude-on-premises-aws-ai-factories"
-          },
-          {
-            "label": "Anthropic",
-            "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories"
-          },
-          {
-            "label": "AWS What's New",
-            "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/"
-          }
-        ]
-      },
-      {
-        "id": "anthropic-nasdaq-100-inclusion-2026-12-04",
-        "story_id": "anthropic-nasdaq-100-inclusion-2026-12-04",
-        "category": "anthropic",
-        "source_type": "news",
-        "title_en": "Anthropic to join Nasdaq-100 on December 21",
-        "title_zh": "Anthropic 將於 12 月 21 日納入那斯達克 100",
-        "summary_en": "Nasdaq announced that Anthropic will join the Nasdaq-100 before the market open on December 21 under its Fast Entry rule for large new listings. The inclusion coincides with the annual December reconstitution; JPMorgan estimated roughly $12.7 billion in index fund buying.",
-        "summary_zh": "那斯達克宣布 Anthropic 將依快速納入規則，於 12 月 21 日開市前加入那斯達克 100。此次納入與年度重組同時進行，JPMorgan 估計指數基金約需買入 127 億美元。",
-        "analysis_en": "Index inclusion typically triggers mechanical buying from passive funds and raises visibility for a pure-play AI company. The actual price impact remains uncertain given limited free float and broader tech volatility.",
-        "analysis_zh": "指數納入通常會觸發被動基金機械性買盤，並提升純 AI 公司能見度。由於流通股有限且科技股波動大，實際價格影響仍不確定。",
-        "quote": "",
-        "quote_zh": "",
-        "importance": 3,
-        "first_seen": "2026-12-04T22:35:01Z",
-        "updated_at": "2026-12-05T10:35:02.182326+00:00",
-        "links": [
-          {
-            "label": "Nasdaq announcement via Bloomberg / FT",
-            "url": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-to-join-nasdaq-100-at-annual-index-review"
-          },
-          {
-            "label": "Nasdaq Announcement",
-            "url": "https://www.nasdaq.com"
-          },
-          {
-            "label": "Reuters",
-            "url": "https://www.reuters.com/business/anthropic-secures-nasdaq-100-spot-after-volatile-post-ipo-ride-2026-12-04/"
-          }
-        ]
-      },
-      {
-        "id": "anthropic-terraform-provider-2026-12-03",
-        "story_id": "anthropic-terraform-provider-2026-12-03",
-        "category": "anthropic",
-        "source_type": "official_blog",
-        "title_en": "Anthropic launches Terraform provider in beta for Claude Platform and Managed Agents",
-        "title_zh": "Anthropic 推出 Claude 平台與 Managed Agents 的 Terraform Provider 公開測試版",
-        "summary_en": "On December 3 Anthropic released its official Terraform provider (anthropics/anthropic v0.1.0) in public beta. It lets teams manage workspaces, service accounts, federation rules, and Claude Managed Agents (agents, environments, vaults, skills) as code.",
-        "summary_zh": "12 月 3 日 Anthropic 發布官方 Terraform provider（anthropics/anthropic v0.1.0）公開測試版，讓團隊以程式碼管理工作區、服務帳戶、聯邦規則與 Claude Managed Agents（agents、環境、vault、skills）。",
-        "analysis_en": "Infrastructure-as-code for agents lowers operational friction for enterprises already using Terraform, but early beta status means state-file sensitivity and limited coverage still require careful review.",
-        "analysis_zh": "為 agent 提供基礎架構即程式碼，降低已使用 Terraform 的企業營運摩擦，但早期測試版狀態代表狀態檔敏感度與覆蓋範圍有限，仍需仔細檢視。",
-        "quote": "The Anthropic Terraform provider is now in public beta. Define Claude Managed Agents, workspaces, and members as code.",
-        "quote_zh": "Anthropic Terraform提供者現已公開測試。將Claude Managed Agents、工作區與成員定義為程式碼。",
-        "importance": 3,
-        "first_seen": "2026-12-05T04:35:01Z",
-        "updated_at": "2026-12-05T10:35:02.182326+00:00",
-        "links": [
-          {
-            "label": "Anthropic Changelog / Docs",
-            "url": "https://claude.com/changelog"
-          },
-          {
-            "label": "Terraform Registry",
-            "url": "https://registry.terraform.io/providers/anthropics/anthropic/latest/docs"
-          }
-        ]
-      },
-      {
-        "id": "anthropic-inference-hooks-file-checks-2026-12-04",
-        "story_id": "anthropic-inference-hooks-file-checks-2026-12-04",
-        "category": "anthropic",
-        "source_type": "official_blog",
-        "title_en": "Anthropic adds file checks to Inference hooks in beta",
-        "title_zh": "Anthropic 在 Inference hooks 新增檔案檢查（測試版）",
-        "summary_en": "On December 4 Anthropic announced that Inference hooks can now check uploaded files in beta. An organization's endpoint can deny covered file uploads in claude.ai before Claude stores them, using file details, Microsoft sensitivity labels, and other signals.",
-        "summary_zh": "12 月 4 日 Anthropic 宣布 Inference hooks 現可在測試版檢查上傳檔案。組織端點可在 Claude 儲存前，依檔案細節、Microsoft 敏感標籤等訊號拒絕 claude.ai 上的受覆蓋檔案上傳。",
-        "analysis_en": "Pre-storage file denial gives enterprises an earlier control point for sensitive uploads than post-hoc scanning. Effectiveness depends on how comprehensively the endpoint classifies content and handles edge cases.",
-        "analysis_zh": "儲存前拒絕檔案為企業提供比事後掃描更早的敏感上傳控制點。效果取決於端點分類內容的完整度與邊界情況處理。",
-        "quote": "File checks, now in beta for Inference hooks, let your organization's endpoint deny covered file uploads in claude.ai before Claude stores them.",
-        "quote_zh": "檔案檢查現在在推理 hooks 中為測試版，讓您的組織端點可在 Claude 儲存前拒絕 claude.ai 中的受覆蓋檔案上傳。",
-        "importance": 2,
-        "first_seen": "2026-12-04T22:35:01Z",
-        "updated_at": "2026-12-05T10:35:02.182326+00:00",
-        "links": [
-          {
-            "label": "Anthropic Changelog",
-            "url": "https://claude.com/changelog"
-          },
-          {
-            "label": "Claude Changelog",
-            "url": "https://claude.com/changelog/inference-hooks-check-uploaded-files"
+            "label": "Coverage of Kaplan note",
+            "url": "https://cryptobriefing.com/anthropic-pretraining-loss-curve-ai-pacing/"
           }
         ]
       }
@@ -651,30 +242,18 @@
         "story_id": "google-gemini-4-live-translate-2026-12-02",
         "category": "google",
         "source_type": "official_blog",
-        "title_en": "Google launches Gemini 4 Live and Gemini 4 Live Translate",
-        "title_zh": "Google 推出 Gemini 4 Live 與 Gemini 4 Live Translate",
-        "summary_en": "Google announced Gemini 4 Live and Gemini 4 Live Translate on December 2. Gemini 4 Live cuts time-to-first-audio by over 3x to 0.39 seconds versus the prior generation and adds optional high thinking, proactive video, and 2,000+ voices. Live Translate rolls out in Translate, Meet, and intelligent eyewear.",
-        "summary_zh": "Google 於 12 月 2 日宣布 Gemini 4 Live 與 Gemini 4 Live Translate。Gemini 4 Live 將首音時間較前代縮短超過 3 倍至 0.39 秒，並新增可選高思考、主動視訊與 2,000 多種聲音。Live Translate 在 Translate、Meet 與智慧眼鏡上推出。",
-        "analysis_en": "Faster native audio with optional reasoning and proactive vision narrows the gap between conversational speed and task reliability, especially for wearables and accessibility. Real-world latency and accuracy under noisy conditions remain the key open questions.",
-        "analysis_zh": "更快的原生音訊搭配可選推理與主動視覺，縮小對話速度與任務可靠性的差距，特別有利於穿戴裝置與無障礙場景。嘈雜環境下的實際延遲與準確度仍是關鍵未知。",
-        "quote": "Gemini 4 Live is over 3x faster (0.39s TTFA) compared to Gemini 3.8 Live",
-        "quote_zh": "Gemini 4 Live比Gemini 3.8 Live快逾3倍（0.39秒首音響應）",
-        "importance": 5,
-        "first_seen": "2026-12-04T16:35:02Z",
-        "updated_at": "2026-12-05T10:35:02.182326+00:00",
+        "title_en": "Google launches Gemini 4 Live and Gemini 4 Live Translate for faster real-time audio",
+        "title_zh": "Google 推出 Gemini 4 Live 與 Gemini 4 Live Translate，加速即時音訊",
+        "summary_en": "Google DeepMind introduced Gemini 4 Live and Gemini 4 Live Translate. Live cuts time-to-first-audio over 3x to 0.39s versus prior generation with optional high thinking and proactive video; Live Translate halves start latency across 70+ languages with better accuracy and echo reduction. Both are rolling out in AI Studio, Gemini Live API, the app, Search, Translate, Meet, and upcoming eyewear.",
+        "summary_zh": "Google DeepMind 推出 Gemini 4 Live 與 Gemini 4 Live Translate。Live 將首次音訊時間縮短超過 3 倍至 0.39 秒，並支援可選高思考與主動視訊；Live Translate 在 70 多種語言將啟動延遲減半，準確度更高並有回聲抑制。兩者正於 AI Studio、Gemini Live API、應用程式、Search、Translate、Meet 及即將推出的眼鏡中推出。",
+        "analysis_en": "Lower latency plus optional reasoning and proactive vision makes voice agents more practical for continuous tasks without awkward pauses. The broad surface rollout (Search Live, eyewear) increases reach, though real-world multilingual robustness and interruption handling still need independent verification beyond lab benchmarks.",
+        "analysis_zh": "更低延遲加上可選推理與主動視覺，讓語音代理在持續任務中更實用、減少尷尬停頓。廣泛表面推出（Search Live、眼鏡）擴大觸及，但真實世界多語言穩健性與中斷處理仍需獨立驗證。",
+        "quote": "Gemini 4 Live and Gemini 4 Live Translate deliver faster, higher-quality, real-time audio experiences with proactive video and live translation across 70+ languages and over 2,000 expressive voices.",
+        "quote_zh": "Gemini 4 Live 與 Gemini 4 Live Translate 提供更快、更高品質的即時音訊體驗，具備主動視訊與跨 70 多種語言的即時翻譯，以及超過 2000 種富表現力語音。",
+        "importance": 4,
+        "first_seen": "2026-12-05T16:35:00Z",
+        "updated_at": "2026-12-05T16:35:01.875133+00:00",
         "links": [
-          {
-            "label": "Google DeepMind / Google AI",
-            "url": "https://deepmind.google/blog/"
-          },
-          {
-            "label": "Sundar Pichai on X",
-            "url": "https://x.com/sundarpichai/status/2129009868380279120"
-          },
-          {
-            "label": "Google DeepMind Blog",
-            "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/"
-          },
           {
             "label": "Google Blog",
             "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
@@ -682,30 +261,22 @@
         ]
       },
       {
-        "id": "google-medgemma-2-2026-12-03",
-        "story_id": "google-medgemma-2-2026-12-03",
+        "id": "google-medgemma-2-open-healthcare-2026-12-03",
+        "story_id": "google-medgemma-2-open-healthcare-2026-12-03",
         "category": "google",
         "source_type": "official_blog",
-        "title_en": "Google releases open MedGemma 2 for healthcare developers",
-        "title_zh": "Google 發布開放 MedGemma 2 供醫療開發者使用",
-        "summary_en": "Google Research released MedGemma 2 on December 3 as its most capable open model for health AI developers, built on Gemma 4. It adds native tool calling for querying FHIR patient records, generating code for clinical scores, and citing guidelines, with dual deployment sizes.",
-        "summary_zh": "Google Research 於 12 月 3 日發布基於 Gemma 4 的 MedGemma 2，作為最有能力的開放健康 AI 模型。它新增原生工具呼叫以查詢 FHIR 病歷、生成臨床評分程式碼並引用指引，並提供雙部署規模。",
-        "analysis_en": "Open weights with tool use and dual deployment sizes lower the barrier for privacy-sensitive clinical agents that stay on-premises or on-device. Validation against local protocols and regulatory acceptance will determine real adoption.",
-        "analysis_zh": "開放權重搭配工具使用與雙規模部署，降低隱私敏感臨床 agent 在本地或裝置上的門檻。是否符合本地協議與監管接受度，將決定實際採用。",
-        "quote": "MedGemma 2 is our most advanced open model for health AI.",
-        "quote_zh": "MedGemma 2 是我們最先進的開放健康 AI 模型。",
-        "importance": 4,
-        "first_seen": "2026-12-04T16:35:02Z",
-        "updated_at": "2026-12-05T10:35:02.182326+00:00",
+        "title_en": "Google releases MedGemma 2, open models for clinical AI tools",
+        "title_zh": "Google 發布 MedGemma 2，開放臨床 AI 工具模型",
+        "summary_en": "Google released MedGemma 2, its most advanced open model for health AI, built on Gemma 4. The 26B MoE (activating 4B) and E4B variants support reasoning, summarization, imaging, and tool use, enabling offline or local clinical applications that query histories and guidelines while keeping data on-device or in controlled environments.",
+        "summary_zh": "Google 發布 MedGemma 2，其最先進的健康 AI 開放模型，建基於 Gemma 4。26B MoE（啟動 4B）與 E4B 變體支援推理、摘要、影像與工具使用，讓離線或本地臨床應用可查詢病歷與指引，同時將數據留在裝置或受控環境。",
+        "analysis_en": "Open weights lower the barrier for specialized healthcare tooling that can run privately, which matters for regulated or low-connectivity settings. Adoption will depend on real clinical validation and how well the models handle local guidelines and languages beyond the training distribution.",
+        "analysis_zh": "開放權重降低可私密運行的專門醫療工具門檻，對受監管或低連線環境有意義。採用將取決於真實臨床驗證，以及模型處理訓練分佈外本地指引與語言的能力。",
+        "quote": "Developers can now use MedGemma 2 to build adaptable clinical tools that clinicians can use to query patient histories and cite hospital guidelines, all while running entirely offline.",
+        "quote_zh": "開發者現在可使用 MedGemma 2 建構可適配的臨床工具，讓臨床人員查詢病患病史並引用醫院指引，且能完全離線運行。",
+        "importance": 3,
+        "first_seen": "2026-12-05T16:35:00Z",
+        "updated_at": "2026-12-05T16:35:01.875133+00:00",
         "links": [
-          {
-            "label": "Google Research / DeepMind",
-            "url": "https://deepmind.google/blog/"
-          },
-          {
-            "label": "Google Research Blog",
-            "url": "https://research.google/blog/medgemma-2/"
-          },
           {
             "label": "Google Blog",
             "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"
@@ -713,60 +284,25 @@
         ]
       },
       {
-        "id": "google-cellgemma-2026-12-01",
-        "story_id": "google-cellgemma-2026-12-01",
+        "id": "google-cellgemma-open-biology-2026-12-01",
+        "story_id": "google-cellgemma-open-biology-2026-12-01",
         "category": "google",
         "source_type": "official_blog",
-        "title_en": "Google DeepMind open-sources CellGemma for cellular response prediction",
-        "title_zh": "Google DeepMind 開源 CellGemma 用於細胞反應預測",
-        "summary_en": "Google DeepMind introduced CellGemma on December 1, an open foundation model built on Gemma 4 E4B that predicts how human cells respond to drugs, cytokines, CRISPR perturbations, and treatments. Trained on over 564 million cell states, it reports strong generalization.",
-        "summary_zh": "Google DeepMind 於 12 月 1 日推出基於 Gemma 4 E4B 的開放基礎模型 CellGemma，可預測人類細胞對藥物、細胞因子、CRISPR 干擾與治療的反應。模型在超過 5.64 億細胞狀態上訓練，並報告良好泛化能力。",
-        "analysis_en": "A lightweight open model that generalizes across perturbations could accelerate early virtual screening in oncology and reduce wet-lab cycles. Transfer to other diseases and independent validation remain the main uncertainties.",
-        "analysis_zh": "輕量開放模型若能跨干擾泛化，可加速腫瘤早期虛擬篩選並減少濕實驗週期。轉移至其他疾病與獨立驗證仍是主要不確定性。",
-        "quote": "CellGemma predicts how human cells respond to drugs, cytokines, CRISPR perturbations, and treatments.",
-        "quote_zh": "CellGemma 預測人類細胞對藥物、細胞激素、CRISPR 干擾與治療的反應。",
-        "importance": 4,
-        "first_seen": "2026-12-04T16:35:02Z",
-        "updated_at": "2026-12-05T10:35:02.182326+00:00",
+        "title_en": "Google DeepMind releases CellGemma open model for predicting cell responses",
+        "title_zh": "Google DeepMind 發布 CellGemma 開放模型，預測細胞反應",
+        "summary_en": "Google DeepMind introduced CellGemma, a small open foundation model on the Gemma 4 E4B architecture trained on over 564 million cell states. It predicts how human cells respond to drugs, cytokines, CRISPR perturbations, and real treatments, enabling virtual screening on a single workstation GPU; it helped identify candidates that sensitize resistant tumor cells to CAR-T in lab-verified work.",
+        "summary_zh": "Google DeepMind 推出 CellGemma，建基於 Gemma 4 E4B 架構的小型開放基礎模型，以超過 5.64 億細胞狀態訓練。它預測人類細胞對藥物、細胞因子、CRISPR 擾動與真實治療的反應，可在單張工作站 GPU 進行虛擬篩選；在實驗室驗證工作中協助識別使抗性腫瘤細胞對 CAR-T 敏感的候選。",
+        "analysis_en": "A lightweight, gene-tokenized open model that runs locally could broaden access to virtual drug screening for academic and smaller labs. Whether predictions consistently translate to wet-lab success beyond the reported CAR-T case remains the main open question.",
+        "analysis_zh": "輕量、以基因標記的開放模型可本地運行，可能擴大學術與較小實驗室對虛擬藥物篩選的近用。預測是否能持續轉化為濕實驗成功（超出已報導的 CAR-T 案例）仍是主要開放問題。",
+        "quote": "Our new open model predicts how human cells respond to candidate treatments.",
+        "quote_zh": "我們的新開放模型預測人類細胞如何回應候選治療。",
+        "importance": 3,
+        "first_seen": "2026-12-05T16:35:00Z",
+        "updated_at": "2026-12-05T16:35:01.875133+00:00",
         "links": [
-          {
-            "label": "Google DeepMind Blog",
-            "url": "https://deepmind.google/blog/"
-          },
-          {
-            "label": "Google DeepMind Blog",
-            "url": "https://deepmind.google/blog/cellgemma/"
-          },
           {
             "label": "Google Blog",
             "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
-          }
-        ]
-      },
-      {
-        "id": "google-gemini-4-neon-usage-metrics-2026-12-05",
-        "story_id": "google-gemini-4-neon-usage-metrics-2026-12-05",
-        "category": "google",
-        "source_type": "official_x",
-        "title_en": "Sundar Pichai reports strong Gemini 4 Neon usage metrics",
-        "title_zh": "Sundar Pichai 報告 Gemini 4 Neon 強勁使用數據",
-        "summary_en": "On December 5 Sundar Pichai posted that Gemini 4 Neon has crossed 100 trillion cumulative API tokens in under three weeks, 50% faster than prior models, with Antigravity DAUs up over 60%. Since Gemini 4 launch, Google AI Ultra paid subscriptions have more than doubled and Gemini app usage is at all-time highs.",
-        "summary_zh": "12 月 5 日 Sundar Pichai 發文表示，Gemini 4 Neon 在不到三週內累計 API token 已突破 100 兆，比先前模型快 50%，Antigravity 日活躍用戶增長超過 60%。自 Gemini 4 推出以來，Google AI Ultra 付費訂閱翻倍以上，Gemini App 使用量達歷史新高。",
-        "analysis_en": "Rapid token accumulation and subscriber growth signal commercial traction for the efficient Gemini 4 tier, but cumulative tokens alone do not reveal revenue mix or retention. Sustained growth will depend on how well Neon holds share against rivals in coding and agent workloads.",
-        "analysis_zh": "token 快速累積與訂閱成長顯示高效 Gemini 4 層級已有商業牽引力，但累計 token 無法反映營收結構或留存率。後續能否在程式與 agent 工作負載中維持份額，仍是關鍵。",
-        "quote": "Seeing amazing momentum since launching Gemini 4 Neon two weeks ago. Neon crossed 100T cumulative tokens on our APIs, 50% faster than any of our prior models, and @Antigravity daily active users are now up over 60%+ and growing!",
-        "quote_zh": "自兩週前推出 Gemini 4 Neon 以來，勢頭驚人。Neon 累計 API token 已突破 100 兆，比先前任何模型快 50%，@Antigravity 日活躍用戶增長超過 60% 且持續上升！",
-        "importance": 3,
-        "first_seen": "2026-12-05T04:35:01Z",
-        "updated_at": "2026-12-05T10:35:02.182326+00:00",
-        "links": [
-          {
-            "label": "Sundar Pichai on X",
-            "url": "https://x.com/sundarpichai/status/2129009868380279120"
-          },
-          {
-            "label": "9to5Google",
-            "url": "https://9to5google.com/2026/12/04/gemini-4-neon-pushes-usage-to-all-time-highs-sundar-pichai-says/"
           }
         ]
       }
@@ -774,64 +310,60 @@
     "meta": [],
     "xai": [
       {
-        "id": "xai-grok-build-post-quantum-migration-2026-12-05",
-        "story_id": "xai-grok-build-post-quantum-migration-2026-12-05",
+        "id": "xai-elon-gpu-rental-prices-inference-2026-12-05",
+        "story_id": "xai-elon-gpu-rental-prices-inference-2026-12-05",
         "category": "xai",
-        "source_type": "official_blog",
-        "title_en": "Grok Build launches post-quantum cryptography migration project with $1,000 credits",
-        "title_zh": "Grok Build 推出後量子密碼遷移專案並提供 1,000 美元額度",
-        "summary_en": "On December 4–5 Grok Build released a Post-Quantum Upgrade Project template that orchestrates agents to audit codebases against NSA guidance, build migration plans, and open upgrade PRs. Eligible Teams and Enterprise organizations receive a one-time $1,000 credit for model usage on the project.",
-        "summary_zh": "12 月 4–5 日 Grok Build 推出後量子升級專案模板，協調 agent 依 NSA 指引稽核程式庫、制定遷移計畫並開立升級 PR。符合資格的 Teams 與 Enterprise 組織可獲一次性 1,000 美元模型使用額度。",
-        "analysis_en": "The template turns a multi-year cryptography migration into an agent-assisted workflow with immediate credits, lowering the practical barrier for teams responding to the NSA advisory. Effectiveness will depend on how accurately the agents inventory and prioritize real-world cryptographic dependencies.",
-        "analysis_zh": "此模板將多年密碼遷移轉為 agent 輔助流程並提供即時額度，降低團隊因應 NSA 建議的實務門檻。效果取決於 agent 能否準確盤點並優先處理真實密碼依賴。",
-        "quote": "A new Grok Build Project template coordinates agents to audit your codebase, build a prioritized migration plan, and open upgrade PRs your team can collaborate on and review.",
-        "quote_zh": "新的 Grok Build 專案模板協調 agent 稽核程式庫、建立優先遷移計畫，並開立團隊可協作審核的升級 PR。",
+        "source_type": "official_x",
+        "title_en": "Elon Musk notes rising GPU rental prices for large blocks; seeks inference capacity for Grok",
+        "title_zh": "Elon Musk 指出大型區塊 GPU 租賃價格上漲；尋求 Grok 推論容量",
+        "summary_en": "Elon Musk posted that SpaceX is seeing GPU rental prices increase significantly for large blocks with high-quality networking, while prices fall for smaller blocks under ~5000 GPUs where network speed is less critical. He stated the company wants to rent AI/SI compute for Grok inference so all unrented Colossus 2 capacity can focus on training.",
+        "summary_zh": "Elon Musk 發文表示，SpaceX 見到具備高品質網路的大型 GPU 區塊租賃價格顯著上漲，而約 5000 張以下、網路速度不那麼重要的小區塊價格則下降。他表示公司希望租用 AI/SI 計算用於 Grok 推論，以便所有未租用的 Colossus 2 容量專注訓練。",
+        "analysis_en": "The post signals continued tight supply for high-end clustered GPUs even as smaller configurations soften, and shows xAI prioritizing training capacity on its own infrastructure while outsourcing inference. Whether external rental meaningfully frees Colossus 2 or simply reflects current market pricing remains to be seen.",
+        "analysis_zh": "此帖顯示高階叢集 GPU 供應仍緊，即使較小配置價格軟化，並顯示 xAI 優先將自有基礎設施用於訓練、同時外包推論。外部租賃是否真正釋放 Colossus 2，或僅反映當前市場定價，仍有待觀察。",
+        "quote": "SpaceX is seeing GPU rental prices increase significantly for large blocks of GPUs with high-quality networking. ... We ourselves desperately want to rent AI/SI compute for Grok inference, so that we can focus all unrented Colossus 2 on training!",
+        "quote_zh": "SpaceX 見到具備高品質網路的大型 GPU 區塊租賃價格顯著上漲。……我們自己非常想租用 AI/SI 計算用於 Grok 推論，以便將所有未租用的 Colossus 2 專注於訓練！",
         "importance": 3,
-        "first_seen": "2026-12-05T10:35:02Z",
-        "updated_at": "2026-12-05T10:35:02.182326+00:00",
+        "first_seen": "2026-12-05T16:35:00Z",
+        "updated_at": "2026-12-05T16:35:01.875133+00:00",
         "links": [
           {
-            "label": "Grok / xAI Blog",
-            "url": "https://grok.com/news/post-quantum-migration-with-grok-build"
+            "label": "Elon Musk on X",
+            "url": "https://x.com/elonmusk/status/2129238004443009475"
           }
         ]
       }
     ],
     "frontier_other": [
       {
-        "id": "mistral-crashtral-physics-model-2026-12-03",
-        "story_id": "mistral-crashtral-physics-model-2026-12-03",
+        "id": "mistral-crashtral-physics-foundation-model-2026-12-03",
+        "story_id": "mistral-crashtral-physics-foundation-model-2026-12-03",
         "category": "frontier_other",
-        "source_type": "official_x",
-        "title_en": "Mistral launches Crashtral physics foundation model for crash simulation",
-        "title_zh": "Mistral 推出 Crashtral 物理基礎模型用於碰撞模擬",
-        "summary_en": "Mistral announced Mistral Crash Dynamics (Crashtral) on December 3, its first physics foundation model. Trained on 40,000 full-vehicle frontal-impact simulations across eight designs, the largest 1.5B-parameter version predicts deformation and stress in seconds; open weights are planned for January.",
-        "summary_zh": "Mistral 於 12 月 3 日宣布首個物理基礎模型 Mistral Crash Dynamics（Crashtral）。最大 15 億參數版本在八種設計、4 萬次全車正面碰撞模擬上訓練，可在數秒內預測變形與應力；開放權重預計 1 月釋出。",
-        "analysis_en": "Demonstrating scaling laws in a non-language physics domain suggests foundation models can accelerate industrial design loops beyond text. Scope is currently limited to frontal impacts, and independent validation against physical tests is still needed.",
-        "analysis_zh": "在非語言物理領域展現縮放法則，顯示基礎模型可加速文字以外的工業設計循環。目前範圍限於正面碰撞，仍需與實體測試的獨立驗證。",
-        "quote": "Crashtral predicts a full-vehicle impact in seconds instead of up to 24 hours, including how the structure moves, deforms and carries stress in a frontal impact.",
-        "quote_zh": "Crashtral 可在數秒內預測全車碰撞，而非長達 24 小時，包含結構如何移動、變形並在正面撞擊中承載應力。",
+        "source_type": "official_blog",
+        "title_en": "Mistral announces Crashtral, first physics foundation model for vehicle crash simulation",
+        "title_zh": "Mistral 宣布 Crashtral，首個車輛碰撞模擬物理基礎模型",
+        "summary_en": "Mistral announced Mistral Crash Dynamics (Crashtral), a 1.5B-parameter physics foundation model that predicts full-vehicle frontal crash deformation, stress, and strain in seconds rather than hours. Pretrained on 40,000 simulations across eight vehicles, it generalizes across designs and requires far fewer simulations for fine-tuning; early preview is available, with open weights planned for Hugging Face in January 2027.",
+        "summary_zh": "Mistral 宣布 Mistral Crash Dynamics（Crashtral），一款 15 億參數的物理基礎模型，可在數秒內預測完整車輛正面碰撞的變形、應力與應變，而非傳統模擬需數小時。以八款車輛的 4 萬次模擬預訓練，能跨設計泛化，微調所需模擬大幅減少；目前提供早期預覽，計畫 2027 年 1 月在 Hugging Face 開放權重。",
+        "analysis_en": "This marks a concrete step from language models into industrial physics simulation, showing foundation-model scaling can apply to finite-element crash data and cut iteration cycles for automakers. Key uncertainty remains real-world certification use, as it currently covers only frontal rigid-barrier impacts and partners like Stellantis are still evaluating against proprietary data.",
+        "analysis_zh": "這代表從語言模型跨入工業物理模擬的具體進展，顯示基礎模型縮放可套用至有限元素碰撞數據，縮短車廠迭代週期。關鍵不確定性在於實際認證用途，目前僅涵蓋正面剛性障礙撞擊，且 Stellantis 等夥伴仍在以專有數據評估。",
+        "quote": "Crashtral predicts a vehicle's full crash trajectory in a frontal impact scenario and generalizes crash physics across vehicles.",
+        "quote_zh": "Crashtral 預測車輛在正面撞擊情境下的完整碰撞軌跡，並跨車輛泛化碰撞物理。",
         "importance": 4,
-        "first_seen": "2026-12-04T16:35:02Z",
-        "updated_at": "2026-12-05T10:35:02.182326+00:00",
+        "first_seen": "2026-12-05T16:35:00Z",
+        "updated_at": "2026-12-05T16:35:01.875133+00:00",
         "links": [
-          {
-            "label": "Mistral AI on X",
-            "url": "https://x.com/MistralAI"
-          },
-          {
-            "label": "Mistral Blog / X",
-            "url": "https://mistral.ai/news/crashtral"
-          },
           {
             "label": "Mistral Blog",
             "url": "https://mistral.ai/news/mistral-crash-dynamics/"
+          },
+          {
+            "label": "arXiv paper",
+            "url": "https://arxiv.org/abs/2612.04257"
           }
         ]
       }
     ]
   },
-  "brief_en": "Google’s Gemini 4 Neon hits 100T cumulative API tokens in under three weeks with strong Antigravity and Ultra growth; Anthropic prepares Nasdaq-100 entry while adding on-prem Claude and Terraform controls; OpenAI expands discounted Enterprise access in California and nonprofit funding; Mistral’s Crashtral shows physics foundation models scaling.",
-  "brief_zh": "Google Gemini 4 Neon 累計 API token 突破 100 兆且 Antigravity／Ultra 成長強勁；Anthropic 將於 12 月 21 日納入那斯達克 100，並推本地部署與 Terraform；OpenAI 為加州政府提供企業版優惠並投入 1 億美元非營利計畫；Mistral 推出物理基礎模型 Crashtral。",
-  "updated_at": "2026-12-05T10:35:02.182326+00:00"
+  "brief_en": "Mistral debuted Crashtral, a physics foundation model that predicts frontal vehicle crashes in seconds. Google advanced real-time audio with Gemini 4 Live and open health/bio models. Anthropic shared that most 2026 Claude models trained under 1e26 FLOPs and argued pretraining loss alone is insufficient for pacing. OpenAI expanded discounted ChatGPT Enterprise to California agencies; xAI/Elon noted rising GPU rental prices for large blocks.",
+  "brief_zh": "Mistral 推出 Crashtral 物理基礎模型，數秒內預測車輛正面碰撞。Google 強化即時語音的 Gemini 4 Live，並開放健康與生物模型。Anthropic 表示多數 2026 Claude 模型訓練低於 1e26 FLOPs，主張單靠預訓練損失不足以控速。OpenAI 向加州機構提供折扣 ChatGPT Enterprise；xAI/Elon 指出大型 GPU 租賃價格上漲。",
+  "updated_at": "2026-12-05T16:35:01.875133+00:00"
 }
