@@ -24,6 +24,14 @@
       "item_count": 9,
       "updated_count": 9,
       "kept_count": 0
+    },
+    {
+      "generated_at": "2026-12-06T10:35:01.627780+00:00",
+      "backend": "grok-web",
+      "model": "grok.com (browser)",
+      "item_count": 10,
+      "updated_count": 9,
+      "kept_count": 0
     }
   ],
   "items_flat": [
@@ -33,20 +41,24 @@
       "category": "openai",
       "source_type": "official_blog",
       "title_en": "OpenAI and Anthropic jointly disclose AI-discovered cryptographic weaknesses, accelerate PQC migration",
-      "title_zh": "OpenAI與Anthropic聯合披露AI發現的密碼學弱點，加速後量子密碼遷移",
-      "summary_en": "OpenAI and Anthropic published a joint statement on December 5 stating that researchers at both labs, while testing unreleased models, separately found mathematical weaknesses in some cryptography protecting the internet. The issues pre-existed, do not affect NIST post-quantum standards, and pose no immediate public threat. The labs reported them to the US government and are accelerating their own systems' migration to post-quantum cryptography into the first half of 2027.",
-      "summary_zh": "OpenAI與Anthropic於12月5日發表聯合聲明，稱雙方研究人員在測試未發布模型時，分別發現保護網際網路的部分密碼學存在數學弱點。這些問題早已存在，不影響NIST後量子標準，對公眾無立即威脅。兩家實驗室已向美國政府通報，並將自身系統的後量子密碼遷移加速至2027年上半年。",
-      "analysis_en": "The coordinated disclosure shows frontier labs treating AI-assisted cryptanalysis as a real operational risk and choosing transparency with government over secrecy, which could accelerate industry-wide post-quantum migration timelines.",
-      "analysis_zh": "協調披露顯示前沿實驗室將AI輔助密碼分析視為真實營運風險，並選擇與政府透明合作而非保密，這可能加速產業整體後量子遷移時程。",
+      "title_zh": "OpenAI與Anthropic聯合披露AI發現的加密弱點，加速後量子密碼遷移",
+      "summary_en": "OpenAI and Anthropic published a joint statement on December 5 stating that researchers at both labs, while testing unreleased models, separately found mathematical weaknesses in some cryptography protecting the internet. The issues pre-existed, do not affect NIST post-quantum standards, and pose no immediate public threat. Both labs are accelerating their own migration to the first half of 2027 and have restricted access to the findings.",
+      "summary_zh": "OpenAI與Anthropic於12月5日發布聯合聲明，表示雙方研究人員在測試未公開模型時分別發現保護網際網路的部分加密存在數學弱點。這些問題早已存在，不影響NIST後量子標準，也不構成立即公眾威脅。兩家實驗室正將自身遷移提前至2027年上半年，並限制相關發現的存取。",
+      "analysis_en": "The coordinated disclosure shows frontier labs treating AI-assisted cryptanalysis as a real operational risk and choosing transparency with government over secrecy, which could accelerate industry-wide PQC timelines while limiting adversary advantage from unpublished methods.",
+      "analysis_zh": "協調披露顯示前沿實驗室將AI輔助密碼分析視為真實營運風險，並選擇與政府透明合作而非保密，這可能加速全產業後量子時間表，同時限制對手從未公開方法中獲利。",
       "quote": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed.",
-      "quote_zh": "近幾個月，在測試未發布模型時，OpenAI與Anthropic的研究人員分別發現保護網際網路的部分密碼學存在弱點。這些弱點存在於底層數學中，且一直存在。",
+      "quote_zh": "近幾個月，OpenAI與Anthropic的研究人員在測試未公開模型時分別發現保護網際網路的部分加密存在弱點。這些弱點存在於底層數學中，且一直存在。",
       "importance": 5,
       "first_seen": "2026-12-05T17:21:00Z",
-      "updated_at": "2026-12-06T04:35:02.164255+00:00",
+      "updated_at": "2026-12-06T10:35:01.627780+00:00",
       "links": [
         {
           "label": "OpenAI Blog",
           "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+        },
+        {
+          "label": "Anthropic on X",
+          "url": "https://x.com/AnthropicAI/status/2129264898932899987"
         },
         {
           "label": "Anthropic News",
@@ -59,22 +71,53 @@
       ]
     },
     {
+      "id": "openai-smooth-4d-poincare-claim-2026-12-04",
+      "story_id": "openai-smooth-4d-poincare-claim-2026-12-04",
+      "category": "openai",
+      "source_type": "paper",
+      "title_en": "OpenAI posts six manuscripts claiming unreleased model disproved smooth 4D Poincaré conjecture",
+      "title_zh": "OpenAI發布六篇手稿，宣稱未公開模型證偽光滑四維龐加萊猜想",
+      "summary_en": "On December 4 OpenAI added six manuscripts to its public math repository, produced by an unreleased internal model, claiming constructions of exotic four-spheres that disprove the smooth four-dimensional Poincaré conjecture via Khovanov homology and nonabelian monopoles. A Lean formalization of the headline claim was also posted. Independent verification by topologists has only just begun.",
+      "summary_zh": "OpenAI於12月4日將六篇手稿加入公開數學倉庫，由未公開內部模型產出，宣稱透過Khovanov同調與非阿貝爾單極子構造怪異四維球面，證偽光滑四維龐加萊猜想。同時發布標題主張的Lean形式化。拓撲學家的獨立驗證才剛開始。",
+      "analysis_en": "If independently confirmed, this would mark one of the highest-profile AI-assisted resolutions of a century-old open problem and further demonstrate frontier models' capacity for novel mathematical construction. Verification remains the critical uncertainty given the papers' length and prior repository withdrawals.",
+      "analysis_zh": "若經獨立確認，這將是AI輔助解決百年未解問題的最高調案例之一，進一步展現前沿模型進行新穎數學建構的能力。鑑於論文篇幅與先前倉庫撤稿，驗證仍是關鍵不確定性。",
+      "quote": "We disprove the smooth four-dimensional Poincaré conjecture.",
+      "quote_zh": "我們證偽光滑四維龐加萊猜想。",
+      "importance": 5,
+      "first_seen": "2026-12-05T00:00:00Z",
+      "updated_at": "2026-12-06T10:35:01.627780+00:00",
+      "links": [
+        {
+          "label": "OpenAI Math Repository",
+          "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026"
+        },
+        {
+          "label": "Nature via MLQ",
+          "url": "https://mlq.ai/news/openai-posts-a-claimed-disproof-of-the-smooth-4d-poincare-conjecture/"
+        }
+      ]
+    },
+    {
       "id": "openai-revenue-north-star-ipo-2026-12-05",
       "story_id": "openai-revenue-north-star-ipo-2026-12-05",
       "category": "openai",
       "source_type": "news",
       "title_en": "OpenAI shifts north star to near-term revenue ahead of IPO; reports show Q4 target miss",
-      "title_zh": "OpenAI將北極星指標轉向近期營收以備IPO；報導顯示Q4目標未達",
-      "summary_en": "Bloomberg and others reported that OpenAI President Greg Brockman sent an internal memo on December 4 telling staff that “time-discounted revenue” would replace user numbers as the company’s most important metric ahead of an expected 2027 IPO. The shift prioritizes near-term monetization and efficiency over growth proxies.",
-      "summary_zh": "Bloomberg等報導指出，OpenAI總裁Greg Brockman於12月4日向員工發出內部備忘錄，稱「時間折扣營收」將取代用戶數成為公司最重要指標，以應對預期的2027年IPO。此轉變優先考慮近期變現與效率，而非成長代理指標。",
-      "analysis_en": "The memo formalizes a shift from growth-at-all-costs toward monetization and efficiency, consistent with public-company preparation and reported cash burn. Whether the revenue shortfall is structural remains unclear.",
-      "analysis_zh": "備忘錄正式將從不惜一切成本成長轉向變現與效率，符合上市公司準備與報導中的現金消耗。營收缺口是否為結構性問題仍不清楚。",
+      "title_zh": "OpenAI在IPO前將北極星轉向近期營收；報導顯示第四季目標未達",
+      "summary_en": "Bloomberg and others reported that OpenAI President Greg Brockman sent an internal memo on December 4 telling staff that “time-discounted revenue” would replace user numbers as the company’s most important metric ahead of an expected 2027 IPO. Separate reporting indicated Q4 revenue growth fell short of internal targets.",
+      "summary_zh": "Bloomberg等報導OpenAI總裁Greg Brockman於12月4日發出內部備忘錄，告知員工「時間折現營收」將取代用戶數，成為預期2027年IPO前最重要指標。另有報導指出第四季營收成長未達內部目標。",
+      "analysis_en": "The memo formalizes a shift from growth-at-all-costs toward monetization and efficiency, consistent with public-company preparation and reported cash burn. Whether the revenue shortfall is temporary or structural remains unclear from public data.",
+      "analysis_zh": "備忘錄將成長至上的策略正式轉向變現與效率，符合上市公司準備與已報導的現金消耗。營收缺口是暫時還是結構性，從公開數據仍不清楚。",
       "quote": "Our most important business metric will be top-line revenue, which also is driven by efficiency — the more compute efficient we are, the more we can put compute to revenue-generating purposes.",
       "quote_zh": "我們最重要的商業指標將是營收，這也由效率驅動——我們越能有效利用算力，就越能將算力投入產生營收的用途。",
       "importance": 4,
       "first_seen": "2026-12-05T15:00:00Z",
-      "updated_at": "2026-12-06T04:35:02.164255+00:00",
+      "updated_at": "2026-12-06T10:35:01.627780+00:00",
       "links": [
+        {
+          "label": "Bloomberg (reported)",
+          "url": "https://www.bloomberg.com"
+        },
         {
           "label": "Bloomberg",
           "url": "https://finance.yahoo.com/technology/ai/articles/openai-tells-staff-target-revenue-190843411.html"
@@ -89,26 +132,26 @@
       "id": "mistral-crashtral-physics-foundation-model-2026-12-03",
       "story_id": "mistral-crashtral-physics-foundation-model-2026-12-03",
       "category": "frontier_other",
-      "source_type": "official_x",
+      "source_type": "official_blog",
       "title_en": "Mistral announces Crashtral, first physics foundation model for vehicle crash simulation",
-      "title_zh": "Mistral宣布Crashtral，首個用於車輛碰撞模擬的物理基礎模型",
-      "summary_en": "Mistral announced Mistral Crash Dynamics (Crashtral), a 1.5B-parameter physics foundation model that predicts full-vehicle frontal crash deformation, stress, and strain in seconds rather than hours. Pretrained on 40,000 simulations, it is in early preview with open weights planned for January 2027.",
-      "summary_zh": "Mistral宣布Mistral Crash Dynamics（Crashtral），一個15億參數的物理基礎模型，能在數秒內預測整車正面碰撞的變形、應力與應變，而非數小時。它在4萬次模擬上預訓練，目前為早期預覽，開放權重計劃於2027年1月發布。",
-      "analysis_en": "This marks a concrete step from language models into industrial physics simulation, showing foundation-model scaling can apply to finite-element crash data and cut iteration cycles for automotive engineering.",
-      "analysis_zh": "這標誌著從語言模型跨入工業物理模擬的具體一步，顯示基礎模型縮放可應用於有限元素碰撞數據，並縮短汽車工程的迭代週期。",
+      "title_zh": "Mistral宣布Crashtral，首個車輛碰撞模擬物理基礎模型",
+      "summary_en": "Mistral announced Mistral Crash Dynamics (Crashtral), a 1.5B-parameter physics foundation model that predicts full-vehicle frontal crash deformation, stress, and strain in seconds rather than hours. Pretrained on 40,000 simulations, it is intended to accelerate automotive design iteration.",
+      "summary_zh": "Mistral宣布Mistral Crash Dynamics（Crashtral），一款15億參數物理基礎模型，可在數秒內預測整車正面碰撞的變形、應力與應變，而非數小時。以4萬次模擬預訓練，旨在加速汽車設計迭代。",
+      "analysis_en": "This marks a concrete step from language models into industrial physics simulation, showing foundation-model scaling can apply to finite-element crash data and cut iteration cycles for OEMs.",
+      "analysis_zh": "這標誌著從語言模型邁向工業物理模擬的具體一步，顯示基礎模型縮放可應用於有限元素碰撞數據，縮短整車廠迭代週期。",
       "quote": "Crashtral predicts a full-vehicle impact in seconds instead of up to 24 hours, including how the structure moves, deforms and carries stress in a frontal impact.",
       "quote_zh": "Crashtral在數秒內預測整車撞擊，而非最多24小時，包括結構如何移動、變形並在正面撞擊中承受應力。",
       "importance": 4,
       "first_seen": "2026-12-05T16:35:00Z",
-      "updated_at": "2026-12-06T04:35:02.164255+00:00",
+      "updated_at": "2026-12-06T10:35:01.627780+00:00",
       "links": [
+        {
+          "label": "Mistral (via Reuters)",
+          "url": "https://www.reuters.com/technology/mistral-unveils-new-ai-model-car-crash-simulation-2026-12-03/"
+        },
         {
           "label": "Mistral on X",
           "url": "https://x.com/MistralAI/status/2128490064321679480"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/technology/mistral-unveils-new-ai-model-car-crash-simulation-2026-12-03/"
         },
         {
           "label": "Mistral Blog",
@@ -126,17 +169,21 @@
       "category": "google",
       "source_type": "official_blog",
       "title_en": "Google launches Gemini 4 Live and Gemini 4 Live Translate for faster real-time audio",
-      "title_zh": "Google推出Gemini 4 Live與Gemini 4 Live Translate，實現更快即時音訊",
+      "title_zh": "Google推出Gemini 4 Live與Gemini 4 Live Translate，加速即時音訊",
       "summary_en": "Google DeepMind introduced Gemini 4 Live and Gemini 4 Live Translate. Live cuts time-to-first-audio over 3x to 0.39s versus prior generation with optional high thinking and proactive video; Live Translate halves start latency across 70+ languages.",
-      "summary_zh": "Google DeepMind推出Gemini 4 Live與Gemini 4 Live Translate。Live將首次音訊延遲較前代縮短超過3倍至0.39秒，並提供可選高思考與主動影片；Live Translate將70多種語言的啟動延遲減半。",
-      "analysis_en": "Lower latency plus optional reasoning and proactive vision makes voice agents more practical for continuous tasks without awkward pauses. The broad surface rollout (Search Live, etc.) expands real-time multimodal use.",
-      "analysis_zh": "更低延遲加上可選推理與主動視覺，使語音代理在連續任務中更實用，避免尷尬停頓。廣泛表面推出（Search Live等）擴展了即時多模態應用。",
+      "summary_zh": "Google DeepMind推出Gemini 4 Live與Gemini 4 Live Translate。Live將首次音訊時間縮短超過3倍至0.39秒，並可選高思考與主動影片；Live Translate將70多種語言的啟動延遲減半。",
+      "analysis_en": "Lower latency plus optional reasoning and proactive vision makes voice agents more practical for continuous tasks without awkward pauses. The broad surface rollout (Search Live, Translate, Meet, eyewear) accelerates real-world adoption.",
+      "analysis_zh": "更低延遲加上可選推理與主動視覺，使語音代理在連續任務中更實用，避免尷尬停頓。廣泛產品面推出（Search Live、Translate、Meet、眼鏡）加速真實世界採用。",
       "quote": "Gemini 4 Live and Gemini 4 Live Translate deliver faster, higher-quality, real-time audio experiences with proactive video and live translation across 70+ languages.",
       "quote_zh": "Gemini 4 Live與Gemini 4 Live Translate提供更快、更高品質的即時音訊體驗，包含主動影片與70多種語言的即時翻譯。",
       "importance": 4,
       "first_seen": "2026-12-05T16:35:00Z",
-      "updated_at": "2026-12-06T04:35:02.164255+00:00",
+      "updated_at": "2026-12-06T10:35:01.627780+00:00",
       "links": [
+        {
+          "label": "Google DeepMind / Blog",
+          "url": "https://deepmind.google/models/gemini/"
+        },
         {
           "label": "Google Blog",
           "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
@@ -151,19 +198,23 @@
       "id": "anthropic-pretraining-loss-flops-pacing-2026-12-04",
       "story_id": "anthropic-pretraining-loss-flops-pacing-2026-12-04",
       "category": "anthropic",
-      "source_type": "official_blog",
+      "source_type": "official_x",
       "title_en": "Anthropic discloses most 2026 Claude models trained under 1e26 FLOPs; argues loss alone insufficient for pacing",
-      "title_zh": "Anthropic披露2026年多數Claude模型以低於1e26 FLOPs訓練；主張僅靠損失不足以控速",
-      "summary_en": "Anthropic co-founder Sam McCandlish stated that most Claude models released in 2026, including frontier ones, were trained with less than 1e26 FLOPs. CSO Jared Kaplan published Anthropic’s pretraining loss curve in response to OpenAI’s proposal, arguing loss alone is insufficient for pacing because RL drives large capability jumps with little loss change.",
-      "summary_zh": "Anthropic共同創辦人Sam McCandlish表示，2026年發布的多數Claude模型（包括前沿模型）以低於1e26 FLOPs訓練。CSO Jared Kaplan發布Anthropic的預訓練損失曲線回應OpenAI提案，主張僅靠損失不足以控速，因為RL能在損失幾乎不變下帶來大幅能力躍升。",
-      "analysis_en": "Public loss curves and FLOPs disclosure increase transparency on efficiency gains and challenge compute-only regulatory triggers such as California’s SB 53 threshold. The exchange highlights differing views on suitable pacing metrics.",
-      "analysis_zh": "公開損失曲線與FLOPs披露提升效率增益的透明度，並挑戰僅以算力為基礎的監管門檻（如加州SB 53）。此交流凸顯對合適控速指標的不同看法。",
+      "title_zh": "Anthropic披露2026年多數Claude模型以少於1e26 FLOPs訓練；主張單靠損失不足以控制節奏",
+      "summary_en": "Anthropic co-founder Sam McCandlish stated that most Claude models released in 2026, including frontier ones, were trained with less than 1e26 FLOPs. CSO Jared Kaplan published Anthropic’s pretraining loss curve in response to OpenAI’s proposal, arguing loss alone misses reinforcement-learning gains.",
+      "summary_zh": "Anthropic共同創辦人Sam McCandlish表示，2026年發布的多數Claude模型（含前沿模型）以少於1e26 FLOPs訓練。CSO Jared Kaplan發布Anthropic預訓練損失曲線回應OpenAI提案，主張單靠損失會錯過強化學習帶來的能力提升。",
+      "analysis_en": "Public loss curves and FLOPs disclosure increase transparency on efficiency gains and challenge compute-only regulatory triggers such as California’s SB 53 threshold. The exchange highlights ongoing debate on multi-metric pacing mechanisms.",
+      "analysis_zh": "公開損失曲線與FLOPs披露提升效率增益的透明度，並挑戰僅以算力為觸發的監管門檻（如加州SB 53）。這場交流凸顯多指標節奏控制機制的持續辯論。",
       "quote": "Most of the Claude models we released this year, including ones that have pushed the frontier of capabilities, were trained with less compute than 1e26 FLOPs.",
       "quote_zh": "我們今年發布的多數Claude模型，包括推動能力前沿的那些，以少於1e26 FLOPs的算力訓練。",
       "importance": 4,
       "first_seen": "2026-12-05T16:35:00Z",
-      "updated_at": "2026-12-06T04:35:02.164255+00:00",
+      "updated_at": "2026-12-06T10:35:01.627780+00:00",
       "links": [
+        {
+          "label": "Anthropic / Kaplan response",
+          "url": "https://www.anthropic.com"
+        },
         {
           "label": "Anthropic Research",
           "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
@@ -184,17 +235,21 @@
       "category": "google",
       "source_type": "official_blog",
       "title_en": "Google releases MedGemma 2, open models for clinical AI tools",
-      "title_zh": "Google發布MedGemma 2，用於臨床AI工具的開放模型",
+      "title_zh": "Google發布MedGemma 2，開源臨床AI工具模型",
       "summary_en": "Google released MedGemma 2, its most advanced open model for health AI, built on Gemma 4. The 26B MoE (activating 4B) and E4B variants support reasoning, summarization, imaging, and tool use, enabling offline or local clinical applications.",
-      "summary_zh": "Google發布MedGemma 2，其最先進的開放健康AI模型，基於Gemma 4。26B MoE（激活4B）與E4B變體支援推理、摘要、影像與工具使用，可實現離線或本地臨床應用。",
-      "analysis_en": "Open weights lower the barrier for specialized healthcare tooling that can run privately, which matters for regulated or low-connectivity settings. Adoption will depend on real clinical validation.",
-      "analysis_zh": "開放權重降低了可私有運行的專業醫療工具門檻，對受監管或低連接環境很重要。採用將取決於真實臨床驗證。",
+      "summary_zh": "Google發布MedGemma 2，其最先進的健康AI開源模型，基於Gemma 4。26B MoE（啟動4B）與E4B變體支援推理、摘要、影像與工具使用，可離線或本地執行臨床應用。",
+      "analysis_en": "Open weights lower the barrier for specialized healthcare tooling that can run privately, which matters for regulated or low-connectivity settings. Adoption will depend on real clinical validation and regulatory pathways.",
+      "analysis_zh": "開源權重降低可私密運行的專科醫療工具門檻，對受監管或低連線環境重要。採用將取決於真實臨床驗證與監管途徑。",
       "quote": "Developers can now use MedGemma 2 to build adaptable clinical tools that clinicians can use to query patient histories and cite hospital guidelines, all while running entirely offline.",
       "quote_zh": "開發者現在可使用 MedGemma 2 建構可適配的臨床工具，讓臨床人員查詢病患病史並引用醫院指引，且能完全離線運行。",
       "importance": 3,
       "first_seen": "2026-12-05T16:35:00Z",
-      "updated_at": "2026-12-06T04:35:02.164255+00:00",
+      "updated_at": "2026-12-06T10:35:01.627780+00:00",
       "links": [
+        {
+          "label": "Google Research",
+          "url": "https://blog.google"
+        },
         {
           "label": "Google Blog (reported)",
           "url": "https://aienews.org/digest/2026-12-05/"
@@ -211,17 +266,21 @@
       "category": "google",
       "source_type": "official_blog",
       "title_en": "Google DeepMind releases CellGemma open model for predicting cell responses",
-      "title_zh": "Google DeepMind發布CellGemma開放模型，用於預測細胞反應",
+      "title_zh": "Google DeepMind發布CellGemma開源模型，預測細胞反應",
       "summary_en": "Google DeepMind introduced CellGemma, a small open foundation model on the Gemma 4 E4B architecture trained on over 564 million cell states. It predicts how human cells respond to drugs, cytokines, CRISPR perturbations, and real treatments.",
-      "summary_zh": "Google DeepMind推出CellGemma，基於Gemma 4 E4B架構的小型開放基礎模型，在超過5.64億細胞狀態上訓練。它預測人類細胞對藥物、細胞激素、CRISPR擾動與真實治療的反應。",
-      "analysis_en": "A lightweight, gene-tokenized open model that runs locally could broaden access to virtual drug screening for academic and smaller labs. Whether predictions consistently translate to wet-lab results remains to be shown.",
-      "analysis_zh": "輕量、基因標記的開放模型可在本地運行，可能擴大學術與小型實驗室的虛擬藥物篩選機會。預測是否能持續轉化為濕實驗結果仍待驗證。",
+      "summary_zh": "Google DeepMind推出CellGemma，基於Gemma 4 E4B架構的小型開源基礎模型，以超過5.64億細胞狀態訓練。可預測人類細胞對藥物、細胞因子、CRISPR擾動與真實治療的反應。",
+      "analysis_en": "A lightweight, gene-tokenized open model that runs locally could broaden access to virtual drug screening for academic and smaller labs. Whether predictions consistently translate to wet-lab results remains the key test.",
+      "analysis_zh": "輕量、基因標記化的可本地運行開源模型，可擴大學術與小型實驗室虛擬藥物篩選的使用。預測能否一致轉化為濕實驗室結果仍是關鍵考驗。",
       "quote": "Our new open model predicts how human cells respond to candidate treatments.",
       "quote_zh": "我們的新開放模型預測人類細胞如何回應候選治療。",
       "importance": 3,
       "first_seen": "2026-12-05T16:35:00Z",
-      "updated_at": "2026-12-06T04:35:02.164255+00:00",
+      "updated_at": "2026-12-06T10:35:01.627780+00:00",
       "links": [
+        {
+          "label": "Google DeepMind",
+          "url": "https://deepmind.google"
+        },
         {
           "label": "Google DeepMind (reported)",
           "url": "https://thesuperintelligencenews.com/topics/labs"
@@ -240,19 +299,23 @@
       "id": "openai-california-chatgpt-enterprise-deal-2026-12-04",
       "story_id": "openai-california-chatgpt-enterprise-deal-2026-12-04",
       "category": "openai",
-      "source_type": "official_blog",
+      "source_type": "product",
       "title_en": "OpenAI expands discounted ChatGPT Enterprise access for California agencies",
-      "title_zh": "OpenAI擴大加州機構的折扣ChatGPT Enterprise存取",
+      "title_zh": "OpenAI擴大加州機構ChatGPT Enterprise優惠使用",
       "summary_en": "OpenAI announced a statewide agreement making ChatGPT Enterprise available to eligible California state and local government agencies with no monthly per-user platform fee and a 50% discount on usage, with no minimum seats or spend.",
-      "summary_zh": "OpenAI宣布全州協議，讓符合資格的加州州與地方政府機構可使用ChatGPT Enterprise，無每月每用戶平台費，使用費打五折，無最低席次或支出要求。",
-      "analysis_en": "Removing seat fees and offering usage discounts lowers the procurement barrier for public-sector pilots, potentially accelerating government AI adoption. Actual uptake and measured outcomes will determine impact.",
-      "analysis_zh": "取消席次費並提供使用折扣，降低公部門試點的採購門檻，可能加速政府AI採用。實際採用率與衡量結果將決定影響。",
+      "summary_zh": "OpenAI宣布全州協議，讓符合資格的加州州與地方政府機構使用ChatGPT Enterprise，無每月每用戶平台費，使用量享50%折扣，無最低席位或支出要求。",
+      "analysis_en": "Removing seat fees and offering usage discounts lowers the procurement barrier for public-sector pilots, potentially accelerating government AI adoption. Actual uptake and measured productivity gains will determine impact.",
+      "analysis_zh": "取消席位費並提供使用折扣降低公共部門試點的採購門檻，可能加速政府AI採用。實際採用與衡量的生產力提升將決定影響。",
       "quote": "Eligible California state and local government agencies can use ChatGPT Enterprise with no monthly platform fee per user and receive a 50% discount on usage, with no minimum seat count or spending commitment.",
       "quote_zh": "符合資格的加州州與地方政府機構可使用 ChatGPT Enterprise，無每月每使用者平台費，並獲得使用量 50% 折扣，無最低座位數或花費承諾。",
       "importance": 3,
       "first_seen": "2026-12-05T16:35:00Z",
-      "updated_at": "2026-12-06T04:35:02.164255+00:00",
+      "updated_at": "2026-12-06T10:35:01.627780+00:00",
       "links": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com"
+        },
         {
           "label": "OpenAI (reported)",
           "url": "https://aienews.org/digest/2026-12-05/"
@@ -272,18 +335,26 @@
       "story_id": "xai-elon-gpu-rental-prices-inference-2026-12-05",
       "category": "xai",
       "source_type": "official_x",
-      "title_en": "Elon Musk notes rising GPU rental prices for large blocks; seeks inference capacity for Grok",
-      "title_zh": "Elon Musk指出大區塊GPU租賃價格上升；尋求Grok推理容量",
-      "summary_en": "Elon Musk posted that SpaceX is seeing GPU rental prices increase significantly for large blocks with high-quality networking, while prices fall for smaller blocks under ~5000 GPUs where network speed is less critical. He stated the company desperately wants to rent AI/SI compute for Grok inference to focus Colossus 2 on training.",
-      "summary_zh": "Elon Musk發文指出，SpaceX看到具備高品質網路的大區塊GPU租賃價格顯著上升，而約5000以下、網路速度不關鍵的小區塊價格則下降。他表示公司迫切希望租用AI/SI算力用於Grok推理，以便將Colossus 2集中於訓練。",
-      "analysis_en": "The posts signal continued tight supply for high-end clustered GPUs even as smaller configurations soften, and show xAI/SpaceX prioritizing rapid bring-up of its own training and inference capacity.",
-      "analysis_zh": "這些貼文顯示高端集群GPU供應仍緊，即使較小配置價格放緩，並顯示xAI/SpaceX優先快速啟動自身訓練與推理容量。",
-      "quote": "SpaceX is seeing GPU rental prices increase significantly for large blocks of GPUs with high-quality networking. ... We ourselves desperately want to rent AI/SI compute for Grok inference.",
-      "quote_zh": "SpaceX看到具備高品質網路的大區塊GPU租賃價格顯著上升。...我們自己迫切希望租用AI/SI算力用於Grok推理。",
+      "title_en": "Elon Musk notes rising GPU rental prices for large blocks; seeks inference capacity for Grok; Colossus 2 to double",
+      "title_zh": "Elon Musk指出大區塊GPU租賃價格上漲；尋求Grok推論容量；Colossus 2將翻倍",
+      "summary_en": "Elon Musk posted that SpaceX is seeing GPU rental prices increase significantly for large blocks with high-quality networking, while prices fall for smaller blocks under ~5000 GPUs. He stated the company desperately wants to rent AI/SI compute for Grok inference. Separately, he noted Colossus 2 (Epoch AI: 1,246 MW IT power, largest tracked) will roughly double within 30 days.",
+      "summary_zh": "Elon Musk發文表示SpaceX看到大區塊、高品質網路GPU租賃價格顯著上漲，而約5000顆以下小區塊價格下降。他表示公司急需租用AI/SI算力供Grok推論。另指出Colossus 2（Epoch AI：1,246 MW IT功率，追蹤中最大）將在30天內約翻倍。",
+      "analysis_en": "The posts signal continued tight supply for high-end clustered GPUs even as smaller configurations soften, and show xAI/SpaceX prioritizing rapid bring-up of its own training and inference capacity while still seeking external inference capacity.",
+      "analysis_zh": "這些貼文顯示高端叢集GPU供應仍緊張，即使較小配置價格放軟，並顯示xAI/SpaceX優先快速上線自身訓練與推論容量，同時仍尋求外部推論容量。",
+      "quote": "Colossus 2 will be ~double that number within ~30 days",
+      "quote_zh": "Colossus 2將在約30天內約為該數字的兩倍",
       "importance": 3,
       "first_seen": "2026-12-05T16:35:00Z",
-      "updated_at": "2026-12-06T04:35:02.164255+00:00",
+      "updated_at": "2026-12-06T10:35:01.627780+00:00",
       "links": [
+        {
+          "label": "Elon Musk on X",
+          "url": "https://x.com/elonmusk/status/2129507934644396418"
+        },
+        {
+          "label": "Epoch AI Colossus 2",
+          "url": "https://epoch.ai/data/ai-data-centers/directory/colossus-2"
+        },
         {
           "label": "Elon Musk on X",
           "url": "https://x.com/elonmusk/status/2129238004443009475"
@@ -303,20 +374,24 @@
         "category": "openai",
         "source_type": "official_blog",
         "title_en": "OpenAI and Anthropic jointly disclose AI-discovered cryptographic weaknesses, accelerate PQC migration",
-        "title_zh": "OpenAI與Anthropic聯合披露AI發現的密碼學弱點，加速後量子密碼遷移",
-        "summary_en": "OpenAI and Anthropic published a joint statement on December 5 stating that researchers at both labs, while testing unreleased models, separately found mathematical weaknesses in some cryptography protecting the internet. The issues pre-existed, do not affect NIST post-quantum standards, and pose no immediate public threat. The labs reported them to the US government and are accelerating their own systems' migration to post-quantum cryptography into the first half of 2027.",
-        "summary_zh": "OpenAI與Anthropic於12月5日發表聯合聲明，稱雙方研究人員在測試未發布模型時，分別發現保護網際網路的部分密碼學存在數學弱點。這些問題早已存在，不影響NIST後量子標準，對公眾無立即威脅。兩家實驗室已向美國政府通報，並將自身系統的後量子密碼遷移加速至2027年上半年。",
-        "analysis_en": "The coordinated disclosure shows frontier labs treating AI-assisted cryptanalysis as a real operational risk and choosing transparency with government over secrecy, which could accelerate industry-wide post-quantum migration timelines.",
-        "analysis_zh": "協調披露顯示前沿實驗室將AI輔助密碼分析視為真實營運風險，並選擇與政府透明合作而非保密，這可能加速產業整體後量子遷移時程。",
+        "title_zh": "OpenAI與Anthropic聯合披露AI發現的加密弱點，加速後量子密碼遷移",
+        "summary_en": "OpenAI and Anthropic published a joint statement on December 5 stating that researchers at both labs, while testing unreleased models, separately found mathematical weaknesses in some cryptography protecting the internet. The issues pre-existed, do not affect NIST post-quantum standards, and pose no immediate public threat. Both labs are accelerating their own migration to the first half of 2027 and have restricted access to the findings.",
+        "summary_zh": "OpenAI與Anthropic於12月5日發布聯合聲明，表示雙方研究人員在測試未公開模型時分別發現保護網際網路的部分加密存在數學弱點。這些問題早已存在，不影響NIST後量子標準，也不構成立即公眾威脅。兩家實驗室正將自身遷移提前至2027年上半年，並限制相關發現的存取。",
+        "analysis_en": "The coordinated disclosure shows frontier labs treating AI-assisted cryptanalysis as a real operational risk and choosing transparency with government over secrecy, which could accelerate industry-wide PQC timelines while limiting adversary advantage from unpublished methods.",
+        "analysis_zh": "協調披露顯示前沿實驗室將AI輔助密碼分析視為真實營運風險，並選擇與政府透明合作而非保密，這可能加速全產業後量子時間表，同時限制對手從未公開方法中獲利。",
         "quote": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed.",
-        "quote_zh": "近幾個月，在測試未發布模型時，OpenAI與Anthropic的研究人員分別發現保護網際網路的部分密碼學存在弱點。這些弱點存在於底層數學中，且一直存在。",
+        "quote_zh": "近幾個月，OpenAI與Anthropic的研究人員在測試未公開模型時分別發現保護網際網路的部分加密存在弱點。這些弱點存在於底層數學中，且一直存在。",
         "importance": 5,
         "first_seen": "2026-12-05T17:21:00Z",
-        "updated_at": "2026-12-06T04:35:02.164255+00:00",
+        "updated_at": "2026-12-06T10:35:01.627780+00:00",
         "links": [
           {
             "label": "OpenAI Blog",
             "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+          },
+          {
+            "label": "Anthropic on X",
+            "url": "https://x.com/AnthropicAI/status/2129264898932899987"
           },
           {
             "label": "Anthropic News",
@@ -329,22 +404,53 @@
         ]
       },
       {
+        "id": "openai-smooth-4d-poincare-claim-2026-12-04",
+        "story_id": "openai-smooth-4d-poincare-claim-2026-12-04",
+        "category": "openai",
+        "source_type": "paper",
+        "title_en": "OpenAI posts six manuscripts claiming unreleased model disproved smooth 4D Poincaré conjecture",
+        "title_zh": "OpenAI發布六篇手稿，宣稱未公開模型證偽光滑四維龐加萊猜想",
+        "summary_en": "On December 4 OpenAI added six manuscripts to its public math repository, produced by an unreleased internal model, claiming constructions of exotic four-spheres that disprove the smooth four-dimensional Poincaré conjecture via Khovanov homology and nonabelian monopoles. A Lean formalization of the headline claim was also posted. Independent verification by topologists has only just begun.",
+        "summary_zh": "OpenAI於12月4日將六篇手稿加入公開數學倉庫，由未公開內部模型產出，宣稱透過Khovanov同調與非阿貝爾單極子構造怪異四維球面，證偽光滑四維龐加萊猜想。同時發布標題主張的Lean形式化。拓撲學家的獨立驗證才剛開始。",
+        "analysis_en": "If independently confirmed, this would mark one of the highest-profile AI-assisted resolutions of a century-old open problem and further demonstrate frontier models' capacity for novel mathematical construction. Verification remains the critical uncertainty given the papers' length and prior repository withdrawals.",
+        "analysis_zh": "若經獨立確認，這將是AI輔助解決百年未解問題的最高調案例之一，進一步展現前沿模型進行新穎數學建構的能力。鑑於論文篇幅與先前倉庫撤稿，驗證仍是關鍵不確定性。",
+        "quote": "We disprove the smooth four-dimensional Poincaré conjecture.",
+        "quote_zh": "我們證偽光滑四維龐加萊猜想。",
+        "importance": 5,
+        "first_seen": "2026-12-05T00:00:00Z",
+        "updated_at": "2026-12-06T10:35:01.627780+00:00",
+        "links": [
+          {
+            "label": "OpenAI Math Repository",
+            "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026"
+          },
+          {
+            "label": "Nature via MLQ",
+            "url": "https://mlq.ai/news/openai-posts-a-claimed-disproof-of-the-smooth-4d-poincare-conjecture/"
+          }
+        ]
+      },
+      {
         "id": "openai-revenue-north-star-ipo-2026-12-05",
         "story_id": "openai-revenue-north-star-ipo-2026-12-05",
         "category": "openai",
         "source_type": "news",
         "title_en": "OpenAI shifts north star to near-term revenue ahead of IPO; reports show Q4 target miss",
-        "title_zh": "OpenAI將北極星指標轉向近期營收以備IPO；報導顯示Q4目標未達",
-        "summary_en": "Bloomberg and others reported that OpenAI President Greg Brockman sent an internal memo on December 4 telling staff that “time-discounted revenue” would replace user numbers as the company’s most important metric ahead of an expected 2027 IPO. The shift prioritizes near-term monetization and efficiency over growth proxies.",
-        "summary_zh": "Bloomberg等報導指出，OpenAI總裁Greg Brockman於12月4日向員工發出內部備忘錄，稱「時間折扣營收」將取代用戶數成為公司最重要指標，以應對預期的2027年IPO。此轉變優先考慮近期變現與效率，而非成長代理指標。",
-        "analysis_en": "The memo formalizes a shift from growth-at-all-costs toward monetization and efficiency, consistent with public-company preparation and reported cash burn. Whether the revenue shortfall is structural remains unclear.",
-        "analysis_zh": "備忘錄正式將從不惜一切成本成長轉向變現與效率，符合上市公司準備與報導中的現金消耗。營收缺口是否為結構性問題仍不清楚。",
+        "title_zh": "OpenAI在IPO前將北極星轉向近期營收；報導顯示第四季目標未達",
+        "summary_en": "Bloomberg and others reported that OpenAI President Greg Brockman sent an internal memo on December 4 telling staff that “time-discounted revenue” would replace user numbers as the company’s most important metric ahead of an expected 2027 IPO. Separate reporting indicated Q4 revenue growth fell short of internal targets.",
+        "summary_zh": "Bloomberg等報導OpenAI總裁Greg Brockman於12月4日發出內部備忘錄，告知員工「時間折現營收」將取代用戶數，成為預期2027年IPO前最重要指標。另有報導指出第四季營收成長未達內部目標。",
+        "analysis_en": "The memo formalizes a shift from growth-at-all-costs toward monetization and efficiency, consistent with public-company preparation and reported cash burn. Whether the revenue shortfall is temporary or structural remains unclear from public data.",
+        "analysis_zh": "備忘錄將成長至上的策略正式轉向變現與效率，符合上市公司準備與已報導的現金消耗。營收缺口是暫時還是結構性，從公開數據仍不清楚。",
         "quote": "Our most important business metric will be top-line revenue, which also is driven by efficiency — the more compute efficient we are, the more we can put compute to revenue-generating purposes.",
         "quote_zh": "我們最重要的商業指標將是營收，這也由效率驅動——我們越能有效利用算力，就越能將算力投入產生營收的用途。",
         "importance": 4,
         "first_seen": "2026-12-05T15:00:00Z",
-        "updated_at": "2026-12-06T04:35:02.164255+00:00",
+        "updated_at": "2026-12-06T10:35:01.627780+00:00",
         "links": [
+          {
+            "label": "Bloomberg (reported)",
+            "url": "https://www.bloomberg.com"
+          },
           {
             "label": "Bloomberg",
             "url": "https://finance.yahoo.com/technology/ai/articles/openai-tells-staff-target-revenue-190843411.html"
@@ -359,19 +465,23 @@
         "id": "openai-california-chatgpt-enterprise-deal-2026-12-04",
         "story_id": "openai-california-chatgpt-enterprise-deal-2026-12-04",
         "category": "openai",
-        "source_type": "official_blog",
+        "source_type": "product",
         "title_en": "OpenAI expands discounted ChatGPT Enterprise access for California agencies",
-        "title_zh": "OpenAI擴大加州機構的折扣ChatGPT Enterprise存取",
+        "title_zh": "OpenAI擴大加州機構ChatGPT Enterprise優惠使用",
         "summary_en": "OpenAI announced a statewide agreement making ChatGPT Enterprise available to eligible California state and local government agencies with no monthly per-user platform fee and a 50% discount on usage, with no minimum seats or spend.",
-        "summary_zh": "OpenAI宣布全州協議，讓符合資格的加州州與地方政府機構可使用ChatGPT Enterprise，無每月每用戶平台費，使用費打五折，無最低席次或支出要求。",
-        "analysis_en": "Removing seat fees and offering usage discounts lowers the procurement barrier for public-sector pilots, potentially accelerating government AI adoption. Actual uptake and measured outcomes will determine impact.",
-        "analysis_zh": "取消席次費並提供使用折扣，降低公部門試點的採購門檻，可能加速政府AI採用。實際採用率與衡量結果將決定影響。",
+        "summary_zh": "OpenAI宣布全州協議，讓符合資格的加州州與地方政府機構使用ChatGPT Enterprise，無每月每用戶平台費，使用量享50%折扣，無最低席位或支出要求。",
+        "analysis_en": "Removing seat fees and offering usage discounts lowers the procurement barrier for public-sector pilots, potentially accelerating government AI adoption. Actual uptake and measured productivity gains will determine impact.",
+        "analysis_zh": "取消席位費並提供使用折扣降低公共部門試點的採購門檻，可能加速政府AI採用。實際採用與衡量的生產力提升將決定影響。",
         "quote": "Eligible California state and local government agencies can use ChatGPT Enterprise with no monthly platform fee per user and receive a 50% discount on usage, with no minimum seat count or spending commitment.",
         "quote_zh": "符合資格的加州州與地方政府機構可使用 ChatGPT Enterprise，無每月每使用者平台費，並獲得使用量 50% 折扣，無最低座位數或花費承諾。",
         "importance": 3,
         "first_seen": "2026-12-05T16:35:00Z",
-        "updated_at": "2026-12-06T04:35:02.164255+00:00",
+        "updated_at": "2026-12-06T10:35:01.627780+00:00",
         "links": [
+          {
+            "label": "OpenAI",
+            "url": "https://openai.com"
+          },
           {
             "label": "OpenAI (reported)",
             "url": "https://aienews.org/digest/2026-12-05/"
@@ -392,19 +502,23 @@
         "id": "anthropic-pretraining-loss-flops-pacing-2026-12-04",
         "story_id": "anthropic-pretraining-loss-flops-pacing-2026-12-04",
         "category": "anthropic",
-        "source_type": "official_blog",
+        "source_type": "official_x",
         "title_en": "Anthropic discloses most 2026 Claude models trained under 1e26 FLOPs; argues loss alone insufficient for pacing",
-        "title_zh": "Anthropic披露2026年多數Claude模型以低於1e26 FLOPs訓練；主張僅靠損失不足以控速",
-        "summary_en": "Anthropic co-founder Sam McCandlish stated that most Claude models released in 2026, including frontier ones, were trained with less than 1e26 FLOPs. CSO Jared Kaplan published Anthropic’s pretraining loss curve in response to OpenAI’s proposal, arguing loss alone is insufficient for pacing because RL drives large capability jumps with little loss change.",
-        "summary_zh": "Anthropic共同創辦人Sam McCandlish表示，2026年發布的多數Claude模型（包括前沿模型）以低於1e26 FLOPs訓練。CSO Jared Kaplan發布Anthropic的預訓練損失曲線回應OpenAI提案，主張僅靠損失不足以控速，因為RL能在損失幾乎不變下帶來大幅能力躍升。",
-        "analysis_en": "Public loss curves and FLOPs disclosure increase transparency on efficiency gains and challenge compute-only regulatory triggers such as California’s SB 53 threshold. The exchange highlights differing views on suitable pacing metrics.",
-        "analysis_zh": "公開損失曲線與FLOPs披露提升效率增益的透明度，並挑戰僅以算力為基礎的監管門檻（如加州SB 53）。此交流凸顯對合適控速指標的不同看法。",
+        "title_zh": "Anthropic披露2026年多數Claude模型以少於1e26 FLOPs訓練；主張單靠損失不足以控制節奏",
+        "summary_en": "Anthropic co-founder Sam McCandlish stated that most Claude models released in 2026, including frontier ones, were trained with less than 1e26 FLOPs. CSO Jared Kaplan published Anthropic’s pretraining loss curve in response to OpenAI’s proposal, arguing loss alone misses reinforcement-learning gains.",
+        "summary_zh": "Anthropic共同創辦人Sam McCandlish表示，2026年發布的多數Claude模型（含前沿模型）以少於1e26 FLOPs訓練。CSO Jared Kaplan發布Anthropic預訓練損失曲線回應OpenAI提案，主張單靠損失會錯過強化學習帶來的能力提升。",
+        "analysis_en": "Public loss curves and FLOPs disclosure increase transparency on efficiency gains and challenge compute-only regulatory triggers such as California’s SB 53 threshold. The exchange highlights ongoing debate on multi-metric pacing mechanisms.",
+        "analysis_zh": "公開損失曲線與FLOPs披露提升效率增益的透明度，並挑戰僅以算力為觸發的監管門檻（如加州SB 53）。這場交流凸顯多指標節奏控制機制的持續辯論。",
         "quote": "Most of the Claude models we released this year, including ones that have pushed the frontier of capabilities, were trained with less compute than 1e26 FLOPs.",
         "quote_zh": "我們今年發布的多數Claude模型，包括推動能力前沿的那些，以少於1e26 FLOPs的算力訓練。",
         "importance": 4,
         "first_seen": "2026-12-05T16:35:00Z",
-        "updated_at": "2026-12-06T04:35:02.164255+00:00",
+        "updated_at": "2026-12-06T10:35:01.627780+00:00",
         "links": [
+          {
+            "label": "Anthropic / Kaplan response",
+            "url": "https://www.anthropic.com"
+          },
           {
             "label": "Anthropic Research",
             "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
@@ -427,17 +541,21 @@
         "category": "google",
         "source_type": "official_blog",
         "title_en": "Google launches Gemini 4 Live and Gemini 4 Live Translate for faster real-time audio",
-        "title_zh": "Google推出Gemini 4 Live與Gemini 4 Live Translate，實現更快即時音訊",
+        "title_zh": "Google推出Gemini 4 Live與Gemini 4 Live Translate，加速即時音訊",
         "summary_en": "Google DeepMind introduced Gemini 4 Live and Gemini 4 Live Translate. Live cuts time-to-first-audio over 3x to 0.39s versus prior generation with optional high thinking and proactive video; Live Translate halves start latency across 70+ languages.",
-        "summary_zh": "Google DeepMind推出Gemini 4 Live與Gemini 4 Live Translate。Live將首次音訊延遲較前代縮短超過3倍至0.39秒，並提供可選高思考與主動影片；Live Translate將70多種語言的啟動延遲減半。",
-        "analysis_en": "Lower latency plus optional reasoning and proactive vision makes voice agents more practical for continuous tasks without awkward pauses. The broad surface rollout (Search Live, etc.) expands real-time multimodal use.",
-        "analysis_zh": "更低延遲加上可選推理與主動視覺，使語音代理在連續任務中更實用，避免尷尬停頓。廣泛表面推出（Search Live等）擴展了即時多模態應用。",
+        "summary_zh": "Google DeepMind推出Gemini 4 Live與Gemini 4 Live Translate。Live將首次音訊時間縮短超過3倍至0.39秒，並可選高思考與主動影片；Live Translate將70多種語言的啟動延遲減半。",
+        "analysis_en": "Lower latency plus optional reasoning and proactive vision makes voice agents more practical for continuous tasks without awkward pauses. The broad surface rollout (Search Live, Translate, Meet, eyewear) accelerates real-world adoption.",
+        "analysis_zh": "更低延遲加上可選推理與主動視覺，使語音代理在連續任務中更實用，避免尷尬停頓。廣泛產品面推出（Search Live、Translate、Meet、眼鏡）加速真實世界採用。",
         "quote": "Gemini 4 Live and Gemini 4 Live Translate deliver faster, higher-quality, real-time audio experiences with proactive video and live translation across 70+ languages.",
         "quote_zh": "Gemini 4 Live與Gemini 4 Live Translate提供更快、更高品質的即時音訊體驗，包含主動影片與70多種語言的即時翻譯。",
         "importance": 4,
         "first_seen": "2026-12-05T16:35:00Z",
-        "updated_at": "2026-12-06T04:35:02.164255+00:00",
+        "updated_at": "2026-12-06T10:35:01.627780+00:00",
         "links": [
+          {
+            "label": "Google DeepMind / Blog",
+            "url": "https://deepmind.google/models/gemini/"
+          },
           {
             "label": "Google Blog",
             "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
@@ -454,17 +572,21 @@
         "category": "google",
         "source_type": "official_blog",
         "title_en": "Google releases MedGemma 2, open models for clinical AI tools",
-        "title_zh": "Google發布MedGemma 2，用於臨床AI工具的開放模型",
+        "title_zh": "Google發布MedGemma 2，開源臨床AI工具模型",
         "summary_en": "Google released MedGemma 2, its most advanced open model for health AI, built on Gemma 4. The 26B MoE (activating 4B) and E4B variants support reasoning, summarization, imaging, and tool use, enabling offline or local clinical applications.",
-        "summary_zh": "Google發布MedGemma 2，其最先進的開放健康AI模型，基於Gemma 4。26B MoE（激活4B）與E4B變體支援推理、摘要、影像與工具使用，可實現離線或本地臨床應用。",
-        "analysis_en": "Open weights lower the barrier for specialized healthcare tooling that can run privately, which matters for regulated or low-connectivity settings. Adoption will depend on real clinical validation.",
-        "analysis_zh": "開放權重降低了可私有運行的專業醫療工具門檻，對受監管或低連接環境很重要。採用將取決於真實臨床驗證。",
+        "summary_zh": "Google發布MedGemma 2，其最先進的健康AI開源模型，基於Gemma 4。26B MoE（啟動4B）與E4B變體支援推理、摘要、影像與工具使用，可離線或本地執行臨床應用。",
+        "analysis_en": "Open weights lower the barrier for specialized healthcare tooling that can run privately, which matters for regulated or low-connectivity settings. Adoption will depend on real clinical validation and regulatory pathways.",
+        "analysis_zh": "開源權重降低可私密運行的專科醫療工具門檻，對受監管或低連線環境重要。採用將取決於真實臨床驗證與監管途徑。",
         "quote": "Developers can now use MedGemma 2 to build adaptable clinical tools that clinicians can use to query patient histories and cite hospital guidelines, all while running entirely offline.",
         "quote_zh": "開發者現在可使用 MedGemma 2 建構可適配的臨床工具，讓臨床人員查詢病患病史並引用醫院指引，且能完全離線運行。",
         "importance": 3,
         "first_seen": "2026-12-05T16:35:00Z",
-        "updated_at": "2026-12-06T04:35:02.164255+00:00",
+        "updated_at": "2026-12-06T10:35:01.627780+00:00",
         "links": [
+          {
+            "label": "Google Research",
+            "url": "https://blog.google"
+          },
           {
             "label": "Google Blog (reported)",
             "url": "https://aienews.org/digest/2026-12-05/"
@@ -481,17 +603,21 @@
         "category": "google",
         "source_type": "official_blog",
         "title_en": "Google DeepMind releases CellGemma open model for predicting cell responses",
-        "title_zh": "Google DeepMind發布CellGemma開放模型，用於預測細胞反應",
+        "title_zh": "Google DeepMind發布CellGemma開源模型，預測細胞反應",
         "summary_en": "Google DeepMind introduced CellGemma, a small open foundation model on the Gemma 4 E4B architecture trained on over 564 million cell states. It predicts how human cells respond to drugs, cytokines, CRISPR perturbations, and real treatments.",
-        "summary_zh": "Google DeepMind推出CellGemma，基於Gemma 4 E4B架構的小型開放基礎模型，在超過5.64億細胞狀態上訓練。它預測人類細胞對藥物、細胞激素、CRISPR擾動與真實治療的反應。",
-        "analysis_en": "A lightweight, gene-tokenized open model that runs locally could broaden access to virtual drug screening for academic and smaller labs. Whether predictions consistently translate to wet-lab results remains to be shown.",
-        "analysis_zh": "輕量、基因標記的開放模型可在本地運行，可能擴大學術與小型實驗室的虛擬藥物篩選機會。預測是否能持續轉化為濕實驗結果仍待驗證。",
+        "summary_zh": "Google DeepMind推出CellGemma，基於Gemma 4 E4B架構的小型開源基礎模型，以超過5.64億細胞狀態訓練。可預測人類細胞對藥物、細胞因子、CRISPR擾動與真實治療的反應。",
+        "analysis_en": "A lightweight, gene-tokenized open model that runs locally could broaden access to virtual drug screening for academic and smaller labs. Whether predictions consistently translate to wet-lab results remains the key test.",
+        "analysis_zh": "輕量、基因標記化的可本地運行開源模型，可擴大學術與小型實驗室虛擬藥物篩選的使用。預測能否一致轉化為濕實驗室結果仍是關鍵考驗。",
         "quote": "Our new open model predicts how human cells respond to candidate treatments.",
         "quote_zh": "我們的新開放模型預測人類細胞如何回應候選治療。",
         "importance": 3,
         "first_seen": "2026-12-05T16:35:00Z",
-        "updated_at": "2026-12-06T04:35:02.164255+00:00",
+        "updated_at": "2026-12-06T10:35:01.627780+00:00",
         "links": [
+          {
+            "label": "Google DeepMind",
+            "url": "https://deepmind.google"
+          },
           {
             "label": "Google DeepMind (reported)",
             "url": "https://thesuperintelligencenews.com/topics/labs"
@@ -514,18 +640,26 @@
         "story_id": "xai-elon-gpu-rental-prices-inference-2026-12-05",
         "category": "xai",
         "source_type": "official_x",
-        "title_en": "Elon Musk notes rising GPU rental prices for large blocks; seeks inference capacity for Grok",
-        "title_zh": "Elon Musk指出大區塊GPU租賃價格上升；尋求Grok推理容量",
-        "summary_en": "Elon Musk posted that SpaceX is seeing GPU rental prices increase significantly for large blocks with high-quality networking, while prices fall for smaller blocks under ~5000 GPUs where network speed is less critical. He stated the company desperately wants to rent AI/SI compute for Grok inference to focus Colossus 2 on training.",
-        "summary_zh": "Elon Musk發文指出，SpaceX看到具備高品質網路的大區塊GPU租賃價格顯著上升，而約5000以下、網路速度不關鍵的小區塊價格則下降。他表示公司迫切希望租用AI/SI算力用於Grok推理，以便將Colossus 2集中於訓練。",
-        "analysis_en": "The posts signal continued tight supply for high-end clustered GPUs even as smaller configurations soften, and show xAI/SpaceX prioritizing rapid bring-up of its own training and inference capacity.",
-        "analysis_zh": "這些貼文顯示高端集群GPU供應仍緊，即使較小配置價格放緩，並顯示xAI/SpaceX優先快速啟動自身訓練與推理容量。",
-        "quote": "SpaceX is seeing GPU rental prices increase significantly for large blocks of GPUs with high-quality networking. ... We ourselves desperately want to rent AI/SI compute for Grok inference.",
-        "quote_zh": "SpaceX看到具備高品質網路的大區塊GPU租賃價格顯著上升。...我們自己迫切希望租用AI/SI算力用於Grok推理。",
+        "title_en": "Elon Musk notes rising GPU rental prices for large blocks; seeks inference capacity for Grok; Colossus 2 to double",
+        "title_zh": "Elon Musk指出大區塊GPU租賃價格上漲；尋求Grok推論容量；Colossus 2將翻倍",
+        "summary_en": "Elon Musk posted that SpaceX is seeing GPU rental prices increase significantly for large blocks with high-quality networking, while prices fall for smaller blocks under ~5000 GPUs. He stated the company desperately wants to rent AI/SI compute for Grok inference. Separately, he noted Colossus 2 (Epoch AI: 1,246 MW IT power, largest tracked) will roughly double within 30 days.",
+        "summary_zh": "Elon Musk發文表示SpaceX看到大區塊、高品質網路GPU租賃價格顯著上漲，而約5000顆以下小區塊價格下降。他表示公司急需租用AI/SI算力供Grok推論。另指出Colossus 2（Epoch AI：1,246 MW IT功率，追蹤中最大）將在30天內約翻倍。",
+        "analysis_en": "The posts signal continued tight supply for high-end clustered GPUs even as smaller configurations soften, and show xAI/SpaceX prioritizing rapid bring-up of its own training and inference capacity while still seeking external inference capacity.",
+        "analysis_zh": "這些貼文顯示高端叢集GPU供應仍緊張，即使較小配置價格放軟，並顯示xAI/SpaceX優先快速上線自身訓練與推論容量，同時仍尋求外部推論容量。",
+        "quote": "Colossus 2 will be ~double that number within ~30 days",
+        "quote_zh": "Colossus 2將在約30天內約為該數字的兩倍",
         "importance": 3,
         "first_seen": "2026-12-05T16:35:00Z",
-        "updated_at": "2026-12-06T04:35:02.164255+00:00",
+        "updated_at": "2026-12-06T10:35:01.627780+00:00",
         "links": [
+          {
+            "label": "Elon Musk on X",
+            "url": "https://x.com/elonmusk/status/2129507934644396418"
+          },
+          {
+            "label": "Epoch AI Colossus 2",
+            "url": "https://epoch.ai/data/ai-data-centers/directory/colossus-2"
+          },
           {
             "label": "Elon Musk on X",
             "url": "https://x.com/elonmusk/status/2129238004443009475"
@@ -542,26 +676,26 @@
         "id": "mistral-crashtral-physics-foundation-model-2026-12-03",
         "story_id": "mistral-crashtral-physics-foundation-model-2026-12-03",
         "category": "frontier_other",
-        "source_type": "official_x",
+        "source_type": "official_blog",
         "title_en": "Mistral announces Crashtral, first physics foundation model for vehicle crash simulation",
-        "title_zh": "Mistral宣布Crashtral，首個用於車輛碰撞模擬的物理基礎模型",
-        "summary_en": "Mistral announced Mistral Crash Dynamics (Crashtral), a 1.5B-parameter physics foundation model that predicts full-vehicle frontal crash deformation, stress, and strain in seconds rather than hours. Pretrained on 40,000 simulations, it is in early preview with open weights planned for January 2027.",
-        "summary_zh": "Mistral宣布Mistral Crash Dynamics（Crashtral），一個15億參數的物理基礎模型，能在數秒內預測整車正面碰撞的變形、應力與應變，而非數小時。它在4萬次模擬上預訓練，目前為早期預覽，開放權重計劃於2027年1月發布。",
-        "analysis_en": "This marks a concrete step from language models into industrial physics simulation, showing foundation-model scaling can apply to finite-element crash data and cut iteration cycles for automotive engineering.",
-        "analysis_zh": "這標誌著從語言模型跨入工業物理模擬的具體一步，顯示基礎模型縮放可應用於有限元素碰撞數據，並縮短汽車工程的迭代週期。",
+        "title_zh": "Mistral宣布Crashtral，首個車輛碰撞模擬物理基礎模型",
+        "summary_en": "Mistral announced Mistral Crash Dynamics (Crashtral), a 1.5B-parameter physics foundation model that predicts full-vehicle frontal crash deformation, stress, and strain in seconds rather than hours. Pretrained on 40,000 simulations, it is intended to accelerate automotive design iteration.",
+        "summary_zh": "Mistral宣布Mistral Crash Dynamics（Crashtral），一款15億參數物理基礎模型，可在數秒內預測整車正面碰撞的變形、應力與應變，而非數小時。以4萬次模擬預訓練，旨在加速汽車設計迭代。",
+        "analysis_en": "This marks a concrete step from language models into industrial physics simulation, showing foundation-model scaling can apply to finite-element crash data and cut iteration cycles for OEMs.",
+        "analysis_zh": "這標誌著從語言模型邁向工業物理模擬的具體一步，顯示基礎模型縮放可應用於有限元素碰撞數據，縮短整車廠迭代週期。",
         "quote": "Crashtral predicts a full-vehicle impact in seconds instead of up to 24 hours, including how the structure moves, deforms and carries stress in a frontal impact.",
         "quote_zh": "Crashtral在數秒內預測整車撞擊，而非最多24小時，包括結構如何移動、變形並在正面撞擊中承受應力。",
         "importance": 4,
         "first_seen": "2026-12-05T16:35:00Z",
-        "updated_at": "2026-12-06T04:35:02.164255+00:00",
+        "updated_at": "2026-12-06T10:35:01.627780+00:00",
         "links": [
+          {
+            "label": "Mistral (via Reuters)",
+            "url": "https://www.reuters.com/technology/mistral-unveils-new-ai-model-car-crash-simulation-2026-12-03/"
+          },
           {
             "label": "Mistral on X",
             "url": "https://x.com/MistralAI/status/2128490064321679480"
-          },
-          {
-            "label": "Reuters",
-            "url": "https://www.reuters.com/technology/mistral-unveils-new-ai-model-car-crash-simulation-2026-12-03/"
           },
           {
             "label": "Mistral Blog",
@@ -575,7 +709,7 @@
       }
     ]
   },
-  "brief_en": "OpenAI and Anthropic jointly disclosed AI-found cryptographic weaknesses and accelerated post-quantum migration. OpenAI shifted its north star to near-term revenue ahead of IPO. Google rolled out lower-latency Gemini 4 Live voice models. Mistral previewed Crashtral physics model for crash simulation. Anthropic disclosed low FLOPs for 2026 Claudes.",
-  "brief_zh": "OpenAI與Anthropic聯合披露AI發現的密碼學弱點並加速後量子遷移。OpenAI將北極星指標轉向近期營收以備IPO。Google推出更低延遲的Gemini 4 Live語音模型。Mistral預覽Crashtral物理模型用於碰撞模擬。Anthropic披露2026年Claude多以低於1e26 FLOPs訓練。",
-  "updated_at": "2026-12-06T04:35:02.164255+00:00"
+  "brief_en": "OpenAI and Anthropic jointly disclosed AI-found cryptographic weaknesses and accelerated PQC migration. OpenAI posted unreleased-model papers claiming a disproof of the smooth 4D Poincaré conjecture. Google shipped Gemini 4 Live and open health/biology models. Mistral released a physics foundation model for crash simulation. Anthropic shared FLOPs and loss-curve data on pacing.",
+  "brief_zh": "OpenAI與Anthropic聯合披露AI發現的加密弱點並加速後量子遷移。OpenAI發布未公開模型論文，宣稱證偽光滑四維龐加萊猜想。Google推出Gemini 4 Live與開源健康/生物模型。Mistral發布車輛碰撞物理基礎模型。Anthropic公開FLOPs與損失曲線討論節奏控制。",
+  "updated_at": "2026-12-06T10:35:01.627780+00:00"
 }
