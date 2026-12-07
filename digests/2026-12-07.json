@@ -16,6 +16,14 @@
       "item_count": 3,
       "updated_count": 1,
       "kept_count": 0
+    },
+    {
+      "generated_at": "2026-12-07T04:35:02.691795+00:00",
+      "backend": "grok-web",
+      "model": "grok.com (browser)",
+      "item_count": 5,
+      "updated_count": 3,
+      "kept_count": 0
     }
   ],
   "items_flat": [
@@ -25,20 +33,28 @@
       "category": "openai",
       "source_type": "official_blog",
       "title_en": "OpenAI and Anthropic accelerate post-quantum migration to H1 2027 after models found longstanding cryptography weaknesses",
-      "title_zh": "OpenAI 與 Anthropic 將後量子遷移提前至 2027 上半年，模型發現長期密碼學弱點",
-      "summary_en": "On December 5, OpenAI and Anthropic jointly stated that researchers at each lab, while testing unreleased models in recent months, independently discovered mathematical weaknesses in some cryptography protecting the internet. These weaknesses have always existed, do not affect NIST post-quantum standards, and are not an immediate public threat. The companies reported findings to the US government, restricted research access, tightened model security, and are accelerating their own systems' migration from several years out to the first half of 2027, with critical systems earlier.",
-      "summary_zh": "12 月 5 日，OpenAI 與 Anthropic 聯合聲明，各自研究人員在測試未發布模型時，獨立發現部分保護網路的密碼學存在數學弱點。這些弱點一直存在，不影響 NIST 後量子標準，亦非立即公共威脅。公司已通報美國政府、限制研究存取、強化模型安全，並將自身系統遷移從數年後提前至 2027 上半年，關鍵系統更早完成。",
-      "analysis_en": "This rare joint disclosure from rival labs shows frontier models can surface preexisting cryptographic weaknesses faster than expected, accelerating defensive timelines even without an immediate exploit risk. Uncertainty remains around the exact algorithms, required compute, and whether similar findings will emerge from other labs or open models.",
-      "analysis_zh": "競爭對手實驗室罕見聯合披露，顯示前沿模型能比預期更快發現既有密碼學弱點，即使無立即利用風險也加速防禦時程。關鍵不確定性在於具體演算法、所需算力，以及其他實驗室或開源模型是否會出現類似發現。",
-      "quote": "OpenAI and Anthropic are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027 with critical systems finishing migration earlier.",
-      "quote_zh": "OpenAI 與 Anthropic 正積極將自身系統的遷移從數年後提前至 2027 上半年，關鍵系統更早完成遷移。",
+      "title_zh": "OpenAI與Anthropic在模型發現長期存在的加密弱點後，將後量子遷移加速至2027上半年",
+      "summary_en": "On December 5, OpenAI and Anthropic jointly stated that researchers at each lab, while testing unreleased models in recent months, independently discovered mathematical weaknesses in some cryptography protecting the internet. These weaknesses have always existed, do not affect NIST post-quantum standards, pose no immediate public threat, and were reported to the US government. Both labs are accelerating their own systems migration to the first half of 2027, with critical systems earlier, and have restricted access while increasing safeguards. Subsequent reports indicate the NSA asked labs including Google to pause related research and is weighing restrictions such as security clearances and first-look rights on findings.",
+      "summary_zh": "12月5日，OpenAI與Anthropic聯合聲明，兩實驗室研究人員在測試未發布模型時，分別發現保護網際網路的部分加密數學弱點。這些弱點一直存在，不影響NIST後量子標準，對公眾無立即威脅，並已向美國政府報告。兩實驗室正將自身系統遷移加速至2027上半年，關鍵系統更早完成，並限制存取同時加強防護。後續報導指出NSA已要求包括Google在內的實驗室暫停相關研究，並考慮安全許可與發現優先審查等限制。",
+      "analysis_en": "This rare joint disclosure from rival labs shows frontier models can surface preexisting cryptographic weaknesses faster than expected, accelerating defensive timelines even without an immediate break. Uncertainty remains over which algorithms are affected and how government restrictions will shape further research.",
+      "analysis_zh": "競爭實驗室罕見聯合揭露顯示，前沿模型能比預期更快發現既有加密弱點，即使無立即破解也加速防禦時程。受影響演算法與政府限制如何影響後續研究仍存不確定性。",
+      "quote": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed.",
+      "quote_zh": "近月來，在測試未發布模型時，OpenAI與Anthropic的研究人員分別發現保護網際網路的部分加密弱點。這些弱點存在於底層數學中，且一直存在。",
       "importance": 5,
       "first_seen": "2026-12-05T17:21:00Z",
-      "updated_at": "2026-12-06T22:35:02.398553+00:00",
+      "updated_at": "2026-12-07T04:35:02.691795+00:00",
       "links": [
         {
           "label": "OpenAI Blog",
           "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
+        },
+        {
+          "label": "Axios",
+          "url": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models"
         },
         {
           "label": "Al Jazeera",
@@ -54,19 +70,27 @@
       "id": "openai-smooth-4d-poincare-claim-2026-12-04",
       "story_id": "openai-smooth-4d-poincare-claim-2026-12-04",
       "category": "openai",
-      "source_type": "mixed",
+      "source_type": "paper",
       "title_en": "OpenAI posts manuscripts claiming disproof of smooth 4D Poincaré conjecture via exotic four-spheres",
-      "title_zh": "OpenAI 發布手稿，聲稱透過奇異四維球面推翻平滑 4D 龐加萊猜想",
-      "summary_en": "Around December 4-5, OpenAI added six manuscripts to its public math repository claiming to construct exotic four-spheres that disprove the smooth four-dimensional Poincaré conjecture. The lead paper (authored as OpenAI) uses Khovanov homology and another approach uses nonabelian monopoles. A Lean formalization covers only the existence claim. Independent topologists including Paul Wedrich said review has just begun; Nature noted an Anthropic researcher obtained similar unpublished results.",
-      "summary_zh": "約 12 月 4-5 日，OpenAI 在其公開數學儲存庫新增六份手稿，聲稱建構奇異四維球面以推翻平滑四維龐加萊猜想。主要論文（作者署 OpenAI）使用 Khovanov 同調，另一途徑使用非阿貝爾單極子。Lean 形式化僅涵蓋存在性宣稱。獨立拓撲學家包括 Paul Wedrich 表示審查才剛開始；Nature 指出 Anthropic 研究人員也獲得類似未發表結果。",
-      "analysis_en": "If verified, this would resolve a long-open case of the generalized Poincaré conjecture in the opposite direction from other dimensions, marking another claimed AI math breakthrough. Key uncertainty is independent expert verification of the arguments and formal proof completeness, as prior AI math claims have required careful scrutiny.",
-      "analysis_zh": "若獲驗證，這將以與其他維度相反的方向解決廣義龐加萊猜想長期開放案例，標誌又一次聲稱的 AI 數學突破。關鍵不確定性在於獨立專家對論證與形式證明完整性的驗證，因先前 AI 數學宣稱需謹慎審查。",
+      "title_zh": "OpenAI發布手稿，聲稱透過奇異四維球面否證光滑4D龐加萊猜想",
+      "summary_en": "Around December 4-5, OpenAI added six manuscripts to its public math repository claiming to construct exotic four-spheres that disprove the smooth four-dimensional Poincaré conjecture. The lead paper uses Khovanov homology; a companion approach uses nonabelian monopoles, with a partial Lean formalization of the core negation. Nature reported that one argument appears verified in Lean by a mathematician and that Anthropic’s Levent Alpöge obtained similar results. Independent peer review and full verification remain pending.",
+      "summary_zh": "約12月4-5日，OpenAI在其公開數學倉庫新增六份手稿，聲稱建構奇異四維球面以否證光滑四維龐加萊猜想。主要論文使用Khovanov同調，輔助方法使用非阿貝爾單極子，並有核心否定的部分Lean形式化。Nature報導一位數學家認為其中一個論證在Lean中已驗證，且Anthropic的Levent Alpöge取得類似結果。獨立同儕審查與完整驗證仍待進行。",
+      "analysis_en": "If verified, this would resolve a long-open case of the generalized Poincaré conjecture in the opposite direction from other dimensions, marking another claimed AI math breakthrough. The absence of full independent confirmation and OpenAI’s own caution leave the status provisional.",
+      "analysis_zh": "若獲驗證，這將以與其他維度相反方向解決廣義龐加萊猜想的長期開放案例，標誌又一聲稱的AI數學突破。缺乏完整獨立確認與OpenAI自身謹慎使狀態仍屬暫定。",
       "quote": "We disprove the smooth four-dimensional Poincaré conjecture.",
       "quote_zh": "我們推翻平滑四維龐加萊猜想。",
       "importance": 4,
       "first_seen": "2026-12-05T04:45:00Z",
-      "updated_at": "2026-12-06T22:35:02.398553+00:00",
+      "updated_at": "2026-12-07T04:35:02.691795+00:00",
       "links": [
+        {
+          "label": "The Decoder",
+          "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/"
+        },
+        {
+          "label": "Nature (via coverage)",
+          "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/"
+        },
         {
           "label": "i10X News summary of OpenAI math repo",
           "url": "https://i10x.ai/news/openai-smooth-4d-poincare-conjecture-exotic-four-spheres-lean"
@@ -74,22 +98,53 @@
       ]
     },
     {
+      "id": "google-deepmind-formal-papers-lean-2026-12-05",
+      "story_id": "google-deepmind-formal-papers-lean-2026-12-05",
+      "category": "google",
+      "source_type": "paper",
+      "title_en": "Google DeepMind releases Formal Papers: AI-generated Lean 4 formalizations of ~28,000 math and CS papers",
+      "title_zh": "Google DeepMind發布Formal Papers：約2.8萬篇數學與計算機科學論文的AI生成Lean 4形式化",
+      "summary_en": "Between December 2 and 5, Google DeepMind published Formal Papers on GitHub: an open collection of AI-generated Lean 4 formalizations of roughly 27,900 published mathematics and computer science papers (mostly arXiv, post-2020), plus the shared PaperLib library. Metadata attributes most work to Gemini 4. The README warns that formalizations were generated autonomously, expect mistakes in statements or assumptions, and that notes on discrepancies should not be read as errors in the original papers. No human validation is claimed.",
+      "summary_zh": "12月2日至5日間，Google DeepMind在GitHub發布Formal Papers：約27,900篇已發表數學與計算機科學論文的AI生成Lean 4形式化開放集合（多為arXiv、2020年後），以及共享的PaperLib庫。元數據將大部分工作歸因於Gemini 4。README警告形式化由AI自主生成，預期陳述或假設會有錯誤，且差異註記不應解讀為原論文錯誤。未聲稱有人工驗證。",
+      "analysis_en": "This is one of the largest public corpora of machine-checked formalizations to date and could accelerate research reuse, yet the explicit expectation of translation errors and lack of human review mean it functions as an experimental resource rather than a verified archive.",
+      "analysis_zh": "這是迄今最大的公開機器檢查形式化語料庫之一，可能加速研究再利用，但明確預期翻譯錯誤與缺乏人工審查，使其更像實驗資源而非已驗證檔案。",
+      "quote": "The Lean formalizations, documentation, and per-paper notes in this project were generated autonomously by AI systems, and we expect there to be mistakes.",
+      "quote_zh": "本專案中的Lean形式化、文件與每篇論文註記由AI系統自主生成，我們預期會有錯誤。",
+      "importance": 4,
+      "first_seen": "2026-12-05T12:00:00Z",
+      "updated_at": "2026-12-07T04:35:02.691795+00:00",
+      "links": [
+        {
+          "label": "Google DeepMind GitHub",
+          "url": "https://github.com/google-deepmind/formal-papers"
+        },
+        {
+          "label": "i10X News",
+          "url": "https://i10x.ai/news/deepmind-formal-papers-lean-4-gemini-4-27939-papers-refuted-results"
+        }
+      ]
+    },
+    {
       "id": "black-forest-labs-flung-8b-2026-12-04",
       "story_id": "black-forest-labs-flung-8b-2026-12-04",
       "category": "frontier_other",
-      "source_type": "paper",
+      "source_type": "product",
       "title_en": "Black Forest Labs releases FLUNG 8B, first language flow model for parallel token generation",
-      "title_zh": "Black Forest Labs 發布 FLUNG 8B，首個語言流模型實現並行 token 生成",
-      "summary_en": "Black Forest Labs, known for FLUX image models, released FLUNG 8B on Hugging Face around December 4 as a research artifact. The 7.9B-parameter (9.0B with embeddings) continuous language flow transformer drafts 128 tokens at once as noise and refines them in parallel, decoding up to 6.5 tokens per forward pass. Trained from scratch on ~1T open-source tokens, it is competitive with open discrete diffusion models on math, code, and instruction following but trails autoregressive baselines; licensed CC BY-NC 4.0, not for commercial use.",
-      "summary_zh": "以 FLUX 圖像模型聞名的 Black Forest Labs 約於 12 月 4 日在 Hugging Face 發布 FLUNG 8B 作為研究產物。這款 79 億參數（含嵌入 90 億）連續語言流轉換器一次以噪聲起草 128 個 token 並並行精煉，每前向傳遞最多解碼 6.5 個 token。從零在約 1T 開源 token 上訓練，在數學、程式與指令跟隨上與開源離散擴散模型競爭，但落後自回歸基線；採 CC BY-NC 4.0 授權，非商業用途。",
-      "analysis_en": "FLUNG demonstrates a scalable non-autoregressive flow recipe for language that reduces forward passes versus discrete diffusion, but its non-commercial license and benchmark gap to standard autoregressive models limit near-term production impact. It highlights continued experimentation with parallel decoding outside the dominant next-token paradigm.",
-      "analysis_zh": "FLUNG 展示了可擴展的非自回歸流配方，相較離散擴散減少前向傳遞次數，但非商業授權與相對標準自回歸模型的基準差距限制近期生產影響。它凸顯主流下一 token 範式外對並行解碼的持續實驗。",
+      "title_zh": "Black Forest Labs發布FLUNG 8B，首個用於平行token生成的語言流模型",
+      "summary_en": "Black Forest Labs, known for FLUX image models, released FLUNG 8B on Hugging Face around December 4 as a research artifact. The 7.9B-parameter (9.0B with embeddings) continuous language flow transformer drafts 128 tokens at once as noise and denoises them in parallel, reducing sequential forward passes compared with discrete diffusion. It is released under a non-commercial license.",
+      "summary_zh": "以FLUX圖像模型聞名的Black Forest Labs約於12月4日在Hugging Face發布FLUNG 8B作為研究成品。這款7.9B參數（含嵌入9.0B）連續語言流變壓器一次草擬128個token作為雜訊並平行去噪，相較離散擴散減少序列前向傳遞。以非商業授權發布。",
+      "analysis_en": "FLUNG demonstrates a scalable non-autoregressive flow recipe for language that reduces forward passes versus discrete diffusion, but its non-commercial license and benchmark gap to leading models limit near-term impact.",
+      "analysis_zh": "FLUNG展示可擴展的非自回歸語言流配方，相較離散擴散減少前向傳遞，但非商業授權與領先模型的基準差距限制近期影響。",
       "quote": "FLUNG is our first step into language modeling. It brings the flow models behind FLUX to text: instead of writing one token at a time, FLUNG drafts 128 tokens at once as noise and refines all of them in parallel.",
       "quote_zh": "FLUNG 是我們進入語言建模的第一步。它將 FLUX 背後的流模型帶到文本：不是一次寫一個 token，而是一次以噪聲起草 128 個 token 並全部並行精煉。",
       "importance": 3,
       "first_seen": "2026-12-04T16:27:00Z",
-      "updated_at": "2026-12-06T22:35:02.398553+00:00",
+      "updated_at": "2026-12-07T04:35:02.691795+00:00",
       "links": [
+        {
+          "label": "Hugging Face",
+          "url": "https://huggingface.co/black-forest-labs/FLUNG-8B"
+        },
         {
           "label": "Hugging Face",
           "url": "https://huggingface.co/black-forest-labs/flung-8b"
@@ -97,6 +152,33 @@
         {
           "label": "Black Forest Labs Research",
           "url": "https://bfl.ai/research/flung"
+        }
+      ]
+    },
+    {
+      "id": "meta-mini-frontier-lab-benchmark-2026-12-06",
+      "story_id": "meta-mini-frontier-lab-benchmark-2026-12-06",
+      "category": "meta",
+      "source_type": "paper",
+      "title_en": "Meta FAIR open-sources Mini-Frontier-Lab: 29-task benchmark for AI agents performing LLM research",
+      "title_zh": "Meta FAIR開源Mini-Frontier-Lab：29任務基準，測試AI代理執行LLM研究",
+      "summary_en": "On December 6, researchers from Meta FAIR, Meta TBD and partner universities open-sourced Mini-Frontier-Lab (MIT license). The benchmark contains 29 long-horizon open-ended tasks drawn from frontier lab workflows (pretraining through alignment and serving) on an 8-GPU node, plus a chain-of-environments full-loop that trains a chat model from random weights. Across evaluations of eight frontier models, the best pass@1 rate meeting expert thresholds was 3.4 percent; several agents successfully trained small working chat models in the full loop.",
+      "summary_zh": "12月6日，Meta FAIR、Meta TBD與合作大學研究人員開源Mini-Frontier-Lab（MIT授權）。基準包含29項源自前沿實驗室工作流程的長期開放任務（從預訓練到對齊與服務），在8-GPU節點上執行，並有從隨機權重訓練聊天模型的環境鏈完整迴圈。對八個前沿模型的評估中，達到專家門檻的最佳pass@1率為3.4%；數個代理在完整迴圈中成功訓練小型可用聊天模型。",
+      "analysis_en": "The low success rate on realistic multi-stage research tasks underscores that current agents remain far from autonomous frontier-lab capability, while the open release and full-loop design provide a concrete sandbox for measuring progress.",
+      "analysis_zh": "在現實多階段研究任務上的低成功率凸顯目前代理距離自主前沿實驗室能力仍遠，而開源與完整迴圈設計則提供衡量進展的具體沙盒。",
+      "quote": "",
+      "quote_zh": "",
+      "importance": 3,
+      "first_seen": "2026-12-06T16:33:00Z",
+      "updated_at": "2026-12-07T04:35:02.691795+00:00",
+      "links": [
+        {
+          "label": "Jiacheng Zhu on X",
+          "url": "https://x.com/JiachengZhu_ML/status/2129615097903317421"
+        },
+        {
+          "label": "AICoder coverage",
+          "url": "https://aicoder.com/news/news-20261206-meta-mini-frontier-lab-rsi-benchmark-29-tasks-8-gpu-3-4-percent"
         }
       ]
     }
@@ -109,20 +191,28 @@
         "category": "openai",
         "source_type": "official_blog",
         "title_en": "OpenAI and Anthropic accelerate post-quantum migration to H1 2027 after models found longstanding cryptography weaknesses",
-        "title_zh": "OpenAI 與 Anthropic 將後量子遷移提前至 2027 上半年，模型發現長期密碼學弱點",
-        "summary_en": "On December 5, OpenAI and Anthropic jointly stated that researchers at each lab, while testing unreleased models in recent months, independently discovered mathematical weaknesses in some cryptography protecting the internet. These weaknesses have always existed, do not affect NIST post-quantum standards, and are not an immediate public threat. The companies reported findings to the US government, restricted research access, tightened model security, and are accelerating their own systems' migration from several years out to the first half of 2027, with critical systems earlier.",
-        "summary_zh": "12 月 5 日，OpenAI 與 Anthropic 聯合聲明，各自研究人員在測試未發布模型時，獨立發現部分保護網路的密碼學存在數學弱點。這些弱點一直存在，不影響 NIST 後量子標準，亦非立即公共威脅。公司已通報美國政府、限制研究存取、強化模型安全，並將自身系統遷移從數年後提前至 2027 上半年，關鍵系統更早完成。",
-        "analysis_en": "This rare joint disclosure from rival labs shows frontier models can surface preexisting cryptographic weaknesses faster than expected, accelerating defensive timelines even without an immediate exploit risk. Uncertainty remains around the exact algorithms, required compute, and whether similar findings will emerge from other labs or open models.",
-        "analysis_zh": "競爭對手實驗室罕見聯合披露，顯示前沿模型能比預期更快發現既有密碼學弱點，即使無立即利用風險也加速防禦時程。關鍵不確定性在於具體演算法、所需算力，以及其他實驗室或開源模型是否會出現類似發現。",
-        "quote": "OpenAI and Anthropic are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027 with critical systems finishing migration earlier.",
-        "quote_zh": "OpenAI 與 Anthropic 正積極將自身系統的遷移從數年後提前至 2027 上半年，關鍵系統更早完成遷移。",
+        "title_zh": "OpenAI與Anthropic在模型發現長期存在的加密弱點後，將後量子遷移加速至2027上半年",
+        "summary_en": "On December 5, OpenAI and Anthropic jointly stated that researchers at each lab, while testing unreleased models in recent months, independently discovered mathematical weaknesses in some cryptography protecting the internet. These weaknesses have always existed, do not affect NIST post-quantum standards, pose no immediate public threat, and were reported to the US government. Both labs are accelerating their own systems migration to the first half of 2027, with critical systems earlier, and have restricted access while increasing safeguards. Subsequent reports indicate the NSA asked labs including Google to pause related research and is weighing restrictions such as security clearances and first-look rights on findings.",
+        "summary_zh": "12月5日，OpenAI與Anthropic聯合聲明，兩實驗室研究人員在測試未發布模型時，分別發現保護網際網路的部分加密數學弱點。這些弱點一直存在，不影響NIST後量子標準，對公眾無立即威脅，並已向美國政府報告。兩實驗室正將自身系統遷移加速至2027上半年，關鍵系統更早完成，並限制存取同時加強防護。後續報導指出NSA已要求包括Google在內的實驗室暫停相關研究，並考慮安全許可與發現優先審查等限制。",
+        "analysis_en": "This rare joint disclosure from rival labs shows frontier models can surface preexisting cryptographic weaknesses faster than expected, accelerating defensive timelines even without an immediate break. Uncertainty remains over which algorithms are affected and how government restrictions will shape further research.",
+        "analysis_zh": "競爭實驗室罕見聯合揭露顯示，前沿模型能比預期更快發現既有加密弱點，即使無立即破解也加速防禦時程。受影響演算法與政府限制如何影響後續研究仍存不確定性。",
+        "quote": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed.",
+        "quote_zh": "近月來，在測試未發布模型時，OpenAI與Anthropic的研究人員分別發現保護網際網路的部分加密弱點。這些弱點存在於底層數學中，且一直存在。",
         "importance": 5,
         "first_seen": "2026-12-05T17:21:00Z",
-        "updated_at": "2026-12-06T22:35:02.398553+00:00",
+        "updated_at": "2026-12-07T04:35:02.691795+00:00",
         "links": [
           {
             "label": "OpenAI Blog",
             "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+          },
+          {
+            "label": "Reuters",
+            "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
+          },
+          {
+            "label": "Axios",
+            "url": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models"
           },
           {
             "label": "Al Jazeera",
@@ -138,19 +228,27 @@
         "id": "openai-smooth-4d-poincare-claim-2026-12-04",
         "story_id": "openai-smooth-4d-poincare-claim-2026-12-04",
         "category": "openai",
-        "source_type": "mixed",
+        "source_type": "paper",
         "title_en": "OpenAI posts manuscripts claiming disproof of smooth 4D Poincaré conjecture via exotic four-spheres",
-        "title_zh": "OpenAI 發布手稿，聲稱透過奇異四維球面推翻平滑 4D 龐加萊猜想",
-        "summary_en": "Around December 4-5, OpenAI added six manuscripts to its public math repository claiming to construct exotic four-spheres that disprove the smooth four-dimensional Poincaré conjecture. The lead paper (authored as OpenAI) uses Khovanov homology and another approach uses nonabelian monopoles. A Lean formalization covers only the existence claim. Independent topologists including Paul Wedrich said review has just begun; Nature noted an Anthropic researcher obtained similar unpublished results.",
-        "summary_zh": "約 12 月 4-5 日，OpenAI 在其公開數學儲存庫新增六份手稿，聲稱建構奇異四維球面以推翻平滑四維龐加萊猜想。主要論文（作者署 OpenAI）使用 Khovanov 同調，另一途徑使用非阿貝爾單極子。Lean 形式化僅涵蓋存在性宣稱。獨立拓撲學家包括 Paul Wedrich 表示審查才剛開始；Nature 指出 Anthropic 研究人員也獲得類似未發表結果。",
-        "analysis_en": "If verified, this would resolve a long-open case of the generalized Poincaré conjecture in the opposite direction from other dimensions, marking another claimed AI math breakthrough. Key uncertainty is independent expert verification of the arguments and formal proof completeness, as prior AI math claims have required careful scrutiny.",
-        "analysis_zh": "若獲驗證，這將以與其他維度相反的方向解決廣義龐加萊猜想長期開放案例，標誌又一次聲稱的 AI 數學突破。關鍵不確定性在於獨立專家對論證與形式證明完整性的驗證，因先前 AI 數學宣稱需謹慎審查。",
+        "title_zh": "OpenAI發布手稿，聲稱透過奇異四維球面否證光滑4D龐加萊猜想",
+        "summary_en": "Around December 4-5, OpenAI added six manuscripts to its public math repository claiming to construct exotic four-spheres that disprove the smooth four-dimensional Poincaré conjecture. The lead paper uses Khovanov homology; a companion approach uses nonabelian monopoles, with a partial Lean formalization of the core negation. Nature reported that one argument appears verified in Lean by a mathematician and that Anthropic’s Levent Alpöge obtained similar results. Independent peer review and full verification remain pending.",
+        "summary_zh": "約12月4-5日，OpenAI在其公開數學倉庫新增六份手稿，聲稱建構奇異四維球面以否證光滑四維龐加萊猜想。主要論文使用Khovanov同調，輔助方法使用非阿貝爾單極子，並有核心否定的部分Lean形式化。Nature報導一位數學家認為其中一個論證在Lean中已驗證，且Anthropic的Levent Alpöge取得類似結果。獨立同儕審查與完整驗證仍待進行。",
+        "analysis_en": "If verified, this would resolve a long-open case of the generalized Poincaré conjecture in the opposite direction from other dimensions, marking another claimed AI math breakthrough. The absence of full independent confirmation and OpenAI’s own caution leave the status provisional.",
+        "analysis_zh": "若獲驗證，這將以與其他維度相反方向解決廣義龐加萊猜想的長期開放案例，標誌又一聲稱的AI數學突破。缺乏完整獨立確認與OpenAI自身謹慎使狀態仍屬暫定。",
         "quote": "We disprove the smooth four-dimensional Poincaré conjecture.",
         "quote_zh": "我們推翻平滑四維龐加萊猜想。",
         "importance": 4,
         "first_seen": "2026-12-05T04:45:00Z",
-        "updated_at": "2026-12-06T22:35:02.398553+00:00",
+        "updated_at": "2026-12-07T04:35:02.691795+00:00",
         "links": [
+          {
+            "label": "The Decoder",
+            "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/"
+          },
+          {
+            "label": "Nature (via coverage)",
+            "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/"
+          },
           {
             "label": "i10X News summary of OpenAI math repo",
             "url": "https://i10x.ai/news/openai-smooth-4d-poincare-conjecture-exotic-four-spheres-lean"
@@ -159,27 +257,87 @@
       }
     ],
     "anthropic": [],
-    "google": [],
-    "meta": [],
+    "google": [
+      {
+        "id": "google-deepmind-formal-papers-lean-2026-12-05",
+        "story_id": "google-deepmind-formal-papers-lean-2026-12-05",
+        "category": "google",
+        "source_type": "paper",
+        "title_en": "Google DeepMind releases Formal Papers: AI-generated Lean 4 formalizations of ~28,000 math and CS papers",
+        "title_zh": "Google DeepMind發布Formal Papers：約2.8萬篇數學與計算機科學論文的AI生成Lean 4形式化",
+        "summary_en": "Between December 2 and 5, Google DeepMind published Formal Papers on GitHub: an open collection of AI-generated Lean 4 formalizations of roughly 27,900 published mathematics and computer science papers (mostly arXiv, post-2020), plus the shared PaperLib library. Metadata attributes most work to Gemini 4. The README warns that formalizations were generated autonomously, expect mistakes in statements or assumptions, and that notes on discrepancies should not be read as errors in the original papers. No human validation is claimed.",
+        "summary_zh": "12月2日至5日間，Google DeepMind在GitHub發布Formal Papers：約27,900篇已發表數學與計算機科學論文的AI生成Lean 4形式化開放集合（多為arXiv、2020年後），以及共享的PaperLib庫。元數據將大部分工作歸因於Gemini 4。README警告形式化由AI自主生成，預期陳述或假設會有錯誤，且差異註記不應解讀為原論文錯誤。未聲稱有人工驗證。",
+        "analysis_en": "This is one of the largest public corpora of machine-checked formalizations to date and could accelerate research reuse, yet the explicit expectation of translation errors and lack of human review mean it functions as an experimental resource rather than a verified archive.",
+        "analysis_zh": "這是迄今最大的公開機器檢查形式化語料庫之一，可能加速研究再利用，但明確預期翻譯錯誤與缺乏人工審查，使其更像實驗資源而非已驗證檔案。",
+        "quote": "The Lean formalizations, documentation, and per-paper notes in this project were generated autonomously by AI systems, and we expect there to be mistakes.",
+        "quote_zh": "本專案中的Lean形式化、文件與每篇論文註記由AI系統自主生成，我們預期會有錯誤。",
+        "importance": 4,
+        "first_seen": "2026-12-05T12:00:00Z",
+        "updated_at": "2026-12-07T04:35:02.691795+00:00",
+        "links": [
+          {
+            "label": "Google DeepMind GitHub",
+            "url": "https://github.com/google-deepmind/formal-papers"
+          },
+          {
+            "label": "i10X News",
+            "url": "https://i10x.ai/news/deepmind-formal-papers-lean-4-gemini-4-27939-papers-refuted-results"
+          }
+        ]
+      }
+    ],
+    "meta": [
+      {
+        "id": "meta-mini-frontier-lab-benchmark-2026-12-06",
+        "story_id": "meta-mini-frontier-lab-benchmark-2026-12-06",
+        "category": "meta",
+        "source_type": "paper",
+        "title_en": "Meta FAIR open-sources Mini-Frontier-Lab: 29-task benchmark for AI agents performing LLM research",
+        "title_zh": "Meta FAIR開源Mini-Frontier-Lab：29任務基準，測試AI代理執行LLM研究",
+        "summary_en": "On December 6, researchers from Meta FAIR, Meta TBD and partner universities open-sourced Mini-Frontier-Lab (MIT license). The benchmark contains 29 long-horizon open-ended tasks drawn from frontier lab workflows (pretraining through alignment and serving) on an 8-GPU node, plus a chain-of-environments full-loop that trains a chat model from random weights. Across evaluations of eight frontier models, the best pass@1 rate meeting expert thresholds was 3.4 percent; several agents successfully trained small working chat models in the full loop.",
+        "summary_zh": "12月6日，Meta FAIR、Meta TBD與合作大學研究人員開源Mini-Frontier-Lab（MIT授權）。基準包含29項源自前沿實驗室工作流程的長期開放任務（從預訓練到對齊與服務），在8-GPU節點上執行，並有從隨機權重訓練聊天模型的環境鏈完整迴圈。對八個前沿模型的評估中，達到專家門檻的最佳pass@1率為3.4%；數個代理在完整迴圈中成功訓練小型可用聊天模型。",
+        "analysis_en": "The low success rate on realistic multi-stage research tasks underscores that current agents remain far from autonomous frontier-lab capability, while the open release and full-loop design provide a concrete sandbox for measuring progress.",
+        "analysis_zh": "在現實多階段研究任務上的低成功率凸顯目前代理距離自主前沿實驗室能力仍遠，而開源與完整迴圈設計則提供衡量進展的具體沙盒。",
+        "quote": "",
+        "quote_zh": "",
+        "importance": 3,
+        "first_seen": "2026-12-06T16:33:00Z",
+        "updated_at": "2026-12-07T04:35:02.691795+00:00",
+        "links": [
+          {
+            "label": "Jiacheng Zhu on X",
+            "url": "https://x.com/JiachengZhu_ML/status/2129615097903317421"
+          },
+          {
+            "label": "AICoder coverage",
+            "url": "https://aicoder.com/news/news-20261206-meta-mini-frontier-lab-rsi-benchmark-29-tasks-8-gpu-3-4-percent"
+          }
+        ]
+      }
+    ],
     "xai": [],
     "frontier_other": [
       {
         "id": "black-forest-labs-flung-8b-2026-12-04",
         "story_id": "black-forest-labs-flung-8b-2026-12-04",
         "category": "frontier_other",
-        "source_type": "paper",
+        "source_type": "product",
         "title_en": "Black Forest Labs releases FLUNG 8B, first language flow model for parallel token generation",
-        "title_zh": "Black Forest Labs 發布 FLUNG 8B，首個語言流模型實現並行 token 生成",
-        "summary_en": "Black Forest Labs, known for FLUX image models, released FLUNG 8B on Hugging Face around December 4 as a research artifact. The 7.9B-parameter (9.0B with embeddings) continuous language flow transformer drafts 128 tokens at once as noise and refines them in parallel, decoding up to 6.5 tokens per forward pass. Trained from scratch on ~1T open-source tokens, it is competitive with open discrete diffusion models on math, code, and instruction following but trails autoregressive baselines; licensed CC BY-NC 4.0, not for commercial use.",
-        "summary_zh": "以 FLUX 圖像模型聞名的 Black Forest Labs 約於 12 月 4 日在 Hugging Face 發布 FLUNG 8B 作為研究產物。這款 79 億參數（含嵌入 90 億）連續語言流轉換器一次以噪聲起草 128 個 token 並並行精煉，每前向傳遞最多解碼 6.5 個 token。從零在約 1T 開源 token 上訓練，在數學、程式與指令跟隨上與開源離散擴散模型競爭，但落後自回歸基線；採 CC BY-NC 4.0 授權，非商業用途。",
-        "analysis_en": "FLUNG demonstrates a scalable non-autoregressive flow recipe for language that reduces forward passes versus discrete diffusion, but its non-commercial license and benchmark gap to standard autoregressive models limit near-term production impact. It highlights continued experimentation with parallel decoding outside the dominant next-token paradigm.",
-        "analysis_zh": "FLUNG 展示了可擴展的非自回歸流配方，相較離散擴散減少前向傳遞次數，但非商業授權與相對標準自回歸模型的基準差距限制近期生產影響。它凸顯主流下一 token 範式外對並行解碼的持續實驗。",
+        "title_zh": "Black Forest Labs發布FLUNG 8B，首個用於平行token生成的語言流模型",
+        "summary_en": "Black Forest Labs, known for FLUX image models, released FLUNG 8B on Hugging Face around December 4 as a research artifact. The 7.9B-parameter (9.0B with embeddings) continuous language flow transformer drafts 128 tokens at once as noise and denoises them in parallel, reducing sequential forward passes compared with discrete diffusion. It is released under a non-commercial license.",
+        "summary_zh": "以FLUX圖像模型聞名的Black Forest Labs約於12月4日在Hugging Face發布FLUNG 8B作為研究成品。這款7.9B參數（含嵌入9.0B）連續語言流變壓器一次草擬128個token作為雜訊並平行去噪，相較離散擴散減少序列前向傳遞。以非商業授權發布。",
+        "analysis_en": "FLUNG demonstrates a scalable non-autoregressive flow recipe for language that reduces forward passes versus discrete diffusion, but its non-commercial license and benchmark gap to leading models limit near-term impact.",
+        "analysis_zh": "FLUNG展示可擴展的非自回歸語言流配方，相較離散擴散減少前向傳遞，但非商業授權與領先模型的基準差距限制近期影響。",
         "quote": "FLUNG is our first step into language modeling. It brings the flow models behind FLUX to text: instead of writing one token at a time, FLUNG drafts 128 tokens at once as noise and refines all of them in parallel.",
         "quote_zh": "FLUNG 是我們進入語言建模的第一步。它將 FLUX 背後的流模型帶到文本：不是一次寫一個 token，而是一次以噪聲起草 128 個 token 並全部並行精煉。",
         "importance": 3,
         "first_seen": "2026-12-04T16:27:00Z",
-        "updated_at": "2026-12-06T22:35:02.398553+00:00",
+        "updated_at": "2026-12-07T04:35:02.691795+00:00",
         "links": [
+          {
+            "label": "Hugging Face",
+            "url": "https://huggingface.co/black-forest-labs/FLUNG-8B"
+          },
           {
             "label": "Hugging Face",
             "url": "https://huggingface.co/black-forest-labs/flung-8b"
@@ -192,7 +350,7 @@
       }
     ]
   },
-  "brief_en": "OpenAI and Anthropic accelerated their own systems' migration to post-quantum cryptography to the first half of 2027 after independent discoveries of longstanding mathematical weaknesses in some internet cryptography by unreleased models. No immediate public threat; details withheld and reported to US government.",
-  "brief_zh": "OpenAI 與 Anthropic 將自身系統遷移至後量子密碼學提前至 2027 上半年，因其未發布模型獨立發現部分網路密碼學的長期數學弱點。非立即公共威脅，細節未公開並已通報美國政府。",
-  "updated_at": "2026-12-06T22:35:02.398553+00:00"
+  "brief_en": "OpenAI and Anthropic advanced post-quantum migration after finding crypto weaknesses; OpenAI posted unverified 4D Poincaré manuscripts; DeepMind released ~28k AI-generated Lean formalizations; Meta open-sourced a low-success AI-research agent benchmark.",
+  "brief_zh": "OpenAI與Anthropic因發現加密弱點加速後量子遷移；OpenAI發布未驗證的4D龐加萊手稿；DeepMind釋出約2.8萬篇AI生成Lean形式化；Meta開源低成功率AI研究代理基準。",
+  "updated_at": "2026-12-07T04:35:02.691795+00:00"
 }
