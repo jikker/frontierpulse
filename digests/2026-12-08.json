@@ -8,6 +8,14 @@
       "item_count": 6,
       "updated_count": 0,
       "kept_count": 0
+    },
+    {
+      "generated_at": "2026-12-07T22:35:02.159205+00:00",
+      "backend": "grok-web",
+      "model": "grok.com (browser)",
+      "item_count": 7,
+      "updated_count": 6,
+      "kept_count": 0
     }
   ],
   "items_flat": [
@@ -17,28 +25,55 @@
       "category": "openai",
       "source_type": "official_blog",
       "title_en": "OpenAI and Anthropic issue joint statement on AI-discovered cryptography weaknesses",
-      "title_zh": "OpenAI 與 Anthropic 發布聯合聲明：AI 發現部分加密弱點",
-      "summary_en": "OpenAI and Anthropic published a joint statement on December 5 stating that researchers at each lab, while testing unreleased models, separately found weaknesses in the underlying mathematics of some cryptography that protects the internet. The companies said the weaknesses have always existed, do not affect NIST post-quantum standards, and are not an immediate public threat. They reported the findings to the US government and are accelerating their own systems’ migration to post-quantum cryptography from several years out to the first half of 2027, with critical systems finishing earlier.",
-      "summary_zh": "OpenAI 與 Anthropic 於 12 月 5 日發布聯合聲明，指出兩家實驗室的研究人員在測試未發布模型時，分別發現部分保護網際網路的加密技術存在底層數學弱點。公司表示這些弱點一直存在，不影響 NIST 後量子標準，也非立即的公共威脅。他們已向美國政府通報，並將自身系統的後量子加密遷移從數年後提前至 2027 上半年，關鍵系統更早完成。",
-      "analysis_en": "This is a rare coordinated disclosure between rivals that prioritizes government coordination and responsible withholding of methods over public technical detail. It accelerates real-world migration timelines while highlighting that frontier model testing can surface long-standing cryptographic issues earlier than expected.",
-      "analysis_zh": "這是競爭對手之間罕見的協調性揭露，優先採取政府協調與負責任的隱瞞方法，而非公開技術細節。它加速了真實世界的遷移時程，同時凸顯前沿模型測試可能比預期更早發現長期存在的加密問題。",
+      "title_zh": "OpenAI 與 Anthropic 就 AI 發現的密碼學弱點發布聯合聲明",
+      "summary_en": "OpenAI and Anthropic published a joint statement on December 5 stating that researchers at each lab, while testing unreleased models, separately found weaknesses in the underlying mathematics of some cryptography that protects the internet. The findings do not affect NIST post-quantum standards, are not an immediate public threat, and both companies are accelerating their own migration to post-quantum cryptography to the first half of 2027.",
+      "summary_zh": "OpenAI 與 Anthropic 於 12 月 5 日發布聯合聲明，指出雙方研究人員在測試未發布模型時，分別發現保護網際網路的部分密碼學底層數學存在弱點。這些發現不影響 NIST 後量子標準，也不構成立即公共威脅，兩家公司正將自身系統遷移至後量子密碼學的時程提前至 2027 上半年。",
+      "analysis_en": "This rare coordinated disclosure between rivals prioritizes government coordination and withholding of methods over public technical detail. It accelerates responsible migration timelines but leaves the precise algorithms and exploitability opaque, so independent assessment of severity remains limited.",
+      "analysis_zh": "這是對手間罕見的協調披露，優先政府協調與保留方法細節而非公開技術細節。它加速負責任的遷移時程，但精確演算法與可利用性仍不透明，獨立評估嚴重程度仍受限。",
       "quote": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed.",
-      "quote_zh": "近幾個月，在測試未發布模型時，OpenAI 與 Anthropic 的研究人員分別發現部分保護網際網路的加密技術存在弱點。這些弱點存在於底層數學中，且一直存在。",
+      "quote_zh": "近幾個月，在測試未發布模型時，OpenAI 與 Anthropic 的研究人員分別發現保護網際網路的部分密碼學存在弱點。這些弱點存在於底層數學中，且一直存在。",
       "importance": 5,
       "first_seen": "2026-12-05T16:00:00Z",
-      "updated_at": "2026-12-07T16:35:02.328451+00:00",
+      "updated_at": "2026-12-07T22:35:02.159205+00:00",
       "links": [
         {
-          "label": "OpenAI Blog: Joint statement",
+          "label": "OpenAI Blog",
           "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
-        },
-        {
-          "label": "Anthropic News",
-          "url": "https://www.anthropic.com/news"
         },
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/technology/openai-anthropic-speed-up-efforts-prevent-cryptography-attacks-2026-12-05/"
+        },
+        {
+          "label": "Anthropic News",
+          "url": "https://www.anthropic.com/news"
+        }
+      ]
+    },
+    {
+      "id": "openai-microsoft-nvidia-notion-interoperable-context-2026-12-07",
+      "story_id": "openai-microsoft-nvidia-notion-interoperable-context-2026-12-07",
+      "category": "openai",
+      "source_type": "mixed",
+      "title_en": "OpenAI, Microsoft, NVIDIA and Notion launch Interoperable Context working group",
+      "title_zh": "OpenAI、微軟、NVIDIA 與 Notion 發起可互通情境工作小組",
+      "summary_en": "On December 7 the four companies published a joint letter at interoperable-context.org committing to expand support for standards that let knowledge bases, plugins, skills, instructions and documents move between AI agents so users can switch tools without rebuilding context. They name MCP, AGENTS.md, Agent Skills and Agent Plugins as starting points and note that conversation histories and memories may stay private.",
+      "summary_zh": "12月7日，四家公司在 interoperable-context.org 發布聯合信函，承諾擴大對標準的支持，讓知識庫、外掛、技能、指令與文件可在不同 AI 代理間移動，使用者切換工具時不必重建情境。信中以 MCP、AGENTS.md、Agent Skills 與 Agent Plugins 為起點，並指出對話歷史與記憶可保持私有。",
+      "analysis_en": "The pledge addresses a growing lock-in problem as agents proliferate, but remains a principle-level commitment without a new technical specification, timeline or inclusion of Anthropic or Google. Its practical impact depends on whether the working group produces enforceable, widely adopted formats beyond existing efforts.",
+      "analysis_zh": "此承諾針對代理激增帶來的鎖定問題，但仍屬原則層級，尚未提出新技術規格、時程，也未納入 Anthropic 或 Google。實際影響取決於工作小組能否產出超越現有努力、可強制執行且廣泛採納的格式。",
+      "quote": "Moving forward, we, the companies building agents and context systems, commit to expanding support for standards that enable interoperable context. Where standards already exist, we will adopt and extend them. Where they don’t, we will develop them together as AI evolves.",
+      "quote_zh": "未來，我們這些打造代理與情境系統的公司，承諾擴大對使情境可互通的標準的支持。已有標準的地方，我們會採用並擴展；尚未存在的地方，我們將隨 AI 演進共同開發。",
+      "importance": 4,
+      "first_seen": "2026-12-07T17:00:00Z",
+      "updated_at": "2026-12-07T22:35:02.159205+00:00",
+      "links": [
+        {
+          "label": "Interoperable Context Letter",
+          "url": "https://interoperable-context.org/letter"
+        },
+        {
+          "label": "The Verge / Bloomberg coverage",
+          "url": "https://www.theverge.com"
         }
       ]
     },
@@ -49,16 +84,20 @@
       "source_type": "product",
       "title_en": "AWS and Anthropic expand Claude to customers’ own data centers via AI Factories",
       "title_zh": "AWS 與 Anthropic 透過 AI Factories 將 Claude 擴展至客戶自有資料中心",
-      "summary_en": "AWS and Anthropic announced that Claude models are now available for inference inside customers’ own data centers through AWS AI Factories and Amazon Bedrock. The offering targets regulated industries with strict data-sovereignty and security requirements. Customers provide space and power while AWS deploys and operates the infrastructure; Claude Managed Agents for Amazon Bedrock was also introduced in preview.",
-      "summary_zh": "AWS 與 Anthropic 宣布，Claude 模型現可透過 AWS AI Factories 與 Amazon Bedrock 在客戶自有資料中心內進行推論。此方案針對具有嚴格資料主權與安全要求的受監管產業。客戶提供空間與電力，AWS 部署並營運基礎設施；Claude Managed Agents for Amazon Bedrock 也以預覽形式推出。",
-      "analysis_en": "This moves frontier Claude models into on-premises environments for the first time under AWS management, addressing a key barrier for finance, energy, and government customers. It strengthens the AWS-Anthropic commercial partnership while preserving Anthropic’s model-access controls.",
-      "analysis_zh": "這首次將前沿 Claude 模型在 AWS 管理下移至本地環境，解決了金融、能源與政府客戶的關鍵障礙。它強化了 AWS-Anthropic 的商業合作關係，同時保留 Anthropic 的模型存取控制。",
+      "summary_en": "AWS and Anthropic announced that Claude models are now available for inference inside customers’ own data centers through AWS AI Factories and Amazon Bedrock. The offering targets regulated industries with strict data-sovereignty and security requirements.",
+      "summary_zh": "AWS 與 Anthropic 宣布，Claude 模型現可透過 AWS AI Factories 與 Amazon Bedrock 在客戶自有資料中心內進行推理。此方案針對有嚴格資料主權與安全需求的受監管產業。",
+      "analysis_en": "This moves frontier Claude models into on-premises environments for the first time under AWS management, addressing a key barrier for finance, energy and government customers. Adoption will depend on operational overhead and whether performance and capability match cloud deployments.",
+      "analysis_zh": "這是首次在 AWS 管理下將前沿 Claude 模型帶入本地環境，解決金融、能源與政府客戶的關鍵障礙。採用程度將取決於營運開銷，以及效能與能力是否與雲端部署相當。",
       "quote": "Claude via AWS AI Factories brings Claude models into a customer’s own data center, on infrastructure that AWS deploys and operates.",
       "quote_zh": "Claude via AWS AI Factories 將 Claude 模型帶入客戶自有資料中心，在 AWS 部署並營運的基礎設施上運行。",
       "importance": 4,
       "first_seen": "2026-12-02T00:00:00Z",
-      "updated_at": "2026-12-07T16:35:02.328451+00:00",
+      "updated_at": "2026-12-07T22:35:02.159205+00:00",
       "links": [
+        {
+          "label": "AWS / Anthropic announcement",
+          "url": "https://aws.amazon.com/blogs/machine-learning/"
+        },
         {
           "label": "AWS What’s New",
           "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/"
@@ -75,17 +114,21 @@
       "category": "openai",
       "source_type": "paper",
       "title_en": "OpenAI posts manuscripts claiming AI disproved the smooth 4D Poincaré conjecture",
-      "title_zh": "OpenAI 發布手稿，聲稱 AI 推翻了光滑 4D 龐加萊猜想",
-      "summary_en": "OpenAI added six manuscripts dated December 4 to its public math repository, claiming an internal model constructed infinitely many exotic four-spheres, thereby disproving the smooth four-dimensional Poincaré conjecture. One route uses Khovanov homology; another uses nonabelian monopoles. A Lean formalization covers part of the existence claim. Mathematicians have noted the work is not yet independently verified.",
-      "summary_zh": "OpenAI 於其公開數學儲存庫新增六篇日期為 12 月 4 日的手稿，聲稱內部模型建構了無限多個奇異四維球面，從而推翻光滑四維龐加萊猜想。一條路徑使用 Khovanov 同調，另一條使用非阿貝爾單極子。Lean 形式化涵蓋部分存在性主張。數學家指出此工作尚未經獨立驗證。",
-      "analysis_en": "If confirmed, this would be a notable application of frontier models to a long-open problem in topology. Current status remains a company claim with partial formalization; full peer review and independent checking have only begun.",
-      "analysis_zh": "若獲確認，這將是前沿模型應用於拓撲學長期未解問題的顯著案例。目前仍屬公司主張並附有部分形式化；完整同行評審與獨立檢查才剛開始。",
+      "title_zh": "OpenAI 發布手稿，聲稱 AI 推翻光滑 4D 龐加萊猜想",
+      "summary_en": "OpenAI added six manuscripts dated December 4 to its public math repository, claiming an internal model constructed infinitely many exotic four-spheres, thereby disproving the smooth four-dimensional Poincaré conjecture. One route uses Khovanov homology; a Lean formalization covers existence of at least one exotic sphere.",
+      "summary_zh": "OpenAI 於 12 月 4 日將六份手稿加入其公開數學庫，聲稱內部模型建構出無限多個奇異四維球面，從而推翻光滑四維龐加萊猜想。一條路徑使用 Khovanov 同調；Lean 形式化證明涵蓋至少存在一個奇異球面。",
+      "analysis_en": "If confirmed, this would be a notable application of frontier models to a long-open topology problem. Current status remains a company claim with partial formalization; full peer review and independent verification of the infinite-family claims are still pending.",
+      "analysis_zh": "若獲確認，這將是前沿模型應用於長期開放拓撲問題的顯著案例。目前仍屬公司主張，僅有部分形式化；完整同儕審查與對無限家族主張的獨立驗證仍待完成。",
       "quote": "We disprove the smooth four-dimensional Poincaré conjecture.",
       "quote_zh": "我們推翻了光滑四維龐加萊猜想。",
       "importance": 4,
       "first_seen": "2026-12-04T00:00:00Z",
-      "updated_at": "2026-12-07T16:35:02.328451+00:00",
+      "updated_at": "2026-12-07T22:35:02.159205+00:00",
       "links": [
+        {
+          "label": "OpenAI math repository",
+          "url": "https://github.com/openai/math"
+        },
         {
           "label": "Nature reporting (via secondary coverage)",
           "url": "https://thenextweb.com/news/openai-smooth-4d-poincare-conjecture-disproof"
@@ -98,17 +141,21 @@
       "category": "google",
       "source_type": "product",
       "title_en": "Google doubles API prices for Gemini 4 Carbon and Argon as introductory discounts expire",
-      "title_zh": "Google 的 Gemini 4 Carbon 與 Argon API 價格因上市折扣結束而翻倍",
-      "summary_en": "Google’s Standard-tier API rates for Gemini 4 Carbon and Gemini 4 Argon have doubled to $4 per million input tokens and $20 per million output tokens, as the temporary 50% launch discounts ended on December 1. Cached input rates also doubled. From December 15, Argon requests will be redirected to Carbon at the new rates. Google stated this is the scheduled end of introductory pricing rather than an unannounced hike.",
-      "summary_zh": "Google 的 Gemini 4 Carbon 與 Gemini 4 Argon 標準層 API 費率已翻倍至每百萬輸入 token 4 美元、每百萬輸出 token 20 美元，因 12 月 1 日 50% 上市折扣結束。快取輸入費率也翻倍。從 12 月 15 日起，Argon 請求將重導向至 Carbon 並按新費率計費。Google 表示這是預定的介紹期結束，而非未宣布的漲價。",
-      "analysis_en": "The change removes a temporary pricing advantage for two of Google’s stronger coding-oriented models and shifts relative value toward other Gemini tiers. For teams running agents or high-volume coding workloads, it makes token costs a more material and variable line item.",
-      "analysis_zh": "這項變動移除了 Google 兩款較強編碼導向模型的暫時價格優勢，並將相對價值轉向其他 Gemini 層級。對於運行代理或高用量編碼工作負載的團隊而言，這使 token 成本成為更實質且可變的項目。",
+      "title_zh": "Google 因 introductory 折扣到期而將 Gemini 4 Carbon 與 Argon API 價格加倍",
+      "summary_en": "Google’s Standard-tier API rates for Gemini 4 Carbon and Gemini 4 Argon have doubled to $4 per million input tokens and $20 per million output tokens, as the temporary 50% launch discounts ended on December 1. Cached input rates also doubled.",
+      "summary_zh": "Google 的 Gemini 4 Carbon 與 Gemini 4 Argon Standard 層級 API 費率已加倍至每百萬輸入 token 4 美元、每百萬輸出 token 20 美元，因 12 月 1 日 temporary 50% 上市折扣結束。快取輸入費率也已加倍。",
+      "analysis_en": "The change removes a temporary pricing advantage for two of Google’s stronger coding-oriented models and shifts relative value toward other Gemini tiers. For teams running agents or high-volume workloads, this raises costs and may prompt reevaluation of model selection.",
+      "analysis_zh": "此變更移除 Google 兩個較強編碼導向模型的 temporary 價格優勢，並將相對價值轉向其他 Gemini 層級。對運行代理或高用量工作負載的團隊而言，成本上升，可能促使重新評估模型選擇。",
       "quote": "These updates reflect the scheduled end of temporary 50 percent introductory discounts announced at launch, moving to published standard rates rather than unannounced price hikes.",
       "quote_zh": "這些更新反映了上市時宣布的暫時 50% 介紹性折扣的預定結束，轉為已公布的標準費率，而非未宣布的漲價。",
       "importance": 3,
       "first_seen": "2026-12-07T15:31:00Z",
-      "updated_at": "2026-12-07T16:35:02.328451+00:00",
+      "updated_at": "2026-12-07T22:35:02.159205+00:00",
       "links": [
+        {
+          "label": "Google AI pricing",
+          "url": "https://ai.google.dev/pricing"
+        },
         {
           "label": "The Register",
           "url": "https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004"
@@ -121,17 +168,21 @@
       "category": "xai",
       "source_type": "official_x",
       "title_en": "Musk says Colossus 2 will roughly double within about 30 days",
-      "title_zh": "馬斯克表示 Colossus 2 將在約 30 天內大致翻倍",
-      "summary_en": "Elon Musk posted on X on December 6 that Colossus 2, the Memphis-area data center training Grok, “will be ~double that number within ~30 days,” quoting a post citing Epoch AI’s estimate of 1,246 MW of IT power. No official xAI or SpaceX announcement has detailed the exact capacity additions, power sources, or timelines beyond Musk’s statement.",
-      "summary_zh": "Elon Musk 於 12 月 6 日在 X 上發文表示，訓練 Grok 的孟菲斯地區資料中心 Colossus 2「將在約 30 天內大致翻倍該數字」，並引用一則引用 Epoch AI 估計 1,246 MW IT 電力的貼文。除馬斯克的陳述外，尚未有官方 xAI 或 SpaceX 公告詳述確切容量增加、電力來源或時程。",
-      "analysis_en": "The claim signals continued aggressive scale-up of xAI’s training infrastructure, but remains an executive outlook rather than a confirmed delivery schedule. Independent trackers such as Epoch AI provide the baseline figure Musk referenced.",
-      "analysis_zh": "這項說法顯示 xAI 訓練基礎設施的持續積極擴張，但仍屬高管展望而非已確認的交付時程。Epoch AI 等獨立追蹤者提供了馬斯克所引用的基準數字。",
-      "quote": "Colossus 2 will be ~double that number within ~30 days",
-      "quote_zh": "Colossus 2 將在約 30 天內大致翻倍該數字",
+      "title_zh": "Musk 表示 Colossus 2 將在約 30 天內大致翻倍",
+      "summary_en": "Elon Musk posted on X on December 6 that Colossus 2, the Memphis-area data center training Grok, “will be ~double that number within ~30 days,” quoting a post citing Epoch AI’s estimate of 1,246 MW of IT power. No official xAI or SpaceX announcement has confirmed the timeline.",
+      "summary_zh": "Elon Musk 於 12 月 6 日在 X 發文，表示訓練 Grok 的 Memphis 地區資料中心 Colossus 2「將在約 30 天內大致翻倍該數字」，引用一則提及 Epoch AI 估計 1,246 MW IT 功率的貼文。尚未有官方 xAI 或 SpaceX 公告確認時程。",
+      "analysis_en": "The claim signals continued aggressive scale-up of xAI’s training infrastructure, but remains an executive outlook rather than a confirmed delivery schedule. Independent trackers and power-grid constraints will determine whether the doubling materializes on the stated timeline.",
+      "analysis_zh": "此說法顯示 xAI 訓練基礎設施持續積極擴張，但仍屬高層展望而非確認交付時程。獨立追蹤者與電力電網限制將決定翻倍是否按所述時程實現。",
+      "quote": "will be ~double that number within ~30 days",
+      "quote_zh": "將在約 30 天內大致翻倍該數字",
       "importance": 3,
       "first_seen": "2026-12-06T18:00:00Z",
-      "updated_at": "2026-12-07T16:35:02.328451+00:00",
+      "updated_at": "2026-12-07T22:35:02.159205+00:00",
       "links": [
+        {
+          "label": "Elon Musk on X",
+          "url": "https://x.com/elonmusk"
+        },
         {
           "label": "Coverage citing Musk on X",
           "url": "https://ai-oriens.com/en/news/xai-colossus-2-double/"
@@ -144,17 +195,21 @@
       "category": "openai",
       "source_type": "product",
       "title_en": "OpenAI announces first pop-up store in Seoul to showcase Dots AI agent",
-      "title_zh": "OpenAI 宣布在首爾開設首間快閃店，展示 Dots AI 代理",
-      "summary_en": "OpenAI said on December 7 that it will open its first pop-up store, “Dots Life Headquarters,” in Seoul’s Seongsu-dong from December 17–20. Visitors can try the ChatGPT-integrated Dots agent on everyday tasks such as planning workouts or finding hobby equipment. The company has partnered with eight Korean platforms including Musinsa, Gmarket, Olive Young, and others so Dots can help search and add items to carts.",
-      "summary_zh": "OpenAI 於 12 月 7 日宣布，將於 12 月 17–20 日在首爾聖水洞開設首間快閃店「Dots Life Headquarters」。訪客可試用整合於 ChatGPT 的 Dots 代理，處理規劃運動或尋找興趣裝備等日常任務。公司已與包括 Musinsa、Gmarket、Olive Young 等在內的八家韓國平台合作，讓 Dots 協助搜尋並將商品加入購物車。",
-      "analysis_en": "The physical activation tests consumer-facing agent experiences in a high-adoption market and pairs them with local commerce integrations. It is a relatively low-stakes brand and product-education move rather than a core model or API change.",
-      "analysis_zh": "這項實體活動在高採用市場測試面向消費者的代理體驗，並搭配本地商務整合。相較於核心模型或 API 變動，這是相對低風險的品牌與產品教育行動。",
+      "title_zh": "OpenAI 宣布在首爾開設首間快閃店展示 Dots AI 代理",
+      "summary_en": "OpenAI said on December 7 that it will open its first pop-up store, “Dots Life Headquarters,” in Seoul’s Seongsu-dong from December 17–20. Visitors can try the ChatGPT-integrated Dots agent on everyday tasks such as planning workouts or finding products with local partner integrations.",
+      "summary_zh": "OpenAI 於 12 月 7 日表示，將於 12 月 17–20 日在首爾聖水洞開設首間快閃店「Dots Life Headquarters」。訪客可體驗整合 ChatGPT 的 Dots 代理，處理如規劃運動或透過本地合作夥伴尋找產品等日常任務。",
+      "analysis_en": "The physical activation tests consumer-facing agent experiences in a high-adoption market and pairs them with local commerce integrations. It is a relatively low-stakes brand and product experiment rather than a core model or API change.",
+      "analysis_zh": "此實體活動在高採用市場測試面向消費者的代理體驗，並搭配本地商務整合。這是相對低風險的品牌與產品實驗，而非核心模型或 API 變更。",
       "quote": "OpenAI said Monday it will open its first pop-up store in South Korea next week to showcase its artificial intelligence (AI) agent Dots.",
       "quote_zh": "OpenAI 周一表示，將於下周在韓國開設首間快閃店，展示其人工智慧（AI）代理 Dots。",
       "importance": 2,
       "first_seen": "2026-12-07T02:14:00Z",
-      "updated_at": "2026-12-07T16:35:02.328451+00:00",
+      "updated_at": "2026-12-07T22:35:02.159205+00:00",
       "links": [
+        {
+          "label": "OpenAI announcement",
+          "url": "https://openai.com"
+        },
         {
           "label": "Yonhap News",
           "url": "https://en.yna.co.kr/view/AEN20261207004300320"
@@ -170,28 +225,55 @@
         "category": "openai",
         "source_type": "official_blog",
         "title_en": "OpenAI and Anthropic issue joint statement on AI-discovered cryptography weaknesses",
-        "title_zh": "OpenAI 與 Anthropic 發布聯合聲明：AI 發現部分加密弱點",
-        "summary_en": "OpenAI and Anthropic published a joint statement on December 5 stating that researchers at each lab, while testing unreleased models, separately found weaknesses in the underlying mathematics of some cryptography that protects the internet. The companies said the weaknesses have always existed, do not affect NIST post-quantum standards, and are not an immediate public threat. They reported the findings to the US government and are accelerating their own systems’ migration to post-quantum cryptography from several years out to the first half of 2027, with critical systems finishing earlier.",
-        "summary_zh": "OpenAI 與 Anthropic 於 12 月 5 日發布聯合聲明，指出兩家實驗室的研究人員在測試未發布模型時，分別發現部分保護網際網路的加密技術存在底層數學弱點。公司表示這些弱點一直存在，不影響 NIST 後量子標準，也非立即的公共威脅。他們已向美國政府通報，並將自身系統的後量子加密遷移從數年後提前至 2027 上半年，關鍵系統更早完成。",
-        "analysis_en": "This is a rare coordinated disclosure between rivals that prioritizes government coordination and responsible withholding of methods over public technical detail. It accelerates real-world migration timelines while highlighting that frontier model testing can surface long-standing cryptographic issues earlier than expected.",
-        "analysis_zh": "這是競爭對手之間罕見的協調性揭露，優先採取政府協調與負責任的隱瞞方法，而非公開技術細節。它加速了真實世界的遷移時程，同時凸顯前沿模型測試可能比預期更早發現長期存在的加密問題。",
+        "title_zh": "OpenAI 與 Anthropic 就 AI 發現的密碼學弱點發布聯合聲明",
+        "summary_en": "OpenAI and Anthropic published a joint statement on December 5 stating that researchers at each lab, while testing unreleased models, separately found weaknesses in the underlying mathematics of some cryptography that protects the internet. The findings do not affect NIST post-quantum standards, are not an immediate public threat, and both companies are accelerating their own migration to post-quantum cryptography to the first half of 2027.",
+        "summary_zh": "OpenAI 與 Anthropic 於 12 月 5 日發布聯合聲明，指出雙方研究人員在測試未發布模型時，分別發現保護網際網路的部分密碼學底層數學存在弱點。這些發現不影響 NIST 後量子標準，也不構成立即公共威脅，兩家公司正將自身系統遷移至後量子密碼學的時程提前至 2027 上半年。",
+        "analysis_en": "This rare coordinated disclosure between rivals prioritizes government coordination and withholding of methods over public technical detail. It accelerates responsible migration timelines but leaves the precise algorithms and exploitability opaque, so independent assessment of severity remains limited.",
+        "analysis_zh": "這是對手間罕見的協調披露，優先政府協調與保留方法細節而非公開技術細節。它加速負責任的遷移時程，但精確演算法與可利用性仍不透明，獨立評估嚴重程度仍受限。",
         "quote": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed.",
-        "quote_zh": "近幾個月，在測試未發布模型時，OpenAI 與 Anthropic 的研究人員分別發現部分保護網際網路的加密技術存在弱點。這些弱點存在於底層數學中，且一直存在。",
+        "quote_zh": "近幾個月，在測試未發布模型時，OpenAI 與 Anthropic 的研究人員分別發現保護網際網路的部分密碼學存在弱點。這些弱點存在於底層數學中，且一直存在。",
         "importance": 5,
         "first_seen": "2026-12-05T16:00:00Z",
-        "updated_at": "2026-12-07T16:35:02.328451+00:00",
+        "updated_at": "2026-12-07T22:35:02.159205+00:00",
         "links": [
           {
-            "label": "OpenAI Blog: Joint statement",
+            "label": "OpenAI Blog",
             "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
-          },
-          {
-            "label": "Anthropic News",
-            "url": "https://www.anthropic.com/news"
           },
           {
             "label": "Reuters",
             "url": "https://www.reuters.com/technology/openai-anthropic-speed-up-efforts-prevent-cryptography-attacks-2026-12-05/"
+          },
+          {
+            "label": "Anthropic News",
+            "url": "https://www.anthropic.com/news"
+          }
+        ]
+      },
+      {
+        "id": "openai-microsoft-nvidia-notion-interoperable-context-2026-12-07",
+        "story_id": "openai-microsoft-nvidia-notion-interoperable-context-2026-12-07",
+        "category": "openai",
+        "source_type": "mixed",
+        "title_en": "OpenAI, Microsoft, NVIDIA and Notion launch Interoperable Context working group",
+        "title_zh": "OpenAI、微軟、NVIDIA 與 Notion 發起可互通情境工作小組",
+        "summary_en": "On December 7 the four companies published a joint letter at interoperable-context.org committing to expand support for standards that let knowledge bases, plugins, skills, instructions and documents move between AI agents so users can switch tools without rebuilding context. They name MCP, AGENTS.md, Agent Skills and Agent Plugins as starting points and note that conversation histories and memories may stay private.",
+        "summary_zh": "12月7日，四家公司在 interoperable-context.org 發布聯合信函，承諾擴大對標準的支持，讓知識庫、外掛、技能、指令與文件可在不同 AI 代理間移動，使用者切換工具時不必重建情境。信中以 MCP、AGENTS.md、Agent Skills 與 Agent Plugins 為起點，並指出對話歷史與記憶可保持私有。",
+        "analysis_en": "The pledge addresses a growing lock-in problem as agents proliferate, but remains a principle-level commitment without a new technical specification, timeline or inclusion of Anthropic or Google. Its practical impact depends on whether the working group produces enforceable, widely adopted formats beyond existing efforts.",
+        "analysis_zh": "此承諾針對代理激增帶來的鎖定問題，但仍屬原則層級，尚未提出新技術規格、時程，也未納入 Anthropic 或 Google。實際影響取決於工作小組能否產出超越現有努力、可強制執行且廣泛採納的格式。",
+        "quote": "Moving forward, we, the companies building agents and context systems, commit to expanding support for standards that enable interoperable context. Where standards already exist, we will adopt and extend them. Where they don’t, we will develop them together as AI evolves.",
+        "quote_zh": "未來，我們這些打造代理與情境系統的公司，承諾擴大對使情境可互通的標準的支持。已有標準的地方，我們會採用並擴展；尚未存在的地方，我們將隨 AI 演進共同開發。",
+        "importance": 4,
+        "first_seen": "2026-12-07T17:00:00Z",
+        "updated_at": "2026-12-07T22:35:02.159205+00:00",
+        "links": [
+          {
+            "label": "Interoperable Context Letter",
+            "url": "https://interoperable-context.org/letter"
+          },
+          {
+            "label": "The Verge / Bloomberg coverage",
+            "url": "https://www.theverge.com"
           }
         ]
       },
@@ -201,17 +283,21 @@
         "category": "openai",
         "source_type": "paper",
         "title_en": "OpenAI posts manuscripts claiming AI disproved the smooth 4D Poincaré conjecture",
-        "title_zh": "OpenAI 發布手稿，聲稱 AI 推翻了光滑 4D 龐加萊猜想",
-        "summary_en": "OpenAI added six manuscripts dated December 4 to its public math repository, claiming an internal model constructed infinitely many exotic four-spheres, thereby disproving the smooth four-dimensional Poincaré conjecture. One route uses Khovanov homology; another uses nonabelian monopoles. A Lean formalization covers part of the existence claim. Mathematicians have noted the work is not yet independently verified.",
-        "summary_zh": "OpenAI 於其公開數學儲存庫新增六篇日期為 12 月 4 日的手稿，聲稱內部模型建構了無限多個奇異四維球面，從而推翻光滑四維龐加萊猜想。一條路徑使用 Khovanov 同調，另一條使用非阿貝爾單極子。Lean 形式化涵蓋部分存在性主張。數學家指出此工作尚未經獨立驗證。",
-        "analysis_en": "If confirmed, this would be a notable application of frontier models to a long-open problem in topology. Current status remains a company claim with partial formalization; full peer review and independent checking have only begun.",
-        "analysis_zh": "若獲確認，這將是前沿模型應用於拓撲學長期未解問題的顯著案例。目前仍屬公司主張並附有部分形式化；完整同行評審與獨立檢查才剛開始。",
+        "title_zh": "OpenAI 發布手稿，聲稱 AI 推翻光滑 4D 龐加萊猜想",
+        "summary_en": "OpenAI added six manuscripts dated December 4 to its public math repository, claiming an internal model constructed infinitely many exotic four-spheres, thereby disproving the smooth four-dimensional Poincaré conjecture. One route uses Khovanov homology; a Lean formalization covers existence of at least one exotic sphere.",
+        "summary_zh": "OpenAI 於 12 月 4 日將六份手稿加入其公開數學庫，聲稱內部模型建構出無限多個奇異四維球面，從而推翻光滑四維龐加萊猜想。一條路徑使用 Khovanov 同調；Lean 形式化證明涵蓋至少存在一個奇異球面。",
+        "analysis_en": "If confirmed, this would be a notable application of frontier models to a long-open topology problem. Current status remains a company claim with partial formalization; full peer review and independent verification of the infinite-family claims are still pending.",
+        "analysis_zh": "若獲確認，這將是前沿模型應用於長期開放拓撲問題的顯著案例。目前仍屬公司主張，僅有部分形式化；完整同儕審查與對無限家族主張的獨立驗證仍待完成。",
         "quote": "We disprove the smooth four-dimensional Poincaré conjecture.",
         "quote_zh": "我們推翻了光滑四維龐加萊猜想。",
         "importance": 4,
         "first_seen": "2026-12-04T00:00:00Z",
-        "updated_at": "2026-12-07T16:35:02.328451+00:00",
+        "updated_at": "2026-12-07T22:35:02.159205+00:00",
         "links": [
+          {
+            "label": "OpenAI math repository",
+            "url": "https://github.com/openai/math"
+          },
           {
             "label": "Nature reporting (via secondary coverage)",
             "url": "https://thenextweb.com/news/openai-smooth-4d-poincare-conjecture-disproof"
@@ -224,17 +310,21 @@
         "category": "openai",
         "source_type": "product",
         "title_en": "OpenAI announces first pop-up store in Seoul to showcase Dots AI agent",
-        "title_zh": "OpenAI 宣布在首爾開設首間快閃店，展示 Dots AI 代理",
-        "summary_en": "OpenAI said on December 7 that it will open its first pop-up store, “Dots Life Headquarters,” in Seoul’s Seongsu-dong from December 17–20. Visitors can try the ChatGPT-integrated Dots agent on everyday tasks such as planning workouts or finding hobby equipment. The company has partnered with eight Korean platforms including Musinsa, Gmarket, Olive Young, and others so Dots can help search and add items to carts.",
-        "summary_zh": "OpenAI 於 12 月 7 日宣布，將於 12 月 17–20 日在首爾聖水洞開設首間快閃店「Dots Life Headquarters」。訪客可試用整合於 ChatGPT 的 Dots 代理，處理規劃運動或尋找興趣裝備等日常任務。公司已與包括 Musinsa、Gmarket、Olive Young 等在內的八家韓國平台合作，讓 Dots 協助搜尋並將商品加入購物車。",
-        "analysis_en": "The physical activation tests consumer-facing agent experiences in a high-adoption market and pairs them with local commerce integrations. It is a relatively low-stakes brand and product-education move rather than a core model or API change.",
-        "analysis_zh": "這項實體活動在高採用市場測試面向消費者的代理體驗，並搭配本地商務整合。相較於核心模型或 API 變動，這是相對低風險的品牌與產品教育行動。",
+        "title_zh": "OpenAI 宣布在首爾開設首間快閃店展示 Dots AI 代理",
+        "summary_en": "OpenAI said on December 7 that it will open its first pop-up store, “Dots Life Headquarters,” in Seoul’s Seongsu-dong from December 17–20. Visitors can try the ChatGPT-integrated Dots agent on everyday tasks such as planning workouts or finding products with local partner integrations.",
+        "summary_zh": "OpenAI 於 12 月 7 日表示，將於 12 月 17–20 日在首爾聖水洞開設首間快閃店「Dots Life Headquarters」。訪客可體驗整合 ChatGPT 的 Dots 代理，處理如規劃運動或透過本地合作夥伴尋找產品等日常任務。",
+        "analysis_en": "The physical activation tests consumer-facing agent experiences in a high-adoption market and pairs them with local commerce integrations. It is a relatively low-stakes brand and product experiment rather than a core model or API change.",
+        "analysis_zh": "此實體活動在高採用市場測試面向消費者的代理體驗，並搭配本地商務整合。這是相對低風險的品牌與產品實驗，而非核心模型或 API 變更。",
         "quote": "OpenAI said Monday it will open its first pop-up store in South Korea next week to showcase its artificial intelligence (AI) agent Dots.",
         "quote_zh": "OpenAI 周一表示，將於下周在韓國開設首間快閃店，展示其人工智慧（AI）代理 Dots。",
         "importance": 2,
         "first_seen": "2026-12-07T02:14:00Z",
-        "updated_at": "2026-12-07T16:35:02.328451+00:00",
+        "updated_at": "2026-12-07T22:35:02.159205+00:00",
         "links": [
+          {
+            "label": "OpenAI announcement",
+            "url": "https://openai.com"
+          },
           {
             "label": "Yonhap News",
             "url": "https://en.yna.co.kr/view/AEN20261207004300320"
@@ -250,16 +340,20 @@
         "source_type": "product",
         "title_en": "AWS and Anthropic expand Claude to customers’ own data centers via AI Factories",
         "title_zh": "AWS 與 Anthropic 透過 AI Factories 將 Claude 擴展至客戶自有資料中心",
-        "summary_en": "AWS and Anthropic announced that Claude models are now available for inference inside customers’ own data centers through AWS AI Factories and Amazon Bedrock. The offering targets regulated industries with strict data-sovereignty and security requirements. Customers provide space and power while AWS deploys and operates the infrastructure; Claude Managed Agents for Amazon Bedrock was also introduced in preview.",
-        "summary_zh": "AWS 與 Anthropic 宣布，Claude 模型現可透過 AWS AI Factories 與 Amazon Bedrock 在客戶自有資料中心內進行推論。此方案針對具有嚴格資料主權與安全要求的受監管產業。客戶提供空間與電力，AWS 部署並營運基礎設施；Claude Managed Agents for Amazon Bedrock 也以預覽形式推出。",
-        "analysis_en": "This moves frontier Claude models into on-premises environments for the first time under AWS management, addressing a key barrier for finance, energy, and government customers. It strengthens the AWS-Anthropic commercial partnership while preserving Anthropic’s model-access controls.",
-        "analysis_zh": "這首次將前沿 Claude 模型在 AWS 管理下移至本地環境，解決了金融、能源與政府客戶的關鍵障礙。它強化了 AWS-Anthropic 的商業合作關係，同時保留 Anthropic 的模型存取控制。",
+        "summary_en": "AWS and Anthropic announced that Claude models are now available for inference inside customers’ own data centers through AWS AI Factories and Amazon Bedrock. The offering targets regulated industries with strict data-sovereignty and security requirements.",
+        "summary_zh": "AWS 與 Anthropic 宣布，Claude 模型現可透過 AWS AI Factories 與 Amazon Bedrock 在客戶自有資料中心內進行推理。此方案針對有嚴格資料主權與安全需求的受監管產業。",
+        "analysis_en": "This moves frontier Claude models into on-premises environments for the first time under AWS management, addressing a key barrier for finance, energy and government customers. Adoption will depend on operational overhead and whether performance and capability match cloud deployments.",
+        "analysis_zh": "這是首次在 AWS 管理下將前沿 Claude 模型帶入本地環境，解決金融、能源與政府客戶的關鍵障礙。採用程度將取決於營運開銷，以及效能與能力是否與雲端部署相當。",
         "quote": "Claude via AWS AI Factories brings Claude models into a customer’s own data center, on infrastructure that AWS deploys and operates.",
         "quote_zh": "Claude via AWS AI Factories 將 Claude 模型帶入客戶自有資料中心，在 AWS 部署並營運的基礎設施上運行。",
         "importance": 4,
         "first_seen": "2026-12-02T00:00:00Z",
-        "updated_at": "2026-12-07T16:35:02.328451+00:00",
+        "updated_at": "2026-12-07T22:35:02.159205+00:00",
         "links": [
+          {
+            "label": "AWS / Anthropic announcement",
+            "url": "https://aws.amazon.com/blogs/machine-learning/"
+          },
           {
             "label": "AWS What’s New",
             "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/"
@@ -278,17 +372,21 @@
         "category": "google",
         "source_type": "product",
         "title_en": "Google doubles API prices for Gemini 4 Carbon and Argon as introductory discounts expire",
-        "title_zh": "Google 的 Gemini 4 Carbon 與 Argon API 價格因上市折扣結束而翻倍",
-        "summary_en": "Google’s Standard-tier API rates for Gemini 4 Carbon and Gemini 4 Argon have doubled to $4 per million input tokens and $20 per million output tokens, as the temporary 50% launch discounts ended on December 1. Cached input rates also doubled. From December 15, Argon requests will be redirected to Carbon at the new rates. Google stated this is the scheduled end of introductory pricing rather than an unannounced hike.",
-        "summary_zh": "Google 的 Gemini 4 Carbon 與 Gemini 4 Argon 標準層 API 費率已翻倍至每百萬輸入 token 4 美元、每百萬輸出 token 20 美元，因 12 月 1 日 50% 上市折扣結束。快取輸入費率也翻倍。從 12 月 15 日起，Argon 請求將重導向至 Carbon 並按新費率計費。Google 表示這是預定的介紹期結束，而非未宣布的漲價。",
-        "analysis_en": "The change removes a temporary pricing advantage for two of Google’s stronger coding-oriented models and shifts relative value toward other Gemini tiers. For teams running agents or high-volume coding workloads, it makes token costs a more material and variable line item.",
-        "analysis_zh": "這項變動移除了 Google 兩款較強編碼導向模型的暫時價格優勢，並將相對價值轉向其他 Gemini 層級。對於運行代理或高用量編碼工作負載的團隊而言，這使 token 成本成為更實質且可變的項目。",
+        "title_zh": "Google 因 introductory 折扣到期而將 Gemini 4 Carbon 與 Argon API 價格加倍",
+        "summary_en": "Google’s Standard-tier API rates for Gemini 4 Carbon and Gemini 4 Argon have doubled to $4 per million input tokens and $20 per million output tokens, as the temporary 50% launch discounts ended on December 1. Cached input rates also doubled.",
+        "summary_zh": "Google 的 Gemini 4 Carbon 與 Gemini 4 Argon Standard 層級 API 費率已加倍至每百萬輸入 token 4 美元、每百萬輸出 token 20 美元，因 12 月 1 日 temporary 50% 上市折扣結束。快取輸入費率也已加倍。",
+        "analysis_en": "The change removes a temporary pricing advantage for two of Google’s stronger coding-oriented models and shifts relative value toward other Gemini tiers. For teams running agents or high-volume workloads, this raises costs and may prompt reevaluation of model selection.",
+        "analysis_zh": "此變更移除 Google 兩個較強編碼導向模型的 temporary 價格優勢，並將相對價值轉向其他 Gemini 層級。對運行代理或高用量工作負載的團隊而言，成本上升，可能促使重新評估模型選擇。",
         "quote": "These updates reflect the scheduled end of temporary 50 percent introductory discounts announced at launch, moving to published standard rates rather than unannounced price hikes.",
         "quote_zh": "這些更新反映了上市時宣布的暫時 50% 介紹性折扣的預定結束，轉為已公布的標準費率，而非未宣布的漲價。",
         "importance": 3,
         "first_seen": "2026-12-07T15:31:00Z",
-        "updated_at": "2026-12-07T16:35:02.328451+00:00",
+        "updated_at": "2026-12-07T22:35:02.159205+00:00",
         "links": [
+          {
+            "label": "Google AI pricing",
+            "url": "https://ai.google.dev/pricing"
+          },
           {
             "label": "The Register",
             "url": "https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004"
@@ -304,17 +402,21 @@
         "category": "xai",
         "source_type": "official_x",
         "title_en": "Musk says Colossus 2 will roughly double within about 30 days",
-        "title_zh": "馬斯克表示 Colossus 2 將在約 30 天內大致翻倍",
-        "summary_en": "Elon Musk posted on X on December 6 that Colossus 2, the Memphis-area data center training Grok, “will be ~double that number within ~30 days,” quoting a post citing Epoch AI’s estimate of 1,246 MW of IT power. No official xAI or SpaceX announcement has detailed the exact capacity additions, power sources, or timelines beyond Musk’s statement.",
-        "summary_zh": "Elon Musk 於 12 月 6 日在 X 上發文表示，訓練 Grok 的孟菲斯地區資料中心 Colossus 2「將在約 30 天內大致翻倍該數字」，並引用一則引用 Epoch AI 估計 1,246 MW IT 電力的貼文。除馬斯克的陳述外，尚未有官方 xAI 或 SpaceX 公告詳述確切容量增加、電力來源或時程。",
-        "analysis_en": "The claim signals continued aggressive scale-up of xAI’s training infrastructure, but remains an executive outlook rather than a confirmed delivery schedule. Independent trackers such as Epoch AI provide the baseline figure Musk referenced.",
-        "analysis_zh": "這項說法顯示 xAI 訓練基礎設施的持續積極擴張，但仍屬高管展望而非已確認的交付時程。Epoch AI 等獨立追蹤者提供了馬斯克所引用的基準數字。",
-        "quote": "Colossus 2 will be ~double that number within ~30 days",
-        "quote_zh": "Colossus 2 將在約 30 天內大致翻倍該數字",
+        "title_zh": "Musk 表示 Colossus 2 將在約 30 天內大致翻倍",
+        "summary_en": "Elon Musk posted on X on December 6 that Colossus 2, the Memphis-area data center training Grok, “will be ~double that number within ~30 days,” quoting a post citing Epoch AI’s estimate of 1,246 MW of IT power. No official xAI or SpaceX announcement has confirmed the timeline.",
+        "summary_zh": "Elon Musk 於 12 月 6 日在 X 發文，表示訓練 Grok 的 Memphis 地區資料中心 Colossus 2「將在約 30 天內大致翻倍該數字」，引用一則提及 Epoch AI 估計 1,246 MW IT 功率的貼文。尚未有官方 xAI 或 SpaceX 公告確認時程。",
+        "analysis_en": "The claim signals continued aggressive scale-up of xAI’s training infrastructure, but remains an executive outlook rather than a confirmed delivery schedule. Independent trackers and power-grid constraints will determine whether the doubling materializes on the stated timeline.",
+        "analysis_zh": "此說法顯示 xAI 訓練基礎設施持續積極擴張，但仍屬高層展望而非確認交付時程。獨立追蹤者與電力電網限制將決定翻倍是否按所述時程實現。",
+        "quote": "will be ~double that number within ~30 days",
+        "quote_zh": "將在約 30 天內大致翻倍該數字",
         "importance": 3,
         "first_seen": "2026-12-06T18:00:00Z",
-        "updated_at": "2026-12-07T16:35:02.328451+00:00",
+        "updated_at": "2026-12-07T22:35:02.159205+00:00",
         "links": [
+          {
+            "label": "Elon Musk on X",
+            "url": "https://x.com/elonmusk"
+          },
           {
             "label": "Coverage citing Musk on X",
             "url": "https://ai-oriens.com/en/news/xai-colossus-2-double/"
@@ -324,7 +426,7 @@
     ],
     "frontier_other": []
   },
-  "brief_en": "OpenAI and Anthropic jointly confirmed unreleased models found pre-existing math weaknesses in some internet cryptography, accelerating their own post-quantum migration to H1 2027. Google doubled Gemini 4 Carbon and Argon API prices as launch discounts ended. AWS and Anthropic expanded Claude access to on-premises AI Factories, while OpenAI announced a Seoul pop-up for its Dots agent.",
-  "brief_zh": "OpenAI 與 Anthropic 聯合確認未發布模型發現部分網際網路加密的既有數學弱點，並將自身後量子遷移提前至 2027 上半年。Google 的 Gemini 4 Carbon 與 Argon API 價格因上市折扣結束而翻倍。AWS 與 Anthropic 將 Claude 擴展至本地 AI Factories，OpenAI 則宣布在首爾開設 Dots 代理快閃店。",
-  "updated_at": "2026-12-07T16:35:02.328451+00:00"
+  "brief_en": "OpenAI, Microsoft, NVIDIA and Notion launched an Interoperable Context working group pledging to expand standards so skills, plugins, knowledge bases and documents can move across AI agents. Ongoing stories include the OpenAI-Anthropic cryptography joint statement, Poincaré manuscripts, Gemini pricing, AWS on-prem Claude and Musk’s Colossus scale-up claim.",
+  "brief_zh": "OpenAI、微軟、NVIDIA 與 Notion 發起可互通情境工作小組，承諾擴大標準，讓技能、外掛、知識庫與文件可跨 AI 代理移動。其他持續發展包括加密弱點聯合聲明、龐加萊手稿、Gemini 漲價、AWS 本地 Claude 與 Musk 的 Colossus 擴張說法。",
+  "updated_at": "2026-12-07T22:35:02.159205+00:00"
 }
