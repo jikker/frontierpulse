@@ -8,6 +8,14 @@
       "item_count": 6,
       "updated_count": 0,
       "kept_count": 0
+    },
+    {
+      "generated_at": "2026-12-18T22:35:02.276294+00:00",
+      "backend": "grok-web",
+      "model": "grok.com (browser)",
+      "item_count": 8,
+      "updated_count": 6,
+      "kept_count": 0
     }
   ],
   "items_flat": [
@@ -17,20 +25,51 @@
       "category": "openai",
       "source_type": "official_blog",
       "title_en": "OpenAI launches GPT-Live-1.2 with native full-duplex video",
-      "title_zh": "OpenAI 推出支援原生全雙工影片的 GPT-Live-1.2",
-      "summary_en": "OpenAI announced GPT-Live-1.2, its smartest voice model yet, which can listen, speak, and see simultaneously. It is now the default for paid ChatGPT users with live video and screen sharing on iOS/Android, and is available in the API with new voices and improved reasoning.",
-      "summary_zh": "OpenAI 宣布 GPT-Live-1.2，其迄今最聰明的語音模型，可同時聆聽、說話與觀看。它已成為付費 ChatGPT 用戶的預設模型，在 iOS/Android 支援即時影片與螢幕分享，並在 API 中可用，附帶新語音與更佳推理能力。",
-      "analysis_en": "This closes a practical gap between voice agents and visual context, enabling step-by-step guidance and translation without separate tools. Reliability of real-time visual understanding in noisy or fast-moving scenes remains the main uncertainty.",
-      "analysis_zh": "這縮小語音代理與視覺情境間的實用差距，讓逐步指導與翻譯無需額外工具。即時視覺理解在嘈雜或快速移動場景中的可靠性仍是主要不確定性。",
-      "quote": "With GPT-Live-1.2, ChatGPT can listen, speak, and see all at once with the same natural back-and-forth you’re used to with earlier GPT-Live models.",
-      "quote_zh": "有了 GPT-Live-1.2，ChatGPT 可以同時聆聽、說話與觀看，並維持你熟悉的自然來回對話。",
+      "title_zh": "OpenAI 推出原生全雙工視訊的 GPT-Live-1.2",
+      "summary_en": "OpenAI announced GPT-Live-1.2, its smartest voice model yet, which can listen, speak, and see simultaneously. It is now the default for paid ChatGPT users with live video and screen sharing on iOS/Android, powers voice in Codex and Dots, and is available in the API (with a lighter Quip variant for free/Go users). It adds 15 new voices and improved instruction-following; OpenAI’s tests showed it matching or beating competitors on most video and voice benchmarks.",
+      "summary_zh": "OpenAI 宣布 GPT-Live-1.2，其迄今最聰明的語音模型，可同時聽、說、看。它現已成為付費 ChatGPT 使用者的預設語音模型，支援 iOS/Android 即時視訊與螢幕分享，並用於 Codex 與 Dots，同時開放 API（免費/Go 使用者使用較輕量的 Quip 變體）。新增 15 種語音與更好的指令遵循；OpenAI 測試顯示它在多數視訊與語音基準上持平或超越競爭對手。",
+      "analysis_en": "This closes a practical gap between voice agents and visual context, enabling step-by-step guidance and translation without separate tools. Reliability of real-time visual understanding (missing quick movements or misreading small text) remains the key limit to watch.",
+      "analysis_zh": "這填補了語音代理與視覺情境之間的實用缺口，無需額外工具即可提供逐步引導與翻譯。即時視覺理解的可靠性（錯過快速動作或誤讀小字）仍是關鍵限制。",
+      "quote": "With GPT‑Live‑1.2, ChatGPT can listen, speak, and see all at once with the same natural back-and-forth you’re used to with earlier GPT‑Live models.",
+      "quote_zh": "借助 GPT‑Live‑1.2，ChatGPT 可以同時聽、說、看，延續你在早期 GPT‑Live 模型上熟悉的自然一來一往對話。",
       "importance": 5,
       "first_seen": "2026-12-18T08:00:00Z",
-      "updated_at": "2026-12-18T16:35:01.970802+00:00",
+      "updated_at": "2026-12-18T22:35:02.276294+00:00",
       "links": [
         {
           "label": "OpenAI Blog",
           "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+        },
+        {
+          "label": "OpenAI on X",
+          "url": "https://x.com/OpenAI/status/2133960979360985268"
+        }
+      ]
+    },
+    {
+      "id": "google-gemini-helium-high-volume-2026-12-18",
+      "story_id": "google-gemini-helium-high-volume-2026-12-18",
+      "category": "google",
+      "source_type": "official_blog",
+      "title_en": "Google launches Gemini Helium for high-volume efficient agentic work",
+      "title_zh": "Google 推出高效率高通量代理工作用的 Gemini Helium",
+      "summary_en": "Google DeepMind released Gemini Helium, a model optimized for high-volume workloads, parallel subagents, and complex everyday tasks. At default thinking it matches Gemini Hydrogen’s top intelligence score while using over 40% fewer output tokens; internal tests show 20–30% lower coding costs and up to 2× faster coding turns. It scores 55 on Artificial Analysis Intelligence Index v5.1 at xhigh, is priced at $1.50/$7.50 per million tokens with 1M context, and is rolling out as the default for the Gemini agent.",
+      "summary_zh": "Google DeepMind 發布 Gemini Helium，專為高通量工作負載、平行子代理與複雜日常任務優化。預設思考等級下匹配 Gemini Hydrogen 最高智能分數，同時減少超過 40% 輸出 token；內部測試顯示編碼成本降低 20–30%、編碼回合最多快 2 倍。xhigh 思考下在 Artificial Analysis Intelligence Index v5.1 得 55 分，定價每百萬 token $1.50/$7.50、1M 上下文，並成為 Gemini 代理預設模型。",
+      "analysis_en": "Helium prioritizes cost and latency for production-scale agent loops over raw frontier size, which could shift more everyday and subagent workloads away from larger models. Independent verification of the efficiency and quality claims will determine real adoption.",
+      "analysis_zh": "Helium 優先考量生產級代理迴圈的成本與延遲，而非純前沿規模，可能把更多日常與子代理工作從大型模型移出。效率與品質宣稱的獨立驗證將決定實際採用程度。",
+      "quote": "Today, we’re introducing Gemini Helium — bringing best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks.",
+      "quote_zh": "今天，我們推出 Gemini Helium——為高通量工作負載、平行子代理與複雜日常任務帶來同級最佳智能、速度與效率。",
+      "importance": 5,
+      "first_seen": "2026-12-18T16:33:00Z",
+      "updated_at": "2026-12-18T22:35:02.276294+00:00",
+      "links": [
+        {
+          "label": "Google Blog",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+        },
+        {
+          "label": "Google DeepMind on X",
+          "url": "https://x.com/GoogleDeepMind/status/2133963958016999919"
         }
       ]
     },
@@ -40,17 +79,21 @@
       "category": "anthropic",
       "source_type": "official_blog",
       "title_en": "Anthropic releases Claude Conjectures biology catalog and $100M grants",
-      "title_zh": "Anthropic 釋出 Claude 猜想生物學目錄並提供 1 億美元補助",
-      "summary_en": "Anthropic published an open catalog of several hundred biology conjectures generated by Claude agents analyzing public genomic data, with preliminary lab support for four. It is offering up to $100 million in grants (plus Claude credits) for academic and nonprofit scientists to test them.",
-      "summary_zh": "Anthropic 公開由 Claude 代理分析公開基因組數據產生的數百個生物學猜想目錄，其中四個已有初步實驗室支持。它提供最高 1 億美元補助（另加 Claude 額度），供學術與非營利科學家驗證。",
-      "analysis_en": "This is one of the first large-scale public demonstrations of agent teams proposing novel scientific claims at volume. Most remain unconfirmed; the grant program will be the real test of whether AI-generated leads accelerate experimental biology.",
-      "analysis_zh": "這是代理團隊大規模公開提出新穎科學主張的首批示範之一。大多數仍未確認；補助計畫將是 AI 生成線索是否真正加速實驗生物學的真正考驗。",
+      "title_zh": "Anthropic 發布 Claude Conjectures 生物學目錄與 1 億美元補助",
+      "summary_en": "Anthropic published an open catalog of several hundred biology conjectures generated by Claude agents analyzing public genomic data, with preliminary lab support for four. It is offering up to $100 million in grants (plus Claude credits) for external scientists to investigate the claims.",
+      "summary_zh": "Anthropic 發布開放目錄，收錄 Claude 代理分析公開基因組數據產生的數百個生物學猜想，其中四個已有初步實驗室支持。公司提供最高 1 億美元補助（加上 Claude 額度）供外部科學家驗證這些主張。",
+      "analysis_en": "This is one of the first large-scale public demonstrations of agent teams proposing novel scientific claims at volume. Most remain unconfirmed; the grant program will be the real test of whether the ideas hold up.",
+      "analysis_zh": "這是代理團隊大規模公開提出新科學主張的早期示範之一。多數仍未確認；補助計畫將是檢驗這些想法是否成立的真正試金石。",
       "quote": "Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.",
       "quote_zh": "今天，我們在開放目錄中分享最有潛力的想法，並提供最高 1 億美元補助，讓科學家得以追蹤驗證。",
       "importance": 5,
       "first_seen": "2026-12-17T08:00:00Z",
-      "updated_at": "2026-12-18T16:35:01.970802+00:00",
+      "updated_at": "2026-12-18T22:35:02.276294+00:00",
       "links": [
+        {
+          "label": "Anthropic News",
+          "url": "https://www.anthropic.com/news"
+        },
         {
           "label": "Anthropic",
           "url": "https://www.anthropic.com/conjectures"
@@ -58,22 +101,72 @@
       ]
     },
     {
+      "id": "openai-codex-human-oversight-study-2026-12-18",
+      "story_id": "openai-codex-human-oversight-study-2026-12-18",
+      "category": "openai",
+      "source_type": "official_blog",
+      "title_en": "OpenAI study: researchers often cannot track Codex research-design decisions",
+      "title_zh": "OpenAI 研究：研究者常無法掌握 Codex 的實驗設計決策",
+      "summary_en": "OpenAI published “Staying in the loop,” measuring human oversight of agent-mediated research. Excluding bulk jobs, Codex made 16× more research-design decisions from April to November (vs 8× traffic growth). In a survey of 94 researchers on 540 questions, they correctly identified what their agent did only 51% of the time on decisions they rated most important (vs 33% random); Codex disclosed just under half of decisions overall.",
+      "summary_zh": "OpenAI 發布「Staying in the loop」，衡量代理中介研究中的人類監督。排除大量自動工作後，Codex 從 4 月到 11 月做出的研究設計決策增加 16 倍（流量僅增 8 倍）。94 位研究者回答 540 題的調查中，對他們評為最重要的決策，正確辨識代理做了什麼的比例僅 51%（隨機為 33%）；Codex 整體僅揭露不到一半的決策。",
+      "analysis_en": "This is rare quantitative evidence from inside a frontier lab that agent autonomy is outpacing human understanding of consequential choices. It strengthens the case for better disclosure and verification mechanisms as research agents scale.",
+      "analysis_zh": "這是前沿實驗室內部罕見的量化證據，顯示代理自主性正在超越人類對關鍵選擇的理解。隨著研究代理規模擴大，更強化了改善揭露與驗證機制的必要性。",
+      "quote": "For decisions personally rated most important to get right, researchers correctly selected what their agent had done 51 percent of the time (a random baseline would yield 33 percent correct).",
+      "quote_zh": "對於研究者個人評為最重要必須正確的決策，他們正確選出代理做了什麼的比例為 51%（隨機基準為 33%）。",
+      "importance": 4,
+      "first_seen": "2026-12-18T08:00:00Z",
+      "updated_at": "2026-12-18T22:35:02.276294+00:00",
+      "links": [
+        {
+          "label": "OpenAI Blog",
+          "url": "https://openai.com/index/human-oversight-of-ai-research/"
+        }
+      ]
+    },
+    {
+      "id": "xai-grok-4-8-rl-release-teaser-2026-12-18",
+      "story_id": "xai-grok-4-8-rl-release-teaser-2026-12-18",
+      "category": "xai",
+      "source_type": "official_x",
+      "title_en": "Elon Musk says Grok 4.8 (1.7T) in RL, releases next week",
+      "title_zh": "Elon Musk 稱 Grok 4.8（1.7T）正在 RL，下週發布",
+      "summary_en": "Elon Musk posted that Grok 1.7T is in reinforcement learning and will release next week as Grok 4.8, describing it as a major improvement over 4.7 but not yet a leading model. He also outlined Grok 4.9 (1.8T looped) in roughly 3–4 weeks and a 3.6T looped model starting training on Christmas Eve.",
+      "summary_zh": "Elon Musk 發文表示 Grok 1.7T 正在進行強化式學習，下週將以 Grok 4.8 發布，稱其為相對 4.7 的重大改進，但尚未成為領先模型。他同時預告約 3–4 週後的 Grok 4.9（1.8T 循環架構），以及聖誕夜開始訓練的 3.6T 循環模型。",
+      "analysis_en": "This is the clearest near-term timeline from xAI leadership in weeks. Soft rollouts to Bot users first have been the pattern; independent benchmarks after release will clarify whether the claimed gains materialize.",
+      "analysis_zh": "這是數週來 xAI 領導層最清楚的近期時程。先前模式多是先對 Bot 使用者軟發布；發布後的獨立基準將釐清宣稱的進步是否成真。",
+      "quote": "Grok 1.7T is in RL and releases next week as Grok 4.8. Major improvement over Grok 4.7, but not yet a leading model.",
+      "quote_zh": "Grok 1.7T 正在 RL，下週以 Grok 4.8 發布。相對 Grok 4.7 有重大改進，但尚未成為領先模型。",
+      "importance": 4,
+      "first_seen": "2026-12-18T09:57:00Z",
+      "updated_at": "2026-12-18T22:35:02.276294+00:00",
+      "links": [
+        {
+          "label": "Elon Musk on X",
+          "url": "https://x.com/elonmusk/status/2133743338071212488"
+        }
+      ]
+    },
+    {
       "id": "mistral-5-nano-flash-open-weights-2026-12-17",
       "story_id": "mistral-5-nano-flash-open-weights-2026-12-17",
       "category": "frontier_other",
-      "source_type": "product",
+      "source_type": "official_blog",
       "title_en": "Mistral releases open-weight Mistral 5 Nano and Flash MoE models",
-      "title_zh": "Mistral 釋出開源權重 Mistral 5 Nano 與 Flash MoE 模型",
-      "summary_en": "Mistral launched public previews of Mistral 5 Nano (95B total / ~6.7B active) and Flash (422B / ~24B active), jointly pretrained with NVIDIA. Both offer 1M-token context, strong efficiency claims (Nano runs on a single H100), and are available via API and open weights under a modified license.",
-      "summary_zh": "Mistral 公開預覽 Mistral 5 Nano（總 95B／活躍約 6.7B）與 Flash（422B／約 24B），與 NVIDIA 聯合預訓練。兩者支援 1M token 上下文，強調高效（Nano 可單卡 H100 運行），並透過 API 與開源權重提供，採修改版授權。",
-      "analysis_en": "These push open-weight efficiency further, with Nano particularly accessible for on-prem or cost-sensitive use. The revenue-gated license and early independent scores will determine how widely they displace closed alternatives.",
-      "analysis_zh": "這些進一步推進開源權重效率，Nano 特別適合本地或成本敏感使用。營收門檻授權與早期獨立分數將決定它們能多廣泛取代封閉模型。",
+      "title_zh": "Mistral 發布開放權重 Mistral 5 Nano 與 Flash MoE 模型",
+      "summary_en": "Mistral launched public previews of Mistral 5 Nano (95B total / ~6.7B active) and Flash (422B / ~24B active), jointly pretrained with NVIDIA. Both offer 1M-token context, strong efficiency claims (Nano runs on a single H100), and are available under a revenue-gated open-weight license.",
+      "summary_zh": "Mistral 推出 Mistral 5 Nano（總參數 95B／活躍約 6.7B）與 Flash（422B／約 24B）的公開預覽，與 NVIDIA 共同預訓練。兩者皆有 1M token 上下文、強調效率（Nano 可在單張 H100 運行），並採有營收門檻的開放權重授權。",
+      "analysis_en": "These push open-weight efficiency further, with Nano particularly accessible for on-prem or cost-sensitive use. The revenue-gated license and early independent scores will determine enterprise uptake versus Chinese open models.",
+      "analysis_zh": "這些進一步推進開放權重效率，Nano 對本地或成本敏感使用特別友善。營收門檻授權與早期獨立分數將決定相對中國開放模型的企業採用程度。",
       "quote": "Mistral 5 Nano and Mistral 5 Flash are available in Public Preview on the Mistral API and as open-weight releases.",
       "quote_zh": "Mistral 5 Nano 與 Mistral 5 Flash 已在 Mistral API 公開預覽，並作為開源權重釋出。",
       "importance": 4,
       "first_seen": "2026-12-17T16:00:00Z",
-      "updated_at": "2026-12-18T16:35:01.970802+00:00",
+      "updated_at": "2026-12-18T22:35:02.276294+00:00",
       "links": [
+        {
+          "label": "Mistral / TechCrunch coverage",
+          "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+        },
         {
           "label": "Mistral Docs",
           "url": "https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview"
@@ -87,42 +180,23 @@
       "source_type": "official_blog",
       "title_en": "Google announces Gemini Live 1 and full-duplex Gemini Live Duplex 1",
       "title_zh": "Google 宣布 Gemini Live 1 與全雙工 Gemini Live Duplex 1",
-      "summary_en": "Google DeepMind released Gemini Live 1 for global-scale production voice agents (70+ languages) and Gemini Live Duplex 1, its first full-duplex model that can see, listen, and speak simultaneously. Both are in Google AI Studio and the Live API, with Duplex ranking #1 on one speech-to-speech index.",
-      "summary_zh": "Google DeepMind 釋出 Gemini Live 1（支援全球規模語音代理、70+ 語言）與 Gemini Live Duplex 1，其首個可同時看、聽、說的全雙工模型。兩者已在 Google AI Studio 與 Live API 可用，Duplex 在一項語音對語音指數排名第一。",
-      "analysis_en": "Full-duplex visual dialogue is now available from multiple labs in the same week, intensifying competition in real-time multimodal agents. Independent verification of latency and error rates under real conditions will matter more than index rankings.",
-      "analysis_zh": "全雙工視覺對話本週由多家實驗室同時推出，加劇即時多模態代理競爭。實際條件下的延遲與錯誤率獨立驗證將比指數排名更重要。",
+      "summary_en": "Google DeepMind released Gemini Live 1 for global-scale production voice agents (70+ languages) and Gemini Live Duplex 1, its first full-duplex model that can see, listen, and speak simultaneously. Both are in Google AI Studio and the Live API.",
+      "summary_zh": "Google DeepMind 發布 Gemini Live 1，用於全球規模生產級語音代理（70+ 語言），以及 Gemini Live Duplex 1，其首個可同時看、聽、說的全雙工模型。兩者皆在 Google AI Studio 與 Live API 提供。",
+      "analysis_en": "Full-duplex visual dialogue is now available from multiple labs in the same week, intensifying competition in real-time multimodal agents. Independent verification of latency and edge-case reliability remains pending.",
+      "analysis_zh": "全雙工視覺對話同一週內已有多家實驗室提供，加劇即時多模態代理競爭。延遲與邊界情況可靠性的獨立驗證仍待觀察。",
       "quote": "Gemini Live Duplex 1 debuts as our full-duplex model that can see, listen, and talk at once.",
       "quote_zh": "Gemini Live Duplex 1 作為我們可同時看、聽、說的全雙工模型首次亮相。",
       "importance": 4,
       "first_seen": "2026-12-16T08:00:00Z",
-      "updated_at": "2026-12-18T16:35:01.970802+00:00",
+      "updated_at": "2026-12-18T22:35:02.276294+00:00",
       "links": [
+        {
+          "label": "Google AI on X",
+          "url": "https://x.com/GoogleAI/status/2134004771342168358"
+        },
         {
           "label": "Google Blog",
           "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
-        }
-      ]
-    },
-    {
-      "id": "xai-grok-4-8-rl-release-teaser-2026-12-18",
-      "story_id": "xai-grok-4-8-rl-release-teaser-2026-12-18",
-      "category": "xai",
-      "source_type": "official_x",
-      "title_en": "Elon Musk says Grok 4.8 (1.7T) in RL, releases next week",
-      "title_zh": "Elon Musk 表示 Grok 4.8（1.7T）正在 RL，下週發布",
-      "summary_en": "Elon Musk posted that Grok 1.7T is in reinforcement learning and will release next week as Grok 4.8, describing it as a major improvement over 4.7 but not yet a leading model. He also outlined Grok 4.9 (1.8T) in roughly 3–4 weeks and a larger looped run starting Christmas Eve.",
-      "summary_zh": "Elon Musk 發文表示 Grok 1.7T 正在強化學習，將於下週以 Grok 4.8 發布，稱其為相對 4.7 的重大改進，但尚未達領先模型。他同時預告約 3–4 週後的 Grok 4.9（1.8T），以及聖誕夜開始的更大循環訓練。",
-      "analysis_en": "This is the clearest near-term timeline from xAI leadership in weeks. Soft rollouts to Bot users first have been the pattern; independent benchmarks after release will clarify whether the C++ stack rewrite delivers the claimed gains.",
-      "analysis_zh": "這是 xAI 領導層數週來最清晰的近期時程。先向 Bot 用戶軟性推出是既有模式；發布後的獨立基準將釐清 C++ 堆疊重寫是否帶來宣稱的提升。",
-      "quote": "Grok 1.7T is in RL and releases next week as Grok 4.8. Major improvement over Grok 4.7, but not yet a leading model.",
-      "quote_zh": "Grok 1.7T 正在 RL，下週以 Grok 4.8 發布。相對 Grok 4.7 是重大改進，但尚未是領先模型。",
-      "importance": 4,
-      "first_seen": "2026-12-18T09:57:00Z",
-      "updated_at": "2026-12-18T16:35:01.970802+00:00",
-      "links": [
-        {
-          "label": "Elon Musk on X",
-          "url": "https://x.com/elonmusk/status/2133743338071212488"
         }
       ]
     },
@@ -133,16 +207,20 @@
       "source_type": "official_blog",
       "title_en": "Meta opens Muse Realtime Voice to developers on its Model API",
       "title_zh": "Meta 在 Model API 向開發者開放 Muse Realtime Voice",
-      "summary_en": "Meta made Muse Realtime Voice, the speech-to-speech model powering Muse, available on the Meta Model API. It supports delegation to reasoning models or user agents, over 200 voices, 11 languages, and is priced at $0.02 per minute of session time.",
-      "summary_zh": "Meta 將驅動 Muse 的語音對語音模型 Muse Realtime Voice 開放於 Meta Model API。它支援委派至推理模型或用戶代理、超過 200 種語音、11 種語言，定價為每分鐘會話 0.02 美元。",
-      "analysis_en": "This lowers the barrier for third-party agents to add production-grade voice without building their own stack. Adoption will depend on how cleanly delegation works with existing tool ecosystems versus native full-duplex competitors.",
-      "analysis_zh": "這降低第三方代理加入生產級語音的門檻，無需自建堆疊。採用將取決於委派與現有工具生態的整合順暢度，相較於原生全雙工競爭者。",
+      "summary_en": "Meta made Muse Realtime Voice, the speech-to-speech model powering Muse, available on the Meta Model API. It supports delegation to reasoning models or user agents, over 200 voices, 11 languages, and is priced at $0.02 per minute of session.",
+      "summary_zh": "Meta 將驅動 Muse 的語音到語音模型 Muse Realtime Voice 開放到 Meta Model API。它支援委託給推理模型或使用者代理、超過 200 種語音、11 種語言，定價為每分鐘會話 $0.02。",
+      "analysis_en": "This lowers the barrier for third-party agents to add production-grade voice without building their own stack. Adoption will depend on how cleanly delegation works with existing tools.",
+      "analysis_zh": "這降低了第三方代理加入生產級語音的門檻，無需自建堆疊。採用程度將取決於委託機制與現有工具整合的順暢度。",
       "quote": "Today we're introducing Muse Realtime Voice, now available on Meta Model API. Connect your agent and give it a voice.",
       "quote_zh": "今天我們推出 Muse Realtime Voice，現已在 Meta Model API 可用。連接你的代理並賦予它聲音。",
       "importance": 3,
       "first_seen": "2026-12-17T08:00:00Z",
-      "updated_at": "2026-12-18T16:35:01.970802+00:00",
+      "updated_at": "2026-12-18T22:35:02.276294+00:00",
       "links": [
+        {
+          "label": "Meta coverage",
+          "url": "https://siliconangle.com/2026/12/17/meta-launches-muse-realtime-voice-speech-model/"
+        },
         {
           "label": "Meta AI Blog",
           "url": "https://dev.meta.ai/resources/blog/introducing-muse-realtime-voice"
@@ -158,20 +236,47 @@
         "category": "openai",
         "source_type": "official_blog",
         "title_en": "OpenAI launches GPT-Live-1.2 with native full-duplex video",
-        "title_zh": "OpenAI 推出支援原生全雙工影片的 GPT-Live-1.2",
-        "summary_en": "OpenAI announced GPT-Live-1.2, its smartest voice model yet, which can listen, speak, and see simultaneously. It is now the default for paid ChatGPT users with live video and screen sharing on iOS/Android, and is available in the API with new voices and improved reasoning.",
-        "summary_zh": "OpenAI 宣布 GPT-Live-1.2，其迄今最聰明的語音模型，可同時聆聽、說話與觀看。它已成為付費 ChatGPT 用戶的預設模型，在 iOS/Android 支援即時影片與螢幕分享，並在 API 中可用，附帶新語音與更佳推理能力。",
-        "analysis_en": "This closes a practical gap between voice agents and visual context, enabling step-by-step guidance and translation without separate tools. Reliability of real-time visual understanding in noisy or fast-moving scenes remains the main uncertainty.",
-        "analysis_zh": "這縮小語音代理與視覺情境間的實用差距，讓逐步指導與翻譯無需額外工具。即時視覺理解在嘈雜或快速移動場景中的可靠性仍是主要不確定性。",
-        "quote": "With GPT-Live-1.2, ChatGPT can listen, speak, and see all at once with the same natural back-and-forth you’re used to with earlier GPT-Live models.",
-        "quote_zh": "有了 GPT-Live-1.2，ChatGPT 可以同時聆聽、說話與觀看，並維持你熟悉的自然來回對話。",
+        "title_zh": "OpenAI 推出原生全雙工視訊的 GPT-Live-1.2",
+        "summary_en": "OpenAI announced GPT-Live-1.2, its smartest voice model yet, which can listen, speak, and see simultaneously. It is now the default for paid ChatGPT users with live video and screen sharing on iOS/Android, powers voice in Codex and Dots, and is available in the API (with a lighter Quip variant for free/Go users). It adds 15 new voices and improved instruction-following; OpenAI’s tests showed it matching or beating competitors on most video and voice benchmarks.",
+        "summary_zh": "OpenAI 宣布 GPT-Live-1.2，其迄今最聰明的語音模型，可同時聽、說、看。它現已成為付費 ChatGPT 使用者的預設語音模型，支援 iOS/Android 即時視訊與螢幕分享，並用於 Codex 與 Dots，同時開放 API（免費/Go 使用者使用較輕量的 Quip 變體）。新增 15 種語音與更好的指令遵循；OpenAI 測試顯示它在多數視訊與語音基準上持平或超越競爭對手。",
+        "analysis_en": "This closes a practical gap between voice agents and visual context, enabling step-by-step guidance and translation without separate tools. Reliability of real-time visual understanding (missing quick movements or misreading small text) remains the key limit to watch.",
+        "analysis_zh": "這填補了語音代理與視覺情境之間的實用缺口，無需額外工具即可提供逐步引導與翻譯。即時視覺理解的可靠性（錯過快速動作或誤讀小字）仍是關鍵限制。",
+        "quote": "With GPT‑Live‑1.2, ChatGPT can listen, speak, and see all at once with the same natural back-and-forth you’re used to with earlier GPT‑Live models.",
+        "quote_zh": "借助 GPT‑Live‑1.2，ChatGPT 可以同時聽、說、看，延續你在早期 GPT‑Live 模型上熟悉的自然一來一往對話。",
         "importance": 5,
         "first_seen": "2026-12-18T08:00:00Z",
-        "updated_at": "2026-12-18T16:35:01.970802+00:00",
+        "updated_at": "2026-12-18T22:35:02.276294+00:00",
         "links": [
           {
             "label": "OpenAI Blog",
             "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+          },
+          {
+            "label": "OpenAI on X",
+            "url": "https://x.com/OpenAI/status/2133960979360985268"
+          }
+        ]
+      },
+      {
+        "id": "openai-codex-human-oversight-study-2026-12-18",
+        "story_id": "openai-codex-human-oversight-study-2026-12-18",
+        "category": "openai",
+        "source_type": "official_blog",
+        "title_en": "OpenAI study: researchers often cannot track Codex research-design decisions",
+        "title_zh": "OpenAI 研究：研究者常無法掌握 Codex 的實驗設計決策",
+        "summary_en": "OpenAI published “Staying in the loop,” measuring human oversight of agent-mediated research. Excluding bulk jobs, Codex made 16× more research-design decisions from April to November (vs 8× traffic growth). In a survey of 94 researchers on 540 questions, they correctly identified what their agent did only 51% of the time on decisions they rated most important (vs 33% random); Codex disclosed just under half of decisions overall.",
+        "summary_zh": "OpenAI 發布「Staying in the loop」，衡量代理中介研究中的人類監督。排除大量自動工作後，Codex 從 4 月到 11 月做出的研究設計決策增加 16 倍（流量僅增 8 倍）。94 位研究者回答 540 題的調查中，對他們評為最重要的決策，正確辨識代理做了什麼的比例僅 51%（隨機為 33%）；Codex 整體僅揭露不到一半的決策。",
+        "analysis_en": "This is rare quantitative evidence from inside a frontier lab that agent autonomy is outpacing human understanding of consequential choices. It strengthens the case for better disclosure and verification mechanisms as research agents scale.",
+        "analysis_zh": "這是前沿實驗室內部罕見的量化證據，顯示代理自主性正在超越人類對關鍵選擇的理解。隨著研究代理規模擴大，更強化了改善揭露與驗證機制的必要性。",
+        "quote": "For decisions personally rated most important to get right, researchers correctly selected what their agent had done 51 percent of the time (a random baseline would yield 33 percent correct).",
+        "quote_zh": "對於研究者個人評為最重要必須正確的決策，他們正確選出代理做了什麼的比例為 51%（隨機基準為 33%）。",
+        "importance": 4,
+        "first_seen": "2026-12-18T08:00:00Z",
+        "updated_at": "2026-12-18T22:35:02.276294+00:00",
+        "links": [
+          {
+            "label": "OpenAI Blog",
+            "url": "https://openai.com/index/human-oversight-of-ai-research/"
           }
         ]
       }
@@ -183,17 +288,21 @@
         "category": "anthropic",
         "source_type": "official_blog",
         "title_en": "Anthropic releases Claude Conjectures biology catalog and $100M grants",
-        "title_zh": "Anthropic 釋出 Claude 猜想生物學目錄並提供 1 億美元補助",
-        "summary_en": "Anthropic published an open catalog of several hundred biology conjectures generated by Claude agents analyzing public genomic data, with preliminary lab support for four. It is offering up to $100 million in grants (plus Claude credits) for academic and nonprofit scientists to test them.",
-        "summary_zh": "Anthropic 公開由 Claude 代理分析公開基因組數據產生的數百個生物學猜想目錄，其中四個已有初步實驗室支持。它提供最高 1 億美元補助（另加 Claude 額度），供學術與非營利科學家驗證。",
-        "analysis_en": "This is one of the first large-scale public demonstrations of agent teams proposing novel scientific claims at volume. Most remain unconfirmed; the grant program will be the real test of whether AI-generated leads accelerate experimental biology.",
-        "analysis_zh": "這是代理團隊大規模公開提出新穎科學主張的首批示範之一。大多數仍未確認；補助計畫將是 AI 生成線索是否真正加速實驗生物學的真正考驗。",
+        "title_zh": "Anthropic 發布 Claude Conjectures 生物學目錄與 1 億美元補助",
+        "summary_en": "Anthropic published an open catalog of several hundred biology conjectures generated by Claude agents analyzing public genomic data, with preliminary lab support for four. It is offering up to $100 million in grants (plus Claude credits) for external scientists to investigate the claims.",
+        "summary_zh": "Anthropic 發布開放目錄，收錄 Claude 代理分析公開基因組數據產生的數百個生物學猜想，其中四個已有初步實驗室支持。公司提供最高 1 億美元補助（加上 Claude 額度）供外部科學家驗證這些主張。",
+        "analysis_en": "This is one of the first large-scale public demonstrations of agent teams proposing novel scientific claims at volume. Most remain unconfirmed; the grant program will be the real test of whether the ideas hold up.",
+        "analysis_zh": "這是代理團隊大規模公開提出新科學主張的早期示範之一。多數仍未確認；補助計畫將是檢驗這些想法是否成立的真正試金石。",
         "quote": "Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.",
         "quote_zh": "今天，我們在開放目錄中分享最有潛力的想法，並提供最高 1 億美元補助，讓科學家得以追蹤驗證。",
         "importance": 5,
         "first_seen": "2026-12-17T08:00:00Z",
-        "updated_at": "2026-12-18T16:35:01.970802+00:00",
+        "updated_at": "2026-12-18T22:35:02.276294+00:00",
         "links": [
+          {
+            "label": "Anthropic News",
+            "url": "https://www.anthropic.com/news"
+          },
           {
             "label": "Anthropic",
             "url": "https://www.anthropic.com/conjectures"
@@ -203,22 +312,53 @@
     ],
     "google": [
       {
+        "id": "google-gemini-helium-high-volume-2026-12-18",
+        "story_id": "google-gemini-helium-high-volume-2026-12-18",
+        "category": "google",
+        "source_type": "official_blog",
+        "title_en": "Google launches Gemini Helium for high-volume efficient agentic work",
+        "title_zh": "Google 推出高效率高通量代理工作用的 Gemini Helium",
+        "summary_en": "Google DeepMind released Gemini Helium, a model optimized for high-volume workloads, parallel subagents, and complex everyday tasks. At default thinking it matches Gemini Hydrogen’s top intelligence score while using over 40% fewer output tokens; internal tests show 20–30% lower coding costs and up to 2× faster coding turns. It scores 55 on Artificial Analysis Intelligence Index v5.1 at xhigh, is priced at $1.50/$7.50 per million tokens with 1M context, and is rolling out as the default for the Gemini agent.",
+        "summary_zh": "Google DeepMind 發布 Gemini Helium，專為高通量工作負載、平行子代理與複雜日常任務優化。預設思考等級下匹配 Gemini Hydrogen 最高智能分數，同時減少超過 40% 輸出 token；內部測試顯示編碼成本降低 20–30%、編碼回合最多快 2 倍。xhigh 思考下在 Artificial Analysis Intelligence Index v5.1 得 55 分，定價每百萬 token $1.50/$7.50、1M 上下文，並成為 Gemini 代理預設模型。",
+        "analysis_en": "Helium prioritizes cost and latency for production-scale agent loops over raw frontier size, which could shift more everyday and subagent workloads away from larger models. Independent verification of the efficiency and quality claims will determine real adoption.",
+        "analysis_zh": "Helium 優先考量生產級代理迴圈的成本與延遲，而非純前沿規模，可能把更多日常與子代理工作從大型模型移出。效率與品質宣稱的獨立驗證將決定實際採用程度。",
+        "quote": "Today, we’re introducing Gemini Helium — bringing best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks.",
+        "quote_zh": "今天，我們推出 Gemini Helium——為高通量工作負載、平行子代理與複雜日常任務帶來同級最佳智能、速度與效率。",
+        "importance": 5,
+        "first_seen": "2026-12-18T16:33:00Z",
+        "updated_at": "2026-12-18T22:35:02.276294+00:00",
+        "links": [
+          {
+            "label": "Google Blog",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+          },
+          {
+            "label": "Google DeepMind on X",
+            "url": "https://x.com/GoogleDeepMind/status/2133963958016999919"
+          }
+        ]
+      },
+      {
         "id": "google-gemini-live-1-duplex-1-2026-12-16",
         "story_id": "google-gemini-live-1-duplex-1-2026-12-16",
         "category": "google",
         "source_type": "official_blog",
         "title_en": "Google announces Gemini Live 1 and full-duplex Gemini Live Duplex 1",
         "title_zh": "Google 宣布 Gemini Live 1 與全雙工 Gemini Live Duplex 1",
-        "summary_en": "Google DeepMind released Gemini Live 1 for global-scale production voice agents (70+ languages) and Gemini Live Duplex 1, its first full-duplex model that can see, listen, and speak simultaneously. Both are in Google AI Studio and the Live API, with Duplex ranking #1 on one speech-to-speech index.",
-        "summary_zh": "Google DeepMind 釋出 Gemini Live 1（支援全球規模語音代理、70+ 語言）與 Gemini Live Duplex 1，其首個可同時看、聽、說的全雙工模型。兩者已在 Google AI Studio 與 Live API 可用，Duplex 在一項語音對語音指數排名第一。",
-        "analysis_en": "Full-duplex visual dialogue is now available from multiple labs in the same week, intensifying competition in real-time multimodal agents. Independent verification of latency and error rates under real conditions will matter more than index rankings.",
-        "analysis_zh": "全雙工視覺對話本週由多家實驗室同時推出，加劇即時多模態代理競爭。實際條件下的延遲與錯誤率獨立驗證將比指數排名更重要。",
+        "summary_en": "Google DeepMind released Gemini Live 1 for global-scale production voice agents (70+ languages) and Gemini Live Duplex 1, its first full-duplex model that can see, listen, and speak simultaneously. Both are in Google AI Studio and the Live API.",
+        "summary_zh": "Google DeepMind 發布 Gemini Live 1，用於全球規模生產級語音代理（70+ 語言），以及 Gemini Live Duplex 1，其首個可同時看、聽、說的全雙工模型。兩者皆在 Google AI Studio 與 Live API 提供。",
+        "analysis_en": "Full-duplex visual dialogue is now available from multiple labs in the same week, intensifying competition in real-time multimodal agents. Independent verification of latency and edge-case reliability remains pending.",
+        "analysis_zh": "全雙工視覺對話同一週內已有多家實驗室提供，加劇即時多模態代理競爭。延遲與邊界情況可靠性的獨立驗證仍待觀察。",
         "quote": "Gemini Live Duplex 1 debuts as our full-duplex model that can see, listen, and talk at once.",
         "quote_zh": "Gemini Live Duplex 1 作為我們可同時看、聽、說的全雙工模型首次亮相。",
         "importance": 4,
         "first_seen": "2026-12-16T08:00:00Z",
-        "updated_at": "2026-12-18T16:35:01.970802+00:00",
+        "updated_at": "2026-12-18T22:35:02.276294+00:00",
         "links": [
+          {
+            "label": "Google AI on X",
+            "url": "https://x.com/GoogleAI/status/2134004771342168358"
+          },
           {
             "label": "Google Blog",
             "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
@@ -234,16 +374,20 @@
         "source_type": "official_blog",
         "title_en": "Meta opens Muse Realtime Voice to developers on its Model API",
         "title_zh": "Meta 在 Model API 向開發者開放 Muse Realtime Voice",
-        "summary_en": "Meta made Muse Realtime Voice, the speech-to-speech model powering Muse, available on the Meta Model API. It supports delegation to reasoning models or user agents, over 200 voices, 11 languages, and is priced at $0.02 per minute of session time.",
-        "summary_zh": "Meta 將驅動 Muse 的語音對語音模型 Muse Realtime Voice 開放於 Meta Model API。它支援委派至推理模型或用戶代理、超過 200 種語音、11 種語言，定價為每分鐘會話 0.02 美元。",
-        "analysis_en": "This lowers the barrier for third-party agents to add production-grade voice without building their own stack. Adoption will depend on how cleanly delegation works with existing tool ecosystems versus native full-duplex competitors.",
-        "analysis_zh": "這降低第三方代理加入生產級語音的門檻，無需自建堆疊。採用將取決於委派與現有工具生態的整合順暢度，相較於原生全雙工競爭者。",
+        "summary_en": "Meta made Muse Realtime Voice, the speech-to-speech model powering Muse, available on the Meta Model API. It supports delegation to reasoning models or user agents, over 200 voices, 11 languages, and is priced at $0.02 per minute of session.",
+        "summary_zh": "Meta 將驅動 Muse 的語音到語音模型 Muse Realtime Voice 開放到 Meta Model API。它支援委託給推理模型或使用者代理、超過 200 種語音、11 種語言，定價為每分鐘會話 $0.02。",
+        "analysis_en": "This lowers the barrier for third-party agents to add production-grade voice without building their own stack. Adoption will depend on how cleanly delegation works with existing tools.",
+        "analysis_zh": "這降低了第三方代理加入生產級語音的門檻，無需自建堆疊。採用程度將取決於委託機制與現有工具整合的順暢度。",
         "quote": "Today we're introducing Muse Realtime Voice, now available on Meta Model API. Connect your agent and give it a voice.",
         "quote_zh": "今天我們推出 Muse Realtime Voice，現已在 Meta Model API 可用。連接你的代理並賦予它聲音。",
         "importance": 3,
         "first_seen": "2026-12-17T08:00:00Z",
-        "updated_at": "2026-12-18T16:35:01.970802+00:00",
+        "updated_at": "2026-12-18T22:35:02.276294+00:00",
         "links": [
+          {
+            "label": "Meta coverage",
+            "url": "https://siliconangle.com/2026/12/17/meta-launches-muse-realtime-voice-speech-model/"
+          },
           {
             "label": "Meta AI Blog",
             "url": "https://dev.meta.ai/resources/blog/introducing-muse-realtime-voice"
@@ -258,16 +402,16 @@
         "category": "xai",
         "source_type": "official_x",
         "title_en": "Elon Musk says Grok 4.8 (1.7T) in RL, releases next week",
-        "title_zh": "Elon Musk 表示 Grok 4.8（1.7T）正在 RL，下週發布",
-        "summary_en": "Elon Musk posted that Grok 1.7T is in reinforcement learning and will release next week as Grok 4.8, describing it as a major improvement over 4.7 but not yet a leading model. He also outlined Grok 4.9 (1.8T) in roughly 3–4 weeks and a larger looped run starting Christmas Eve.",
-        "summary_zh": "Elon Musk 發文表示 Grok 1.7T 正在強化學習，將於下週以 Grok 4.8 發布，稱其為相對 4.7 的重大改進，但尚未達領先模型。他同時預告約 3–4 週後的 Grok 4.9（1.8T），以及聖誕夜開始的更大循環訓練。",
-        "analysis_en": "This is the clearest near-term timeline from xAI leadership in weeks. Soft rollouts to Bot users first have been the pattern; independent benchmarks after release will clarify whether the C++ stack rewrite delivers the claimed gains.",
-        "analysis_zh": "這是 xAI 領導層數週來最清晰的近期時程。先向 Bot 用戶軟性推出是既有模式；發布後的獨立基準將釐清 C++ 堆疊重寫是否帶來宣稱的提升。",
+        "title_zh": "Elon Musk 稱 Grok 4.8（1.7T）正在 RL，下週發布",
+        "summary_en": "Elon Musk posted that Grok 1.7T is in reinforcement learning and will release next week as Grok 4.8, describing it as a major improvement over 4.7 but not yet a leading model. He also outlined Grok 4.9 (1.8T looped) in roughly 3–4 weeks and a 3.6T looped model starting training on Christmas Eve.",
+        "summary_zh": "Elon Musk 發文表示 Grok 1.7T 正在進行強化式學習，下週將以 Grok 4.8 發布，稱其為相對 4.7 的重大改進，但尚未成為領先模型。他同時預告約 3–4 週後的 Grok 4.9（1.8T 循環架構），以及聖誕夜開始訓練的 3.6T 循環模型。",
+        "analysis_en": "This is the clearest near-term timeline from xAI leadership in weeks. Soft rollouts to Bot users first have been the pattern; independent benchmarks after release will clarify whether the claimed gains materialize.",
+        "analysis_zh": "這是數週來 xAI 領導層最清楚的近期時程。先前模式多是先對 Bot 使用者軟發布；發布後的獨立基準將釐清宣稱的進步是否成真。",
         "quote": "Grok 1.7T is in RL and releases next week as Grok 4.8. Major improvement over Grok 4.7, but not yet a leading model.",
-        "quote_zh": "Grok 1.7T 正在 RL，下週以 Grok 4.8 發布。相對 Grok 4.7 是重大改進，但尚未是領先模型。",
+        "quote_zh": "Grok 1.7T 正在 RL，下週以 Grok 4.8 發布。相對 Grok 4.7 有重大改進，但尚未成為領先模型。",
         "importance": 4,
         "first_seen": "2026-12-18T09:57:00Z",
-        "updated_at": "2026-12-18T16:35:01.970802+00:00",
+        "updated_at": "2026-12-18T22:35:02.276294+00:00",
         "links": [
           {
             "label": "Elon Musk on X",
@@ -281,19 +425,23 @@
         "id": "mistral-5-nano-flash-open-weights-2026-12-17",
         "story_id": "mistral-5-nano-flash-open-weights-2026-12-17",
         "category": "frontier_other",
-        "source_type": "product",
+        "source_type": "official_blog",
         "title_en": "Mistral releases open-weight Mistral 5 Nano and Flash MoE models",
-        "title_zh": "Mistral 釋出開源權重 Mistral 5 Nano 與 Flash MoE 模型",
-        "summary_en": "Mistral launched public previews of Mistral 5 Nano (95B total / ~6.7B active) and Flash (422B / ~24B active), jointly pretrained with NVIDIA. Both offer 1M-token context, strong efficiency claims (Nano runs on a single H100), and are available via API and open weights under a modified license.",
-        "summary_zh": "Mistral 公開預覽 Mistral 5 Nano（總 95B／活躍約 6.7B）與 Flash（422B／約 24B），與 NVIDIA 聯合預訓練。兩者支援 1M token 上下文，強調高效（Nano 可單卡 H100 運行），並透過 API 與開源權重提供，採修改版授權。",
-        "analysis_en": "These push open-weight efficiency further, with Nano particularly accessible for on-prem or cost-sensitive use. The revenue-gated license and early independent scores will determine how widely they displace closed alternatives.",
-        "analysis_zh": "這些進一步推進開源權重效率，Nano 特別適合本地或成本敏感使用。營收門檻授權與早期獨立分數將決定它們能多廣泛取代封閉模型。",
+        "title_zh": "Mistral 發布開放權重 Mistral 5 Nano 與 Flash MoE 模型",
+        "summary_en": "Mistral launched public previews of Mistral 5 Nano (95B total / ~6.7B active) and Flash (422B / ~24B active), jointly pretrained with NVIDIA. Both offer 1M-token context, strong efficiency claims (Nano runs on a single H100), and are available under a revenue-gated open-weight license.",
+        "summary_zh": "Mistral 推出 Mistral 5 Nano（總參數 95B／活躍約 6.7B）與 Flash（422B／約 24B）的公開預覽，與 NVIDIA 共同預訓練。兩者皆有 1M token 上下文、強調效率（Nano 可在單張 H100 運行），並採有營收門檻的開放權重授權。",
+        "analysis_en": "These push open-weight efficiency further, with Nano particularly accessible for on-prem or cost-sensitive use. The revenue-gated license and early independent scores will determine enterprise uptake versus Chinese open models.",
+        "analysis_zh": "這些進一步推進開放權重效率，Nano 對本地或成本敏感使用特別友善。營收門檻授權與早期獨立分數將決定相對中國開放模型的企業採用程度。",
         "quote": "Mistral 5 Nano and Mistral 5 Flash are available in Public Preview on the Mistral API and as open-weight releases.",
         "quote_zh": "Mistral 5 Nano 與 Mistral 5 Flash 已在 Mistral API 公開預覽，並作為開源權重釋出。",
         "importance": 4,
         "first_seen": "2026-12-17T16:00:00Z",
-        "updated_at": "2026-12-18T16:35:01.970802+00:00",
+        "updated_at": "2026-12-18T22:35:02.276294+00:00",
         "links": [
+          {
+            "label": "Mistral / TechCrunch coverage",
+            "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+          },
           {
             "label": "Mistral Docs",
             "url": "https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview"
@@ -302,7 +450,7 @@
       }
     ]
   },
-  "brief_en": "OpenAI launched GPT-Live-1.2 with full-duplex video; Anthropic opened a biology conjectures catalog with $100M grants; Mistral released efficient open-weight Nano/Flash models; Google and Meta advanced real-time voice; Elon teased Grok 4.8 next week.",
-  "brief_zh": "OpenAI 推出支援全雙工影片的 GPT-Live-1.2；Anthropic 公開生物學猜想目錄並提供 1 億美元補助；Mistral 釋出高效開源 Nano/Flash；Google 與 Meta 強化即時語音；Elon 預告 Grok 4.8 下週發布。",
-  "updated_at": "2026-12-18T16:35:01.970802+00:00"
+  "brief_en": "OpenAI shipped GPT-Live-1.2 with native full-duplex video as the default for paid ChatGPT users and the API, while publishing data showing researchers often cannot track Codex’s research-design decisions. Google launched Gemini Helium for high-volume, efficient agentic work. xAI’s Musk teed up Grok 4.8 next week; Anthropic’s biology catalog and Mistral’s open MoEs remain active.",
+  "brief_zh": "OpenAI 推出 GPT-Live-1.2 全雙工視訊語音模型，成為付費 ChatGPT 預設並開放 API，同時公布研究顯示研究者常無法掌握 Codex 的實驗設計決策。Google 發布高效率 Gemini Helium。xAI Musk 預告下週 Grok 4.8；Anthropic 生物學目錄與 Mistral 開放權重 MoE 仍持續。",
+  "updated_at": "2026-12-18T22:35:02.276294+00:00"
 }
