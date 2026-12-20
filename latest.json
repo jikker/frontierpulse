@@ -1,126 +1,40 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "runs": [
     {
-      "generated_at": "2026-12-19T22:35:02.544449+00:00",
+      "generated_at": "2026-12-20T16:35:02.986946+00:00",
       "backend": "grok-web",
       "model": "grok.com (browser)",
-      "item_count": 5,
+      "item_count": 7,
       "updated_count": 0,
-      "kept_count": 0
-    },
-    {
-      "generated_at": "2026-12-20T04:35:00.036329+00:00",
-      "backend": "grok-web",
-      "model": "grok.com (browser)",
-      "item_count": 9,
-      "updated_count": 5,
-      "kept_count": 0
-    },
-    {
-      "generated_at": "2026-12-20T10:35:01.930249+00:00",
-      "backend": "grok-web",
-      "model": "grok.com (browser)",
-      "item_count": 9,
-      "updated_count": 9,
       "kept_count": 0
     }
   ],
   "items_flat": [
     {
-      "id": "openai-bsd-rank-conjecture-proof-claim-2026-12-20",
-      "story_id": "openai-bsd-rank-conjecture-proof-claim-2026-12-20",
+      "id": "openai-bsd-rank-conjecture-claim-2026-12-20",
+      "story_id": "openai-bsd-rank-conjecture-claim-2026-12-20",
       "category": "openai",
       "source_type": "mixed",
-      "title_en": "OpenAI releases model-generated claim of Birch–Swinnerton-Dyer rank equality with supporting papers",
-      "title_zh": "OpenAI 發布模型生成的 Birch–Swinnerton-Dyer 秩等式主張及配套論文",
-      "summary_en": "OpenAI added four manuscripts dated December 19 to its public math repository, including an 896-page paper claiming to prove that for every elliptic curve over the rationals the algebraic rank equals the analytic rank. Sam Altman shared the AlphaXiv link on December 20.",
-      "summary_zh": "OpenAI 於其公開數學倉庫新增四篇日期為 12 月 19 日的手稿，其中一篇 896 頁論文聲稱證明每個有理數域上的橢圓曲線代數秩等於解析秩。Sam Altman 於 12 月 20 日分享 AlphaXiv 連結。",
-      "analysis_en": "If independently verified, this would resolve the rank part of a Millennium Prize problem via AI-generated reasoning, but the leading coefficient remains undetermined in general and external review of the Lean formalization is still pending.",
-      "analysis_zh": "若經獨立驗證，這將透過 AI 生成推理解決千禧年大獎問題的秩部分，但領先係數一般仍未確定，且 Lean 形式化的外部審查仍待完成。",
-      "quote": "We prove that for every elliptic curve E/Q the rank of E(Q) equals the order of vanishing of L(E,s) at 1.",
-      "quote_zh": "我們證明對於每個有理數域上的橢圓曲線 E/Q，E(Q) 的秩等於 L(E,s) 在 1 處的零點階。",
+      "title_en": "OpenAI Claims Proof of Birch and Swinnerton-Dyer Rank Conjecture",
+      "title_zh": "OpenAI 宣稱證明 Birch 與 Swinnerton-Dyer 秩猜想",
+      "summary_en": "OpenAI released an 896-page manuscript and companions totaling ~2,570 pages, plus Lean formalizations, claiming that for every elliptic curve over the rationals the algebraic rank equals the order of vanishing of its L-function at s=1—the Millennium Prize rank statement. Independent checks, including by MIT’s Andrew Sutherland, confirmed the Lean proof builds without extra axioms; the full leading-coefficient formula remains open.",
+      "summary_zh": "OpenAI 發布約 2,570 頁手稿（主文 896 頁）及 Lean 形式化證明，宣稱所有有理數域上橢圓曲線的代數秩等於其 L 函數在 s=1 的零點階數，即千禧年獎秩陳述。MIT 的 Andrew Sutherland 等獨立檢查確認 Lean 證明可在標準公理下通過；完整領先係數公式仍未解決。",
+      "analysis_en": "This is the most consequential math claim from a frontier lab this year, but verification of the 2,500+ page argument is still early; Lean success rules out trivial errors yet does not replace human mathematical review or Clay Institute recognition.",
+      "analysis_zh": "這是本年前沿實驗室最重大的數學宣稱，但超過 2,500 頁論證的驗證仍在初期；Lean 成功排除瑣碎錯誤，卻無法取代人類數學審查或 Clay 研究院認可。",
+      "quote": "We prove that for every elliptic curve E/ℚ the rank of E(ℚ) equals the order of vanishing of L(E,s) at 1.",
+      "quote_zh": "我們證明，對於所有有理數域上的橢圓曲線 E，其代數秩等於 L(E,s) 在 1 的零點階數。",
       "importance": 5,
-      "first_seen": "2026-12-20T01:23:00Z",
-      "updated_at": "2026-12-20T10:35:01.930249+00:00",
+      "first_seen": "2026-12-20T16:35:00Z",
+      "updated_at": "2026-12-20T16:35:02.986946+00:00",
       "links": [
         {
-          "label": "OpenAI Math GitHub preprint",
-          "url": "https://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/README.md"
+          "label": "OpenAI Math Repository (GitHub)",
+          "url": "https://github.com/openai/math"
         },
         {
-          "label": "Sam Altman on X",
-          "url": "https://x.com/sama/status/2134459705598894566"
-        },
-        {
-          "label": "AlphaXiv paper",
-          "url": "https://www.alphaxiv.org/pdf/2612.birch-and-swinnerton-dyer-rank-conjecture"
-        },
-        {
-          "label": "OpenAI math history.md",
-          "url": "https://github.com/openai/math/blob/main/history.md"
-        }
-      ]
-    },
-    {
-      "id": "openai-gpt-live-1-2-full-duplex-video-2026-12-18",
-      "story_id": "openai-gpt-live-1-2-full-duplex-video-2026-12-18",
-      "category": "openai",
-      "source_type": "official_blog",
-      "title_en": "OpenAI introduces GPT-Live-1.2 with native full-duplex video",
-      "title_zh": "OpenAI 推出具原生全雙工視訊的 GPT-Live-1.2",
-      "summary_en": "OpenAI announced GPT-Live-1.2 as its smartest and most natural-sounding voice model yet, with native full-duplex video so ChatGPT can listen, speak, and see simultaneously. It is now the default voice for Plus, Pro, Business, and Enterprise.",
-      "summary_zh": "OpenAI 宣布 GPT-Live-1.2 為目前最聰明且最自然的語音模型，具備原生全雙工視訊，讓 ChatGPT 能同時聽、說與看。它現已成為 Plus、Pro、Business 與 Enterprise 的預設語音。",
-      "analysis_en": "This extends full-duplex from audio to continuous video, enabling real-time visual guidance and agentic use cases, though video support remains mobile-focused for now and real-world reliability is still being tested.",
-      "analysis_zh": "這將全雙工從音訊延伸至連續視訊，開啟即時視覺引導與代理用例，但目前視訊支援仍以行動裝置為主，真實世界可靠性仍在測試中。",
-      "quote": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "quote_zh": "GPT-Live-1.2 將全雙工視訊帶入 ChatGPT 與 OpenAI API。它能在即時聆聽並回應你的同時看見你分享的內容。",
-      "importance": 5,
-      "first_seen": "2026-12-18T08:00:00Z",
-      "updated_at": "2026-12-20T10:35:01.930249+00:00",
-      "links": [
-        {
-          "label": "OpenAI Research",
-          "url": "https://openai.com/research/index/release/"
-        },
-        {
-          "label": "OpenAI News",
-          "url": "https://openai.com/news/"
-        },
-        {
-          "label": "OpenAI announcement",
-          "url": "https://openai.com/index/introducing-gpt-live-1-2/"
-        },
-        {
-          "label": "Indian Express coverage",
-          "url": "https://indianexpress.com/article/technology/artificial-intelligence/openai-rolls-out-gpt-live-1-2-with-improved-voice-and-video-capabilities-11012711/"
-        }
-      ]
-    },
-    {
-      "id": "anthropic-expanding-safeguards-ai-research-2026-12-18",
-      "story_id": "anthropic-expanding-safeguards-ai-research-2026-12-18",
-      "category": "anthropic",
-      "source_type": "official_blog",
-      "title_en": "Anthropic expands safeguards, blocks LLM pretraining research on next Opus",
-      "title_zh": "Anthropic 擴大安全防護，下一代 Opus 封鎖 LLM 預訓練研究",
-      "summary_en": "Anthropic’s Responsible Scaling Officer Sam McCandlish announced that starting with the next Claude Opus, the model will refuse requests involving LLM pretraining data, tokenizers, architectures, optimizers, and scaling at all sizes, with visible blocks and automatic fallback.",
-      "summary_zh": "Anthropic 負責任擴展官 Sam McCandlish 宣布，從下一代 Claude Opus 起，模型將拒絕涉及 LLM 預訓練資料、分詞器、架構、優化器與各種規模擴展的請求，並提供可見封鎖與自動回退。",
-      "analysis_en": "This is a concrete product-level restriction on accelerating AI research itself, targeting compute multipliers that spread easily once published, though internal research models remain unrestricted and the practical scope of blocks is still unclear.",
-      "analysis_zh": "這是對加速 AI 研究本身的具體產品層限制，針對一旦發表即易擴散的算力乘數，但內部研究模型仍不受限，封鎖的實際範圍仍不明確。",
-      "quote": "Starting with our next Opus model, we’ll block research on LLM pretraining. These blocks will be visible, and blocked work will fall back to an earlier Claude model automatically in our apps.",
-      "quote_zh": "從我們的下一代 Opus 模型起，我們將封鎖 LLM 預訓練研究。這些封鎖將可見，且被封鎖的工作將在我們的應用程式中自動回退到較早的 Claude 模型。",
-      "importance": 5,
-      "first_seen": "2026-12-18T00:00:00Z",
-      "updated_at": "2026-12-20T10:35:01.930249+00:00",
-      "links": [
-        {
-          "label": "Anthropic News",
-          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/anthropic-expands-claude-safeguards-block-pretraining-research-2026-12-19/"
+          "label": "Scientific American",
+          "url": "https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/"
         }
       ]
     },
@@ -129,184 +43,140 @@
       "story_id": "google-gemini-helium-launch-2026-12-18",
       "category": "google",
       "source_type": "official_blog",
-      "title_en": "Google launches Gemini Helium for high-volume, efficient workloads",
-      "title_zh": "Google 推出適用高量高效工作負載的 Gemini Helium",
-      "summary_en": "Google DeepMind introduced Gemini Helium, delivering best-in-class intelligence with speed and efficiency for high-volume workflows, parallel subagents, and everyday tasks. It matches or beats Gemini Hydrogen’s intelligence while using over 40% fewer output tokens in some cases.",
-      "summary_zh": "Google DeepMind 推出 Gemini Helium，為高量工作流程、平行子代理與日常任務提供最佳級別的智慧、速度與效率。它在部分情況下以超過 40% 更少的輸出 token 達到或超越 Gemini Hydrogen 的智慧水準。",
-      "analysis_en": "Helium prioritizes cost-efficient, disciplined execution for production-scale agentic work rather than raw frontier scale, positioning Google for high-volume enterprise and consumer deployments.",
-      "analysis_zh": "Helium 優先追求成本效率與紀律性執行，服務生產規模的代理工作而非純粹前沿規模，使 Google 更適合高量企業與消費者部署。",
-      "quote": "Gemini Helium delivers best-in-class intelligence with speed and efficiency for high-volume workflows, parallel subagents, and everyday tasks.",
-      "quote_zh": "Gemini Helium 為高量工作流程、平行子代理與日常任務提供最佳級別的智慧、速度與效率。",
+      "title_en": "Google Introduces Gemini Helium as Faster, Cheaper Hydrogen Replacement",
+      "title_zh": "Google 推出 Gemini Helium，作為更快更便宜的 Hydrogen 替代",
+      "summary_en": "Google launched Gemini Helium, which matches or exceeds Hydrogen’s intelligence while using over 40% fewer output tokens at the same $1.50/$7.50 pricing and 1M-token context. It is rolling out across the Gemini API, AI Studio, Antigravity, Gemini app, and Search AI Mode, optimized for high-volume coding, subagents, and everyday tasks.",
+      "summary_zh": "Google 推出 Gemini Helium，在相同 $1.50/$7.50 定價與 100 萬 token 上下文下，達到或超越 Hydrogen 的智能，同時輸出 token 減少超過 40%。已在 Gemini API、AI Studio、Antigravity、Gemini App 與 Search AI Mode 上線，針對高量編碼、子代理與日常任務優化。",
+      "analysis_en": "Helium continues Google’s rapid naming and efficiency cycle; the token reduction is the practical win for agent workloads, though independent benchmarks will determine whether it truly displaces Hydrogen for most users.",
+      "analysis_zh": "Helium 延續 Google 快速命名與效率迭代；token 減少是代理工作負載的實際優勢，但獨立基準測試將決定它是否真正取代大多數用戶的 Hydrogen。",
+      "quote": "Today, we’re introducing Gemini Helium — bringing best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks.",
+      "quote_zh": "今天，我們推出 Gemini Helium——為高量工作負載、平行子代理與複雜日常任務帶來一流智能、速度與效率。",
       "importance": 4,
-      "first_seen": "2026-12-18T08:00:00Z",
-      "updated_at": "2026-12-20T10:35:01.930249+00:00",
+      "first_seen": "2026-12-20T16:35:00Z",
+      "updated_at": "2026-12-20T16:35:02.986946+00:00",
       "links": [
-        {
-          "label": "Google DeepMind Blog",
-          "url": "https://deepmind.google/blog/"
-        },
-        {
-          "label": "Google DeepMind / Blog",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-helium/"
-        },
-        {
-          "label": "The Hindu",
-          "url": "https://www.thehindu.com/sci-tech/technology/google-launches-gemini-helium-touting-best-in-class-intelligence-for-high-volume-workflows/article71834193.ece"
-        },
         {
           "label": "Google Blog",
           "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
-        },
-        {
-          "label": "DeepMind Model Card",
-          "url": "https://deepmind.google/models/model-cards/gemini-helium/"
         }
       ]
     },
     {
-      "id": "meta-muse-glimmer-1-5-local-open-weights-2026-12-18",
-      "story_id": "meta-muse-glimmer-1-5-local-open-weights-2026-12-18",
+      "id": "meta-muse-glimmer-1-5-open-weights-2026-12-18",
+      "story_id": "meta-muse-glimmer-1-5-open-weights-2026-12-18",
       "category": "meta",
       "source_type": "official_blog",
-      "title_en": "Meta releases Muse Glimmer 1.5, 30B open-weights model for local agentic coding",
-      "title_zh": "Meta 發布 Muse Glimmer 1.5，30B 開源權重模型供本地代理編碼",
-      "summary_en": "Meta Superintelligence Labs launched Muse Glimmer 1.5, a 30B dense multimodal model under Apache 2.0 that delivers best-in-class agentic and coding performance for its size, runnable locally on a single consumer GPU or supported Mac. It improves on prior versions with video input and expanded context.",
-      "summary_zh": "Meta Superintelligence Labs 推出 Muse Glimmer 1.5，一款 Apache 2.0 授權的 30B 密集多模態模型，在其規模下提供最佳級別的代理與編碼效能，可在單張消費級 GPU 或支援的 Mac 上本地運行。它在前版基礎上新增視訊輸入與擴展上下文。",
-      "analysis_en": "By making strong agentic coding accessible offline on consumer hardware, Glimmer 1.5 lowers the barrier for local AI agents and reduces reliance on cloud APIs, though real-world performance on complex tasks remains to be broadly validated.",
-      "analysis_zh": "透過讓強大的代理編碼在消費級硬體上離線可用，Glimmer 1.5 降低本地 AI 代理的門檻並減少對雲端 API 的依賴，但複雜任務的真實世界表現仍待廣泛驗證。",
-      "quote": "Today we’re releasing Muse Glimmer 1.5, our 30B open-weights model that delivers best-in-class agentic and coding performance. You can run it locally on a supported Mac or PC with a single consumer GPU.",
-      "quote_zh": "今天我們發布 Muse Glimmer 1.5，我們的 30B 開源權重模型，提供最佳級別的代理與編碼效能。你可在支援的 Mac 或單張消費級 GPU 的 PC 上本地運行。",
+      "title_en": "Meta Releases Muse Glimmer 1.5, 30B Open-Weights Multimodal Model",
+      "title_zh": "Meta 發布 Muse Glimmer 1.5，30B 開源權重多模態模型",
+      "summary_en": "Meta open-sourced Muse Glimmer 1.5 under Apache 2.0: a dense 30B multimodal model with 1M-token context, video input, and strong agentic/coding scores for its size. Quantized INT4/NVFP4 checkpoints run on a single consumer GPU or 32 GB Mac, with muse-inference tooling released alongside.",
+      "summary_zh": "Meta 以 Apache 2.0 開源 Muse Glimmer 1.5：密集 30B 多模態模型，支援 100 萬 token 上下文與影片輸入，其規模下代理與編碼表現強勁。INT4/NVFP4 量化版可在單一消費級 GPU 或 32 GB Mac 上運行，並同步釋出 muse-inference 工具。",
+      "analysis_en": "Glimmer 1.5 is Meta’s strongest local open model yet and lowers the barrier for on-device agents; performance claims need independent confirmation beyond Meta’s tables.",
+      "analysis_zh": "Glimmer 1.5 是 Meta 迄今最強本地開源模型，降低設備端代理門檻；效能宣稱仍需獨立驗證，而非僅依賴 Meta 表格。",
+      "quote": "Muse Glimmer 1.5 is our strongest local open model yet: a 30B model with best-in-class agentic and coding performance for its size.",
+      "quote_zh": "Muse Glimmer 1.5 是我們迄今最強的本地開源模型：30B 模型，在其規模下具備一流的代理與編碼效能。",
       "importance": 4,
-      "first_seen": "2026-12-18T08:00:00Z",
-      "updated_at": "2026-12-20T10:35:01.930249+00:00",
+      "first_seen": "2026-12-20T16:35:00Z",
+      "updated_at": "2026-12-20T16:35:02.986946+00:00",
       "links": [
         {
-          "label": "AI at Meta on X",
-          "url": "https://x.com/AIatMeta"
-        },
-        {
-          "label": "Meta Research",
-          "url": "https://research.meta.ai/"
-        },
-        {
-          "label": "Meta AI announcement",
-          "url": "https://ai.meta.com/blog/muse-glimmer-1-5/"
-        },
-        {
-          "label": "Meta AI Research Blog",
-          "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
-        },
-        {
-          "label": "AIatMeta on X",
-          "url": "https://x.com/AIatMeta/status/2134035004175028414"
+          "label": "Meta AI Models",
+          "url": "https://dev.meta.ai/models/muse-glimmer"
         }
       ]
     },
     {
-      "id": "meta-muse-interests-connector-ads-2026-12-19",
-      "story_id": "meta-muse-interests-connector-ads-2026-12-19",
-      "category": "meta",
-      "source_type": "product",
-      "title_en": "Meta launches Muse Interests connector to share conversation summaries for ads",
-      "title_zh": "Meta 推出 Muse Interests 連接器，分享對話摘要用於廣告",
-      "summary_en": "Meta introduced Interests, an optional connector that lets Muse compile a summary of a user’s interests and shopping preferences from conversations and share only that summary with other Meta apps including Facebook and Instagram.",
-      "summary_zh": "Meta 推出 Interests，一個可選連接器，讓 Muse 從對話中彙整使用者興趣與購物偏好摘要，並僅將該摘要分享給其他 Meta 應用程式，包括 Facebook 與 Instagram。",
-      "analysis_en": "This creates a direct path from agent conversations into Meta’s advertising systems while keeping raw chats private, raising questions about default opt-in, user control in practice, and data minimization.",
-      "analysis_zh": "這創造了從代理對話到 Meta 廣告系統的直接路徑，同時保持原始聊天私密，但對預設選擇加入、實際使用者控制與資料最小化提出疑問。",
-      "quote": "We are introducing Interests, an optional new connector that enables Muse to share your interests with Meta’s other apps, including Instagram and Facebook.",
-      "quote_zh": "我們推出Interests，一項可選的新連接器，讓Muse能將你的興趣分享至Meta的其他應用，包括Instagram與Facebook。",
-      "importance": 3,
-      "first_seen": "2026-12-19T00:00:00Z",
-      "updated_at": "2026-12-20T10:35:01.930249+00:00",
+      "id": "anthropic-expanding-safeguards-ai-research-2026-12-18",
+      "story_id": "anthropic-expanding-safeguards-ai-research-2026-12-18",
+      "category": "anthropic",
+      "source_type": "official_blog",
+      "title_en": "Anthropic Expands Safeguards, Will Block LLM Pretraining Research on Next Opus",
+      "title_zh": "Anthropic 擴大防護，下一代 Opus 將封鎖 LLM 預訓練研究",
+      "summary_en": "Anthropic announced that starting with its next Opus model it will block research on LLM pretraining (data, tokenizers, architectures, optimizers, scaling). It has also applied training changes to slow public models’ improvement on AI R&D, aiming to keep them from substantially exceeding Claude Opus 5.5 in this area while preserving other coding and ML work.",
+      "summary_zh": "Anthropic 宣布從下一代 Opus 起將封鎖 LLM 預訓練研究（資料、分詞器、架構、優化器、規模化）。同時透過訓練調整減緩公開模型在 AI 研發上的進步，目標是不讓其在此領域大幅超越 Claude Opus 5.5，同時保留其他編碼與機器學習工作。",
+      "analysis_en": "This is a concrete pacing measure against compute multipliers; the trade-off is real friction for legitimate researchers and the risk that blocks prove incomplete or drive work elsewhere.",
+      "analysis_zh": "這是針對計算乘數的具體節奏控制措施；代價是對合法研究者的實際摩擦，以及封鎖可能不完整或將工作推向其他地方的風險。",
+      "quote": "Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs).",
+      "quote_zh": "從我們的下一代 Opus 模型開始，我們將封鎖預訓練研究，即建構大型語言模型的第一階段。",
+      "importance": 4,
+      "first_seen": "2026-12-20T16:35:00Z",
+      "updated_at": "2026-12-20T16:35:02.986946+00:00",
       "links": [
         {
-          "label": "Meta News",
-          "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/"
+          "label": "Anthropic News",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+        }
+      ]
+    },
+    {
+      "id": "openai-human-oversight-codex-agents-2026-12-18",
+      "story_id": "openai-human-oversight-codex-agents-2026-12-18",
+      "category": "openai",
+      "source_type": "official_blog",
+      "title_en": "OpenAI Study Shows Researchers Often Cannot Identify Codex Agent Decisions",
+      "title_zh": "OpenAI 研究顯示研究員常無法辨識 Codex 代理決策",
+      "summary_en": "OpenAI reported that Codex made 16× more research design decisions from April to November (vs 8× traffic growth). In a survey of 94 researchers, they correctly identified what their agent had done only 51% of the time on decisions they rated most important, and the agent disclosed under half of its decisions in final answers.",
+      "summary_zh": "OpenAI 報告 Codex 從 4 月到 11 月的研究設計決策增加 16 倍（流量僅增 8 倍）。在 94 位研究員調查中，對他們認為最重要的決策，正確辨識代理所做之事僅 51%；代理在最終回答中揭露的決策不到一半。",
+      "analysis_en": "The numbers quantify a growing oversight gap inside a leading lab; low objection rates may simply reflect undetected changes rather than good decisions.",
+      "analysis_zh": "這些數字量化了領先實驗室內部不斷擴大的監督落差；低反對率可能只是未偵測到的變更，而非良好決策。",
+      "quote": "Excluding bulk workflows, the number of research design decisions Codex made increased 16× from April to November.",
+      "quote_zh": "排除大量工作流程後，Codex 所做的研究設計決策從 4 月到 11 月增加了 16 倍。",
+      "importance": 4,
+      "first_seen": "2026-12-20T16:35:00Z",
+      "updated_at": "2026-12-20T16:35:02.986946+00:00",
+      "links": [
+        {
+          "label": "OpenAI Research",
+          "url": "https://openai.com/index/human-oversight-of-ai-research/"
+        }
+      ]
+    },
+    {
+      "id": "openai-gpt-live-1-2-full-duplex-video-2026-12-18",
+      "story_id": "openai-gpt-live-1-2-full-duplex-video-2026-12-18",
+      "category": "openai",
+      "source_type": "official_blog",
+      "title_en": "OpenAI Launches GPT-Live-1.2 with Full-Duplex Video and Screen Sharing",
+      "title_zh": "OpenAI 推出具備全雙工影片與螢幕分享的 GPT-Live-1.2",
+      "summary_en": "OpenAI released GPT-Live-1.2, its first voice model with native full-duplex video so it can listen, speak, and process live camera or screen share simultaneously. It is now the default voice for paid ChatGPT tiers (with 15 new voices) and available in the API at $0.05–$0.07 per minute.",
+      "summary_zh": "OpenAI 發布 GPT-Live-1.2，首款具備原生全雙工影片的語音模型，可同時聆聽、說話並處理即時鏡頭或螢幕分享。已成為付費 ChatGPT 層級的預設語音（新增 15 種聲音），並以每分鐘 $0.05–$0.07 在 API 提供。",
+      "analysis_en": "Live video closes a practical gap versus Gemini Live; real-world reliability on fast motion and small text remains the open variable for step-by-step guidance use cases.",
+      "analysis_zh": "即時影片填補與 Gemini Live 的實用差距；對快速動作與小文字的真實可靠性，仍是逐步指導使用場景的未解變數。",
+      "quote": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "quote_zh": "GPT-Live-1.2 為 ChatGPT 與 OpenAI API 帶來全雙工影片。它能在即時聆聽與回應你的同時看到你分享的內容。",
+      "importance": 4,
+      "first_seen": "2026-12-20T16:35:00Z",
+      "updated_at": "2026-12-20T16:35:02.986946+00:00",
+      "links": [
+        {
+          "label": "OpenAI News",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2-with-full-duplex-video/"
         },
+        {
+          "label": "OpenAI API Docs",
+          "url": "https://developers.openai.com/api/docs/models/gpt-live-1.2"
+        }
+      ]
+    },
+    {
+      "id": "meta-muse-interests-connector-ads-2026-12-18",
+      "story_id": "meta-muse-interests-connector-ads-2026-12-18",
+      "category": "meta",
+      "source_type": "official_blog",
+      "title_en": "Meta Introduces Muse Interests Connector to Share Chat Summaries with Facebook and Instagram",
+      "title_zh": "Meta 推出 Muse Interests 連接器，將聊天摘要分享至 Facebook 與 Instagram",
+      "summary_en": "Meta is rolling out an optional Interests connector that compiles summaries of user tastes and shopping preferences from Muse conversations and shares them with linked Facebook and Instagram profiles for content and ad personalization. It is on by default for new Muse users with other Meta accounts; ad use is delayed until no earlier than 31 March 2027.",
+      "summary_zh": "Meta 推出可選的 Interests 連接器，從 Muse 對話整理用戶口味與購物偏好摘要，並分享至連結的 Facebook 與 Instagram 檔案以個人化內容與廣告。對擁有其他 Meta 帳號的新 Muse 用戶預設開啟；廣告使用不早於 2027 年 3 月 31 日。",
+      "analysis_en": "This is the first explicit bridge from Muse chats into Meta’s ad systems; user control exists but default-on for new users and delayed ad rollout still raise privacy expectations questions.",
+      "analysis_zh": "這是 Muse 聊天首次明確連入 Meta 廣告系統；雖有用戶控制，但新用戶預設開啟與延遲廣告上線仍引發隱私預期問題。",
+      "quote": "We are introducing Interests, an optional new connector that enables Muse to share your interests with Meta’s other apps, including Instagram and Facebook.",
+      "quote_zh": "我們推出 Interests，一個可選的新連接器，讓 Muse 將你的興趣分享至 Meta 其他應用，包括 Instagram 與 Facebook。",
+      "importance": 3,
+      "first_seen": "2026-12-20T16:35:00Z",
+      "updated_at": "2026-12-20T16:35:02.986946+00:00",
+      "links": [
         {
           "label": "Muse Blog",
           "url": "https://muse.ai/blog/muse-interests-connector"
-        },
-        {
-          "label": "Axios",
-          "url": "https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy"
-        }
-      ]
-    },
-    {
-      "id": "openai-safety-reporting-reshuffle-2026-12-19",
-      "story_id": "openai-safety-reporting-reshuffle-2026-12-19",
-      "category": "openai",
-      "source_type": "news",
-      "title_en": "OpenAI reverses summer safety reorganization; safety lead reports to research chief",
-      "title_zh": "OpenAI 逆轉夏季安全重組；安全主管向研究負責人報告",
-      "summary_en": "The Wall Street Journal reported that OpenAI has assigned safety head Saachi Jain to report directly to chief research officer Mark Chen, reversing a summer decision that placed research and safety under Mia Glaese.",
-      "summary_zh": "華爾街日報報導，OpenAI 已安排安全主管 Saachi Jain 直接向首席研究官 Mark Chen 報告，逆轉了夏季將研究與安全置於 Mia Glaese 之下的決定。",
-      "analysis_en": "The move elevates safety reporting amid reported internal clashes over third-party access and firings, but without an official OpenAI statement the practical effect on model release processes remains unclear.",
-      "analysis_zh": "此舉在據報的內部關於第三方存取與解雇的衝突中提升安全報告層級，但缺乏 OpenAI 官方聲明，對模型發布流程的實際影響仍不明確。",
-      "quote": "",
-      "quote_zh": "",
-      "importance": 3,
-      "first_seen": "2026-12-19T05:00:00Z",
-      "updated_at": "2026-12-20T10:35:01.930249+00:00",
-      "links": [
-        {
-          "label": "Wall Street Journal (via secondary)",
-          "url": "https://ai123.com/companies/openai-news-today-2026"
-        },
-        {
-          "label": "WSJ",
-          "url": "https://www.wsj.com/tech/ai/openai-reverses-summer-safety-shake-up-after-researcher-clashes-0773f45a"
-        }
-      ]
-    },
-    {
-      "id": "xai-grok-bot-usage-limits-principle-2026-12-19",
-      "story_id": "xai-grok-bot-usage-limits-principle-2026-12-19",
-      "category": "xai",
-      "source_type": "official_x",
-      "title_en": "Elon Musk states Grok Bot usage principle: revenue break-even or data training",
-      "title_zh": "Elon Musk 說明 Grok Bot 使用原則：營收損益平衡或資料訓練",
-      "summary_en": "Elon Musk posted that for Grok Bot usage limits, xAI operates under the principle that either revenue must be at least break-even or the user must allow Grok to train on the data, calling the combination of losing money and inability to train unsustainable.",
-      "summary_zh": "Elon Musk 發文表示，針對 Grok Bot 使用限制，xAI 遵循原則：營收至少需損益平衡，或使用者必須允許 Grok 以資料進行訓練，並稱既虧損又無法訓練的組合顯然不可持續。",
-      "analysis_en": "This clarifies a commercial and data-feedback trade-off for agent usage, potentially affecting free or low-tier access, though specific limit changes or implementation details were not announced.",
-      "analysis_zh": "這釐清了代理使用的商業與資料回饋權衡，可能影響免費或低階存取，但未宣布具體限制變更或實施細節。",
-      "quote": "Regarding Grok Bot usage limits, we are operating under the principle that either revenue must be at least break even or the user must allow Grok to train on the data. Both losing money AND not being able to train to make Grok better is obviously unsustainable.",
-      "quote_zh": "關於 Grok Bot 使用限制，我們遵循的原則是：營收至少需損益平衡，或使用者必須允許 Grok 以資料進行訓練。既虧損又無法訓練以讓 Grok 變得更好，顯然不可持續。",
-      "importance": 3,
-      "first_seen": "2026-12-19T23:28:00Z",
-      "updated_at": "2026-12-20T10:35:01.930249+00:00",
-      "links": [
-        {
-          "label": "Elon Musk on X",
-          "url": "https://x.com/elonmusk/status/2134430783687499789"
-        }
-      ]
-    },
-    {
-      "id": "openai-skydive-holiday-access-plus-2026-12-19",
-      "story_id": "openai-skydive-holiday-access-plus-2026-12-19",
-      "category": "openai",
-      "source_type": "official_x",
-      "title_en": "Sam Altman notes Skydive holiday access for Plus users",
-      "title_zh": "Sam Altman 指出 Skydive 對 Plus 使用者的假日存取",
-      "summary_en": "Sam Altman posted that Skydive is available in the ChatGPT desktop app for Windows, and Plus and Business Standard users on Windows and Mac can try it for up to an hour a week free (usage included) until January 2 as a holiday treat.",
-      "summary_zh": "Sam Altman 發文表示 Skydive 已在 Windows 的 ChatGPT 桌面應用程式中可用，Windows 與 Mac 上的 Plus 與 Business Standard 使用者可在 1 月 2 日前每週免費試用最多一小時（用量包含）作為假日禮遇。",
-      "analysis_en": "This temporary access expansion for a computer-control feature aims to boost holiday engagement, but it remains limited and does not change underlying usage caps that some users continue to report as constrained.",
-      "analysis_zh": "這項電腦控制功能的臨時存取擴展旨在提升假日參與度，但仍有限制，且未改變部分使用者持續回報受限的底層用量上限。",
-      "quote": "Skydive for Windows. And some access for Plus users over the holidays!",
-      "quote_zh": "Windows 版 Skydive。以及假日期間給 Plus 使用者的一些存取！",
-      "importance": 2,
-      "first_seen": "2026-12-19T21:45:50Z",
-      "updated_at": "2026-12-20T10:35:01.930249+00:00",
-      "links": [
-        {
-          "label": "Sam Altman on X",
-          "url": "https://x.com/sama/status/2134404866571399541"
-        },
-        {
-          "label": "ChatGPT on X",
-          "url": "https://x.com/ChatGPT/status/2134029835479499198"
         }
       ]
     }
@@ -314,37 +184,52 @@
   "categories": {
     "openai": [
       {
-        "id": "openai-bsd-rank-conjecture-proof-claim-2026-12-20",
-        "story_id": "openai-bsd-rank-conjecture-proof-claim-2026-12-20",
+        "id": "openai-bsd-rank-conjecture-claim-2026-12-20",
+        "story_id": "openai-bsd-rank-conjecture-claim-2026-12-20",
         "category": "openai",
         "source_type": "mixed",
-        "title_en": "OpenAI releases model-generated claim of Birch–Swinnerton-Dyer rank equality with supporting papers",
-        "title_zh": "OpenAI 發布模型生成的 Birch–Swinnerton-Dyer 秩等式主張及配套論文",
-        "summary_en": "OpenAI added four manuscripts dated December 19 to its public math repository, including an 896-page paper claiming to prove that for every elliptic curve over the rationals the algebraic rank equals the analytic rank. Sam Altman shared the AlphaXiv link on December 20.",
-        "summary_zh": "OpenAI 於其公開數學倉庫新增四篇日期為 12 月 19 日的手稿，其中一篇 896 頁論文聲稱證明每個有理數域上的橢圓曲線代數秩等於解析秩。Sam Altman 於 12 月 20 日分享 AlphaXiv 連結。",
-        "analysis_en": "If independently verified, this would resolve the rank part of a Millennium Prize problem via AI-generated reasoning, but the leading coefficient remains undetermined in general and external review of the Lean formalization is still pending.",
-        "analysis_zh": "若經獨立驗證，這將透過 AI 生成推理解決千禧年大獎問題的秩部分，但領先係數一般仍未確定，且 Lean 形式化的外部審查仍待完成。",
-        "quote": "We prove that for every elliptic curve E/Q the rank of E(Q) equals the order of vanishing of L(E,s) at 1.",
-        "quote_zh": "我們證明對於每個有理數域上的橢圓曲線 E/Q，E(Q) 的秩等於 L(E,s) 在 1 處的零點階。",
+        "title_en": "OpenAI Claims Proof of Birch and Swinnerton-Dyer Rank Conjecture",
+        "title_zh": "OpenAI 宣稱證明 Birch 與 Swinnerton-Dyer 秩猜想",
+        "summary_en": "OpenAI released an 896-page manuscript and companions totaling ~2,570 pages, plus Lean formalizations, claiming that for every elliptic curve over the rationals the algebraic rank equals the order of vanishing of its L-function at s=1—the Millennium Prize rank statement. Independent checks, including by MIT’s Andrew Sutherland, confirmed the Lean proof builds without extra axioms; the full leading-coefficient formula remains open.",
+        "summary_zh": "OpenAI 發布約 2,570 頁手稿（主文 896 頁）及 Lean 形式化證明，宣稱所有有理數域上橢圓曲線的代數秩等於其 L 函數在 s=1 的零點階數，即千禧年獎秩陳述。MIT 的 Andrew Sutherland 等獨立檢查確認 Lean 證明可在標準公理下通過；完整領先係數公式仍未解決。",
+        "analysis_en": "This is the most consequential math claim from a frontier lab this year, but verification of the 2,500+ page argument is still early; Lean success rules out trivial errors yet does not replace human mathematical review or Clay Institute recognition.",
+        "analysis_zh": "這是本年前沿實驗室最重大的數學宣稱，但超過 2,500 頁論證的驗證仍在初期；Lean 成功排除瑣碎錯誤，卻無法取代人類數學審查或 Clay 研究院認可。",
+        "quote": "We prove that for every elliptic curve E/ℚ the rank of E(ℚ) equals the order of vanishing of L(E,s) at 1.",
+        "quote_zh": "我們證明，對於所有有理數域上的橢圓曲線 E，其代數秩等於 L(E,s) 在 1 的零點階數。",
         "importance": 5,
-        "first_seen": "2026-12-20T01:23:00Z",
-        "updated_at": "2026-12-20T10:35:01.930249+00:00",
+        "first_seen": "2026-12-20T16:35:00Z",
+        "updated_at": "2026-12-20T16:35:02.986946+00:00",
         "links": [
           {
-            "label": "OpenAI Math GitHub preprint",
-            "url": "https://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/README.md"
+            "label": "OpenAI Math Repository (GitHub)",
+            "url": "https://github.com/openai/math"
           },
           {
-            "label": "Sam Altman on X",
-            "url": "https://x.com/sama/status/2134459705598894566"
-          },
+            "label": "Scientific American",
+            "url": "https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/"
+          }
+        ]
+      },
+      {
+        "id": "openai-human-oversight-codex-agents-2026-12-18",
+        "story_id": "openai-human-oversight-codex-agents-2026-12-18",
+        "category": "openai",
+        "source_type": "official_blog",
+        "title_en": "OpenAI Study Shows Researchers Often Cannot Identify Codex Agent Decisions",
+        "title_zh": "OpenAI 研究顯示研究員常無法辨識 Codex 代理決策",
+        "summary_en": "OpenAI reported that Codex made 16× more research design decisions from April to November (vs 8× traffic growth). In a survey of 94 researchers, they correctly identified what their agent had done only 51% of the time on decisions they rated most important, and the agent disclosed under half of its decisions in final answers.",
+        "summary_zh": "OpenAI 報告 Codex 從 4 月到 11 月的研究設計決策增加 16 倍（流量僅增 8 倍）。在 94 位研究員調查中，對他們認為最重要的決策，正確辨識代理所做之事僅 51%；代理在最終回答中揭露的決策不到一半。",
+        "analysis_en": "The numbers quantify a growing oversight gap inside a leading lab; low objection rates may simply reflect undetected changes rather than good decisions.",
+        "analysis_zh": "這些數字量化了領先實驗室內部不斷擴大的監督落差；低反對率可能只是未偵測到的變更，而非良好決策。",
+        "quote": "Excluding bulk workflows, the number of research design decisions Codex made increased 16× from April to November.",
+        "quote_zh": "排除大量工作流程後，Codex 所做的研究設計決策從 4 月到 11 月增加了 16 倍。",
+        "importance": 4,
+        "first_seen": "2026-12-20T16:35:00Z",
+        "updated_at": "2026-12-20T16:35:02.986946+00:00",
+        "links": [
           {
-            "label": "AlphaXiv paper",
-            "url": "https://www.alphaxiv.org/pdf/2612.birch-and-swinnerton-dyer-rank-conjecture"
-          },
-          {
-            "label": "OpenAI math history.md",
-            "url": "https://github.com/openai/math/blob/main/history.md"
+            "label": "OpenAI Research",
+            "url": "https://openai.com/index/human-oversight-of-ai-research/"
           }
         ]
       },
@@ -353,87 +238,25 @@
         "story_id": "openai-gpt-live-1-2-full-duplex-video-2026-12-18",
         "category": "openai",
         "source_type": "official_blog",
-        "title_en": "OpenAI introduces GPT-Live-1.2 with native full-duplex video",
-        "title_zh": "OpenAI 推出具原生全雙工視訊的 GPT-Live-1.2",
-        "summary_en": "OpenAI announced GPT-Live-1.2 as its smartest and most natural-sounding voice model yet, with native full-duplex video so ChatGPT can listen, speak, and see simultaneously. It is now the default voice for Plus, Pro, Business, and Enterprise.",
-        "summary_zh": "OpenAI 宣布 GPT-Live-1.2 為目前最聰明且最自然的語音模型，具備原生全雙工視訊，讓 ChatGPT 能同時聽、說與看。它現已成為 Plus、Pro、Business 與 Enterprise 的預設語音。",
-        "analysis_en": "This extends full-duplex from audio to continuous video, enabling real-time visual guidance and agentic use cases, though video support remains mobile-focused for now and real-world reliability is still being tested.",
-        "analysis_zh": "這將全雙工從音訊延伸至連續視訊，開啟即時視覺引導與代理用例，但目前視訊支援仍以行動裝置為主，真實世界可靠性仍在測試中。",
+        "title_en": "OpenAI Launches GPT-Live-1.2 with Full-Duplex Video and Screen Sharing",
+        "title_zh": "OpenAI 推出具備全雙工影片與螢幕分享的 GPT-Live-1.2",
+        "summary_en": "OpenAI released GPT-Live-1.2, its first voice model with native full-duplex video so it can listen, speak, and process live camera or screen share simultaneously. It is now the default voice for paid ChatGPT tiers (with 15 new voices) and available in the API at $0.05–$0.07 per minute.",
+        "summary_zh": "OpenAI 發布 GPT-Live-1.2，首款具備原生全雙工影片的語音模型，可同時聆聽、說話並處理即時鏡頭或螢幕分享。已成為付費 ChatGPT 層級的預設語音（新增 15 種聲音），並以每分鐘 $0.05–$0.07 在 API 提供。",
+        "analysis_en": "Live video closes a practical gap versus Gemini Live; real-world reliability on fast motion and small text remains the open variable for step-by-step guidance use cases.",
+        "analysis_zh": "即時影片填補與 Gemini Live 的實用差距；對快速動作與小文字的真實可靠性，仍是逐步指導使用場景的未解變數。",
         "quote": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-        "quote_zh": "GPT-Live-1.2 將全雙工視訊帶入 ChatGPT 與 OpenAI API。它能在即時聆聽並回應你的同時看見你分享的內容。",
-        "importance": 5,
-        "first_seen": "2026-12-18T08:00:00Z",
-        "updated_at": "2026-12-20T10:35:01.930249+00:00",
+        "quote_zh": "GPT-Live-1.2 為 ChatGPT 與 OpenAI API 帶來全雙工影片。它能在即時聆聽與回應你的同時看到你分享的內容。",
+        "importance": 4,
+        "first_seen": "2026-12-20T16:35:00Z",
+        "updated_at": "2026-12-20T16:35:02.986946+00:00",
         "links": [
-          {
-            "label": "OpenAI Research",
-            "url": "https://openai.com/research/index/release/"
-          },
           {
             "label": "OpenAI News",
-            "url": "https://openai.com/news/"
+            "url": "https://openai.com/index/introducing-gpt-live-1-2-with-full-duplex-video/"
           },
           {
-            "label": "OpenAI announcement",
-            "url": "https://openai.com/index/introducing-gpt-live-1-2/"
-          },
-          {
-            "label": "Indian Express coverage",
-            "url": "https://indianexpress.com/article/technology/artificial-intelligence/openai-rolls-out-gpt-live-1-2-with-improved-voice-and-video-capabilities-11012711/"
-          }
-        ]
-      },
-      {
-        "id": "openai-safety-reporting-reshuffle-2026-12-19",
-        "story_id": "openai-safety-reporting-reshuffle-2026-12-19",
-        "category": "openai",
-        "source_type": "news",
-        "title_en": "OpenAI reverses summer safety reorganization; safety lead reports to research chief",
-        "title_zh": "OpenAI 逆轉夏季安全重組；安全主管向研究負責人報告",
-        "summary_en": "The Wall Street Journal reported that OpenAI has assigned safety head Saachi Jain to report directly to chief research officer Mark Chen, reversing a summer decision that placed research and safety under Mia Glaese.",
-        "summary_zh": "華爾街日報報導，OpenAI 已安排安全主管 Saachi Jain 直接向首席研究官 Mark Chen 報告，逆轉了夏季將研究與安全置於 Mia Glaese 之下的決定。",
-        "analysis_en": "The move elevates safety reporting amid reported internal clashes over third-party access and firings, but without an official OpenAI statement the practical effect on model release processes remains unclear.",
-        "analysis_zh": "此舉在據報的內部關於第三方存取與解雇的衝突中提升安全報告層級，但缺乏 OpenAI 官方聲明，對模型發布流程的實際影響仍不明確。",
-        "quote": "",
-        "quote_zh": "",
-        "importance": 3,
-        "first_seen": "2026-12-19T05:00:00Z",
-        "updated_at": "2026-12-20T10:35:01.930249+00:00",
-        "links": [
-          {
-            "label": "Wall Street Journal (via secondary)",
-            "url": "https://ai123.com/companies/openai-news-today-2026"
-          },
-          {
-            "label": "WSJ",
-            "url": "https://www.wsj.com/tech/ai/openai-reverses-summer-safety-shake-up-after-researcher-clashes-0773f45a"
-          }
-        ]
-      },
-      {
-        "id": "openai-skydive-holiday-access-plus-2026-12-19",
-        "story_id": "openai-skydive-holiday-access-plus-2026-12-19",
-        "category": "openai",
-        "source_type": "official_x",
-        "title_en": "Sam Altman notes Skydive holiday access for Plus users",
-        "title_zh": "Sam Altman 指出 Skydive 對 Plus 使用者的假日存取",
-        "summary_en": "Sam Altman posted that Skydive is available in the ChatGPT desktop app for Windows, and Plus and Business Standard users on Windows and Mac can try it for up to an hour a week free (usage included) until January 2 as a holiday treat.",
-        "summary_zh": "Sam Altman 發文表示 Skydive 已在 Windows 的 ChatGPT 桌面應用程式中可用，Windows 與 Mac 上的 Plus 與 Business Standard 使用者可在 1 月 2 日前每週免費試用最多一小時（用量包含）作為假日禮遇。",
-        "analysis_en": "This temporary access expansion for a computer-control feature aims to boost holiday engagement, but it remains limited and does not change underlying usage caps that some users continue to report as constrained.",
-        "analysis_zh": "這項電腦控制功能的臨時存取擴展旨在提升假日參與度，但仍有限制，且未改變部分使用者持續回報受限的底層用量上限。",
-        "quote": "Skydive for Windows. And some access for Plus users over the holidays!",
-        "quote_zh": "Windows 版 Skydive。以及假日期間給 Plus 使用者的一些存取！",
-        "importance": 2,
-        "first_seen": "2026-12-19T21:45:50Z",
-        "updated_at": "2026-12-20T10:35:01.930249+00:00",
-        "links": [
-          {
-            "label": "Sam Altman on X",
-            "url": "https://x.com/sama/status/2134404866571399541"
-          },
-          {
-            "label": "ChatGPT on X",
-            "url": "https://x.com/ChatGPT/status/2134029835479499198"
+            "label": "OpenAI API Docs",
+            "url": "https://developers.openai.com/api/docs/models/gpt-live-1.2"
           }
         ]
       }
@@ -444,25 +267,21 @@
         "story_id": "anthropic-expanding-safeguards-ai-research-2026-12-18",
         "category": "anthropic",
         "source_type": "official_blog",
-        "title_en": "Anthropic expands safeguards, blocks LLM pretraining research on next Opus",
-        "title_zh": "Anthropic 擴大安全防護，下一代 Opus 封鎖 LLM 預訓練研究",
-        "summary_en": "Anthropic’s Responsible Scaling Officer Sam McCandlish announced that starting with the next Claude Opus, the model will refuse requests involving LLM pretraining data, tokenizers, architectures, optimizers, and scaling at all sizes, with visible blocks and automatic fallback.",
-        "summary_zh": "Anthropic 負責任擴展官 Sam McCandlish 宣布，從下一代 Claude Opus 起，模型將拒絕涉及 LLM 預訓練資料、分詞器、架構、優化器與各種規模擴展的請求，並提供可見封鎖與自動回退。",
-        "analysis_en": "This is a concrete product-level restriction on accelerating AI research itself, targeting compute multipliers that spread easily once published, though internal research models remain unrestricted and the practical scope of blocks is still unclear.",
-        "analysis_zh": "這是對加速 AI 研究本身的具體產品層限制，針對一旦發表即易擴散的算力乘數，但內部研究模型仍不受限，封鎖的實際範圍仍不明確。",
-        "quote": "Starting with our next Opus model, we’ll block research on LLM pretraining. These blocks will be visible, and blocked work will fall back to an earlier Claude model automatically in our apps.",
-        "quote_zh": "從我們的下一代 Opus 模型起，我們將封鎖 LLM 預訓練研究。這些封鎖將可見，且被封鎖的工作將在我們的應用程式中自動回退到較早的 Claude 模型。",
-        "importance": 5,
-        "first_seen": "2026-12-18T00:00:00Z",
-        "updated_at": "2026-12-20T10:35:01.930249+00:00",
+        "title_en": "Anthropic Expands Safeguards, Will Block LLM Pretraining Research on Next Opus",
+        "title_zh": "Anthropic 擴大防護，下一代 Opus 將封鎖 LLM 預訓練研究",
+        "summary_en": "Anthropic announced that starting with its next Opus model it will block research on LLM pretraining (data, tokenizers, architectures, optimizers, scaling). It has also applied training changes to slow public models’ improvement on AI R&D, aiming to keep them from substantially exceeding Claude Opus 5.5 in this area while preserving other coding and ML work.",
+        "summary_zh": "Anthropic 宣布從下一代 Opus 起將封鎖 LLM 預訓練研究（資料、分詞器、架構、優化器、規模化）。同時透過訓練調整減緩公開模型在 AI 研發上的進步，目標是不讓其在此領域大幅超越 Claude Opus 5.5，同時保留其他編碼與機器學習工作。",
+        "analysis_en": "This is a concrete pacing measure against compute multipliers; the trade-off is real friction for legitimate researchers and the risk that blocks prove incomplete or drive work elsewhere.",
+        "analysis_zh": "這是針對計算乘數的具體節奏控制措施；代價是對合法研究者的實際摩擦，以及封鎖可能不完整或將工作推向其他地方的風險。",
+        "quote": "Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs).",
+        "quote_zh": "從我們的下一代 Opus 模型開始，我們將封鎖預訓練研究，即建構大型語言模型的第一階段。",
+        "importance": 4,
+        "first_seen": "2026-12-20T16:35:00Z",
+        "updated_at": "2026-12-20T16:35:02.986946+00:00",
         "links": [
           {
             "label": "Anthropic News",
             "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
-          },
-          {
-            "label": "Reuters",
-            "url": "https://www.reuters.com/business/anthropic-expands-claude-safeguards-block-pretraining-research-2026-12-19/"
           }
         ]
       }
@@ -473,141 +292,77 @@
         "story_id": "google-gemini-helium-launch-2026-12-18",
         "category": "google",
         "source_type": "official_blog",
-        "title_en": "Google launches Gemini Helium for high-volume, efficient workloads",
-        "title_zh": "Google 推出適用高量高效工作負載的 Gemini Helium",
-        "summary_en": "Google DeepMind introduced Gemini Helium, delivering best-in-class intelligence with speed and efficiency for high-volume workflows, parallel subagents, and everyday tasks. It matches or beats Gemini Hydrogen’s intelligence while using over 40% fewer output tokens in some cases.",
-        "summary_zh": "Google DeepMind 推出 Gemini Helium，為高量工作流程、平行子代理與日常任務提供最佳級別的智慧、速度與效率。它在部分情況下以超過 40% 更少的輸出 token 達到或超越 Gemini Hydrogen 的智慧水準。",
-        "analysis_en": "Helium prioritizes cost-efficient, disciplined execution for production-scale agentic work rather than raw frontier scale, positioning Google for high-volume enterprise and consumer deployments.",
-        "analysis_zh": "Helium 優先追求成本效率與紀律性執行，服務生產規模的代理工作而非純粹前沿規模，使 Google 更適合高量企業與消費者部署。",
-        "quote": "Gemini Helium delivers best-in-class intelligence with speed and efficiency for high-volume workflows, parallel subagents, and everyday tasks.",
-        "quote_zh": "Gemini Helium 為高量工作流程、平行子代理與日常任務提供最佳級別的智慧、速度與效率。",
+        "title_en": "Google Introduces Gemini Helium as Faster, Cheaper Hydrogen Replacement",
+        "title_zh": "Google 推出 Gemini Helium，作為更快更便宜的 Hydrogen 替代",
+        "summary_en": "Google launched Gemini Helium, which matches or exceeds Hydrogen’s intelligence while using over 40% fewer output tokens at the same $1.50/$7.50 pricing and 1M-token context. It is rolling out across the Gemini API, AI Studio, Antigravity, Gemini app, and Search AI Mode, optimized for high-volume coding, subagents, and everyday tasks.",
+        "summary_zh": "Google 推出 Gemini Helium，在相同 $1.50/$7.50 定價與 100 萬 token 上下文下，達到或超越 Hydrogen 的智能，同時輸出 token 減少超過 40%。已在 Gemini API、AI Studio、Antigravity、Gemini App 與 Search AI Mode 上線，針對高量編碼、子代理與日常任務優化。",
+        "analysis_en": "Helium continues Google’s rapid naming and efficiency cycle; the token reduction is the practical win for agent workloads, though independent benchmarks will determine whether it truly displaces Hydrogen for most users.",
+        "analysis_zh": "Helium 延續 Google 快速命名與效率迭代；token 減少是代理工作負載的實際優勢，但獨立基準測試將決定它是否真正取代大多數用戶的 Hydrogen。",
+        "quote": "Today, we’re introducing Gemini Helium — bringing best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks.",
+        "quote_zh": "今天，我們推出 Gemini Helium——為高量工作負載、平行子代理與複雜日常任務帶來一流智能、速度與效率。",
         "importance": 4,
-        "first_seen": "2026-12-18T08:00:00Z",
-        "updated_at": "2026-12-20T10:35:01.930249+00:00",
+        "first_seen": "2026-12-20T16:35:00Z",
+        "updated_at": "2026-12-20T16:35:02.986946+00:00",
         "links": [
-          {
-            "label": "Google DeepMind Blog",
-            "url": "https://deepmind.google/blog/"
-          },
-          {
-            "label": "Google DeepMind / Blog",
-            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-helium/"
-          },
-          {
-            "label": "The Hindu",
-            "url": "https://www.thehindu.com/sci-tech/technology/google-launches-gemini-helium-touting-best-in-class-intelligence-for-high-volume-workflows/article71834193.ece"
-          },
           {
             "label": "Google Blog",
             "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
-          },
-          {
-            "label": "DeepMind Model Card",
-            "url": "https://deepmind.google/models/model-cards/gemini-helium/"
           }
         ]
       }
     ],
     "meta": [
       {
-        "id": "meta-muse-glimmer-1-5-local-open-weights-2026-12-18",
-        "story_id": "meta-muse-glimmer-1-5-local-open-weights-2026-12-18",
+        "id": "meta-muse-glimmer-1-5-open-weights-2026-12-18",
+        "story_id": "meta-muse-glimmer-1-5-open-weights-2026-12-18",
         "category": "meta",
         "source_type": "official_blog",
-        "title_en": "Meta releases Muse Glimmer 1.5, 30B open-weights model for local agentic coding",
-        "title_zh": "Meta 發布 Muse Glimmer 1.5，30B 開源權重模型供本地代理編碼",
-        "summary_en": "Meta Superintelligence Labs launched Muse Glimmer 1.5, a 30B dense multimodal model under Apache 2.0 that delivers best-in-class agentic and coding performance for its size, runnable locally on a single consumer GPU or supported Mac. It improves on prior versions with video input and expanded context.",
-        "summary_zh": "Meta Superintelligence Labs 推出 Muse Glimmer 1.5，一款 Apache 2.0 授權的 30B 密集多模態模型，在其規模下提供最佳級別的代理與編碼效能，可在單張消費級 GPU 或支援的 Mac 上本地運行。它在前版基礎上新增視訊輸入與擴展上下文。",
-        "analysis_en": "By making strong agentic coding accessible offline on consumer hardware, Glimmer 1.5 lowers the barrier for local AI agents and reduces reliance on cloud APIs, though real-world performance on complex tasks remains to be broadly validated.",
-        "analysis_zh": "透過讓強大的代理編碼在消費級硬體上離線可用，Glimmer 1.5 降低本地 AI 代理的門檻並減少對雲端 API 的依賴，但複雜任務的真實世界表現仍待廣泛驗證。",
-        "quote": "Today we’re releasing Muse Glimmer 1.5, our 30B open-weights model that delivers best-in-class agentic and coding performance. You can run it locally on a supported Mac or PC with a single consumer GPU.",
-        "quote_zh": "今天我們發布 Muse Glimmer 1.5，我們的 30B 開源權重模型，提供最佳級別的代理與編碼效能。你可在支援的 Mac 或單張消費級 GPU 的 PC 上本地運行。",
+        "title_en": "Meta Releases Muse Glimmer 1.5, 30B Open-Weights Multimodal Model",
+        "title_zh": "Meta 發布 Muse Glimmer 1.5，30B 開源權重多模態模型",
+        "summary_en": "Meta open-sourced Muse Glimmer 1.5 under Apache 2.0: a dense 30B multimodal model with 1M-token context, video input, and strong agentic/coding scores for its size. Quantized INT4/NVFP4 checkpoints run on a single consumer GPU or 32 GB Mac, with muse-inference tooling released alongside.",
+        "summary_zh": "Meta 以 Apache 2.0 開源 Muse Glimmer 1.5：密集 30B 多模態模型，支援 100 萬 token 上下文與影片輸入，其規模下代理與編碼表現強勁。INT4/NVFP4 量化版可在單一消費級 GPU 或 32 GB Mac 上運行，並同步釋出 muse-inference 工具。",
+        "analysis_en": "Glimmer 1.5 is Meta’s strongest local open model yet and lowers the barrier for on-device agents; performance claims need independent confirmation beyond Meta’s tables.",
+        "analysis_zh": "Glimmer 1.5 是 Meta 迄今最強本地開源模型，降低設備端代理門檻；效能宣稱仍需獨立驗證，而非僅依賴 Meta 表格。",
+        "quote": "Muse Glimmer 1.5 is our strongest local open model yet: a 30B model with best-in-class agentic and coding performance for its size.",
+        "quote_zh": "Muse Glimmer 1.5 是我們迄今最強的本地開源模型：30B 模型，在其規模下具備一流的代理與編碼效能。",
         "importance": 4,
-        "first_seen": "2026-12-18T08:00:00Z",
-        "updated_at": "2026-12-20T10:35:01.930249+00:00",
+        "first_seen": "2026-12-20T16:35:00Z",
+        "updated_at": "2026-12-20T16:35:02.986946+00:00",
         "links": [
           {
-            "label": "AI at Meta on X",
-            "url": "https://x.com/AIatMeta"
-          },
-          {
-            "label": "Meta Research",
-            "url": "https://research.meta.ai/"
-          },
-          {
-            "label": "Meta AI announcement",
-            "url": "https://ai.meta.com/blog/muse-glimmer-1-5/"
-          },
-          {
-            "label": "Meta AI Research Blog",
-            "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
-          },
-          {
-            "label": "AIatMeta on X",
-            "url": "https://x.com/AIatMeta/status/2134035004175028414"
+            "label": "Meta AI Models",
+            "url": "https://dev.meta.ai/models/muse-glimmer"
           }
         ]
       },
       {
-        "id": "meta-muse-interests-connector-ads-2026-12-19",
-        "story_id": "meta-muse-interests-connector-ads-2026-12-19",
+        "id": "meta-muse-interests-connector-ads-2026-12-18",
+        "story_id": "meta-muse-interests-connector-ads-2026-12-18",
         "category": "meta",
-        "source_type": "product",
-        "title_en": "Meta launches Muse Interests connector to share conversation summaries for ads",
-        "title_zh": "Meta 推出 Muse Interests 連接器，分享對話摘要用於廣告",
-        "summary_en": "Meta introduced Interests, an optional connector that lets Muse compile a summary of a user’s interests and shopping preferences from conversations and share only that summary with other Meta apps including Facebook and Instagram.",
-        "summary_zh": "Meta 推出 Interests，一個可選連接器，讓 Muse 從對話中彙整使用者興趣與購物偏好摘要，並僅將該摘要分享給其他 Meta 應用程式，包括 Facebook 與 Instagram。",
-        "analysis_en": "This creates a direct path from agent conversations into Meta’s advertising systems while keeping raw chats private, raising questions about default opt-in, user control in practice, and data minimization.",
-        "analysis_zh": "這創造了從代理對話到 Meta 廣告系統的直接路徑，同時保持原始聊天私密，但對預設選擇加入、實際使用者控制與資料最小化提出疑問。",
+        "source_type": "official_blog",
+        "title_en": "Meta Introduces Muse Interests Connector to Share Chat Summaries with Facebook and Instagram",
+        "title_zh": "Meta 推出 Muse Interests 連接器，將聊天摘要分享至 Facebook 與 Instagram",
+        "summary_en": "Meta is rolling out an optional Interests connector that compiles summaries of user tastes and shopping preferences from Muse conversations and shares them with linked Facebook and Instagram profiles for content and ad personalization. It is on by default for new Muse users with other Meta accounts; ad use is delayed until no earlier than 31 March 2027.",
+        "summary_zh": "Meta 推出可選的 Interests 連接器，從 Muse 對話整理用戶口味與購物偏好摘要，並分享至連結的 Facebook 與 Instagram 檔案以個人化內容與廣告。對擁有其他 Meta 帳號的新 Muse 用戶預設開啟；廣告使用不早於 2027 年 3 月 31 日。",
+        "analysis_en": "This is the first explicit bridge from Muse chats into Meta’s ad systems; user control exists but default-on for new users and delayed ad rollout still raise privacy expectations questions.",
+        "analysis_zh": "這是 Muse 聊天首次明確連入 Meta 廣告系統；雖有用戶控制，但新用戶預設開啟與延遲廣告上線仍引發隱私預期問題。",
         "quote": "We are introducing Interests, an optional new connector that enables Muse to share your interests with Meta’s other apps, including Instagram and Facebook.",
-        "quote_zh": "我們推出Interests，一項可選的新連接器，讓Muse能將你的興趣分享至Meta的其他應用，包括Instagram與Facebook。",
+        "quote_zh": "我們推出 Interests，一個可選的新連接器，讓 Muse 將你的興趣分享至 Meta 其他應用，包括 Instagram 與 Facebook。",
         "importance": 3,
-        "first_seen": "2026-12-19T00:00:00Z",
-        "updated_at": "2026-12-20T10:35:01.930249+00:00",
+        "first_seen": "2026-12-20T16:35:00Z",
+        "updated_at": "2026-12-20T16:35:02.986946+00:00",
         "links": [
-          {
-            "label": "Meta News",
-            "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/"
-          },
           {
             "label": "Muse Blog",
             "url": "https://muse.ai/blog/muse-interests-connector"
-          },
-          {
-            "label": "Axios",
-            "url": "https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy"
           }
         ]
       }
     ],
-    "xai": [
-      {
-        "id": "xai-grok-bot-usage-limits-principle-2026-12-19",
-        "story_id": "xai-grok-bot-usage-limits-principle-2026-12-19",
-        "category": "xai",
-        "source_type": "official_x",
-        "title_en": "Elon Musk states Grok Bot usage principle: revenue break-even or data training",
-        "title_zh": "Elon Musk 說明 Grok Bot 使用原則：營收損益平衡或資料訓練",
-        "summary_en": "Elon Musk posted that for Grok Bot usage limits, xAI operates under the principle that either revenue must be at least break-even or the user must allow Grok to train on the data, calling the combination of losing money and inability to train unsustainable.",
-        "summary_zh": "Elon Musk 發文表示，針對 Grok Bot 使用限制，xAI 遵循原則：營收至少需損益平衡，或使用者必須允許 Grok 以資料進行訓練，並稱既虧損又無法訓練的組合顯然不可持續。",
-        "analysis_en": "This clarifies a commercial and data-feedback trade-off for agent usage, potentially affecting free or low-tier access, though specific limit changes or implementation details were not announced.",
-        "analysis_zh": "這釐清了代理使用的商業與資料回饋權衡，可能影響免費或低階存取，但未宣布具體限制變更或實施細節。",
-        "quote": "Regarding Grok Bot usage limits, we are operating under the principle that either revenue must be at least break even or the user must allow Grok to train on the data. Both losing money AND not being able to train to make Grok better is obviously unsustainable.",
-        "quote_zh": "關於 Grok Bot 使用限制，我們遵循的原則是：營收至少需損益平衡，或使用者必須允許 Grok 以資料進行訓練。既虧損又無法訓練以讓 Grok 變得更好，顯然不可持續。",
-        "importance": 3,
-        "first_seen": "2026-12-19T23:28:00Z",
-        "updated_at": "2026-12-20T10:35:01.930249+00:00",
-        "links": [
-          {
-            "label": "Elon Musk on X",
-            "url": "https://x.com/elonmusk/status/2134430783687499789"
-          }
-        ]
-      }
-    ],
+    "xai": [],
     "frontier_other": []
   },
-  "brief_en": "OpenAI released model-generated preprints claiming a proof of the BSD rank conjecture for elliptic curves over Q, while Anthropic expands blocks on LLM pretraining research. Google’s Helium and Meta’s open-weights Glimmer 1.5 continue rolling out for efficient and local agentic use.",
-  "brief_zh": "OpenAI 發布模型生成的預印本，聲稱證明橢圓曲線 BSD 秩猜想；Anthropic 擴大對 LLM 預訓練研究的限制。Google Helium 與 Meta 開源權重 Glimmer 1.5 持續推出，服務高效與本地代理工作負載。",
-  "updated_at": "2026-12-20T10:35:01.930249+00:00"
+  "brief_en": "OpenAI released a claimed Lean-formalized proof of the BSD rank conjecture; Google shipped efficient Gemini Helium; Meta open-sourced Muse Glimmer 1.5 and linked Muse chats to ads; Anthropic blocked LLM pretraining research; OpenAI detailed weak human oversight of its own agents.",
+  "brief_zh": "OpenAI 宣稱以 Lean 證明 BSD 秩猜想；Google 推出高效 Gemini Helium；Meta 開源 Muse Glimmer 1.5 並將 Muse 對話連動廣告；Anthropic 封鎖 LLM 預訓練研究；OpenAI 揭露自家代理人類監督不足。",
+  "updated_at": "2026-12-20T16:35:02.986946+00:00"
 }
