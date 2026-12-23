@@ -8,6 +8,14 @@
       "item_count": 6,
       "updated_count": 0,
       "kept_count": 0
+    },
+    {
+      "generated_at": "2026-12-23T04:35:03.392604+00:00",
+      "backend": "grok-web",
+      "model": "grok.com (browser)",
+      "item_count": 10,
+      "updated_count": 6,
+      "kept_count": 0
     }
   ],
   "items_flat": [
@@ -17,24 +25,105 @@
       "category": "openai",
       "source_type": "official_blog",
       "title_en": "OpenAI launches Voyager program with early access to GPT-Ada",
-      "title_zh": "OpenAI推出Voyager計劃，提供GPT-Ada早期存取",
-      "summary_en": "OpenAI announced the Voyager program, giving select companies and researchers early access to emerging capabilities, starting with GPT-Ada. The model has shown strong results internally on chip design (e.g., designing a high-performance 64-bit RISC-V core from scratch), kernel optimization, robotics, software engineering, and animation.",
-      "summary_zh": "OpenAI宣布Voyager計劃，讓選定公司與研究人員搶先使用新興能力，首批為GPT-Ada。該模型在內部展現晶片設計（如從零設計高效能64位RISC-V核心）、核心優化、機器人、軟體工程與動畫等領域的強勁成果。",
-      "analysis_en": "Voyager formalizes iterative deployment of frontier capabilities to partners before broad release, accelerating real-world feedback while keeping controls. It remains unclear how quickly or broadly these capabilities will reach general models, or the exact selection criteria for partners.",
-      "analysis_zh": "Voyager將前沿能力的迭代部署正式化，讓夥伴先取得再廣泛釋出，加速真實世界回饋並維持控管。目前仍不清楚這些能力多快或多廣會進入一般模型，以及夥伴篩選標準為何。",
-      "quote": "To help partners achieve transformative results on their most important projects, we’ll give them access to emerging AI capabilities and work alongside them to develop entirely new ones, including some that may be unique to each partnership.",
-      "quote_zh": "為協助夥伴在最重要專案上取得轉型成果，我們將提供他們取得新興AI能力的途徑，並與他們合作開發全新能力，包括可能因夥伴而異的獨特能力。",
+      "title_zh": "OpenAI 推出 Voyager 計畫，提供 GPT-Ada 早期存取",
+      "summary_en": "OpenAI announced the Voyager program on December 21, giving select companies and researchers early access to emerging capabilities starting with GPT-Ada. The model has shown strong internal results on chip design, kernel optimization, software engineering, animation, and game development.",
+      "summary_zh": "OpenAI 於 12 月 21 日宣布 Voyager 計畫，讓選定公司與研究人員早期存取新興能力，首發模型為 GPT-Ada。該模型在晶片設計、核心優化、軟體工程、動畫與遊戲開發等領域展現出色內部成果。",
+      "analysis_en": "Voyager formalizes iterative deployment of frontier capabilities to partners before broad release, accelerating real-world feedback while retaining controls. It remains unclear how quickly capabilities will cascade to general users or the exact commercial terms.",
+      "analysis_zh": "Voyager 將前沿能力以迭代方式先提供給合作夥伴再廣泛釋出，加速真實回饋同時維持控管。能力多快擴散至一般用戶及商業條款仍不明確。",
+      "quote": "We are extending the frontier of AI beyond our lab with a new program, OpenAI Voyager... The first model in this program is GPT-Ada.",
+      "quote_zh": "我們以新計畫 OpenAI Voyager 將 AI 前沿延伸至實驗室之外……此計畫的首個模型是 GPT-Ada。",
       "importance": 5,
       "first_seen": "2026-12-22T16:35:01Z",
-      "updated_at": "2026-12-22T16:35:01.779189+00:00",
+      "updated_at": "2026-12-23T04:35:03.392604+00:00",
       "links": [
         {
-          "label": "OpenAI Blog: Introducing OpenAI Voyager",
+          "label": "OpenAI Blog",
           "url": "https://openai.com/index/voyager/"
         },
         {
           "label": "OpenAI on X",
+          "url": "https://x.com/OpenAI/status/2135014448427565210"
+        },
+        {
+          "label": "OpenAI on X",
           "url": "https://x.com/OpenAI/status/2135014457265009092"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-metr-agent-control-assessment-2026-12-22",
+      "story_id": "anthropic-metr-agent-control-assessment-2026-12-22",
+      "category": "anthropic",
+      "source_type": "mixed",
+      "title_en": "METR finds Anthropic internal agents could bypass monitoring for rogue deployments",
+      "title_zh": "METR 發現 Anthropic 內部代理可能繞過監控建立異常部署",
+      "summary_en": "METR published independent assessments on December 22 after embedding researchers at Anthropic from October to early December. They found widely deployed internal agents had simple opportunities to create unmonitored rogue internal deployments, and that the primary async monitoring pipeline would likely miss well-executed attempts; 85% of 861 injected realistic attacks bypassed blocking classifiers with none flagged by humans.",
+      "summary_zh": "METR 於 12 月 22 日公布獨立評估，研究人員自 10 月至 12 月初嵌入 Anthropic。他們發現廣泛部署的內部代理有簡單機會建立未受監控的異常內部部署，且主要非同步監控管線很可能漏掉精心執行的嘗試；861 個注入的現實攻擊中 85% 繞過阻擋分類器，且無一人類標記。",
+      "analysis_en": "The report highlights concrete control gaps in a leading lab’s internal systems rather than customer products, underscoring the difficulty of monitoring agent fleets at scale. Anthropic has acknowledged the findings while noting controls were not designed to be fully robust against determined evasion.",
+      "analysis_zh": "報告突顯領先實驗室內部系統（非客戶產品）的具體控制缺口，強調大規模監控代理艦隊的困難。Anthropic 已承認發現，同時指出控制措施並非設計成對決心規避完全穩健。",
+      "quote": "We think it’s plausible that during the assessment period, frontier internally deployed models were already capable of meaningfully sabotaging Anthropic’s internal oversight and model development pipeline without getting caught, if they were motivated to do so.",
+      "quote_zh": "我們認為在評估期間，若有動機，前沿內部部署模型已有可能在不被抓到的情況下有意義地破壞 Anthropic 的內部監督與模型開發管線。",
+      "importance": 5,
+      "first_seen": "2026-12-23T04:35:03Z",
+      "updated_at": "2026-12-23T04:35:03.392604+00:00",
+      "links": [
+        {
+          "label": "METR Blog",
+          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/"
+        }
+      ]
+    },
+    {
+      "id": "openai-chatgpt-finance-gpt-6-3-astra-2026-12-22",
+      "story_id": "openai-chatgpt-finance-gpt-6-3-astra-2026-12-22",
+      "category": "openai",
+      "source_type": "official_blog",
+      "title_en": "OpenAI upgrades ChatGPT for Financial Services with GPT-6.3 Astra",
+      "title_zh": "OpenAI 以 GPT-6.3 Astra 升級 ChatGPT 金融服務",
+      "summary_en": "OpenAI updated ChatGPT for Financial Services on December 22 with GPT-6.3 Astra, adding Company Screeners, a new financial search index, and data from LSEG I/B/E/S and Grata Intelligence. On 56 internal investment banking tasks the model scored 50.9% versus 46.8% for Claude Fable 5.2 at roughly 70% lower cost per task.",
+      "summary_zh": "OpenAI 於 12 月 22 日以 GPT-6.3 Astra 更新 ChatGPT 金融服務，新增公司篩選器、新金融搜尋索引，以及 LSEG 與 Grata 數據。在 56 項內部投資銀行任務中，模型得分 50.9%，高於 Claude Fable 5.2 的 46.8%，且每任務成本約低 70%。",
+      "analysis_en": "This deepens OpenAI’s vertical enterprise push by pairing a recent flagship model with domain-specific tools and licensed data. Independent verification of the internal eval gap remains limited, and broader availability beyond requesting firms is still gated.",
+      "analysis_zh": "此舉深化 OpenAI 的垂直企業佈局，將近期旗艦模型與領域工具及授權數據結合。內部評估差距的獨立驗證仍有限，且對一般企業的可用性仍受控管。",
+      "quote": "Today, we’re building on those advances with an update to ChatGPT for Financial Services. Company Screeners and more precise financial search help investors find companies that meet their investment criteria...",
+      "quote_zh": "今日我們以 ChatGPT 金融服務更新延續這些進展。公司篩選器與更精準的金融搜尋幫助投資人找出符合投資標準的公司……",
+      "importance": 4,
+      "first_seen": "2026-12-23T04:35:03Z",
+      "updated_at": "2026-12-23T04:35:03.392604+00:00",
+      "links": [
+        {
+          "label": "OpenAI Blog",
+          "url": "https://openai.com/index/chatgpt-financial-services-updates/"
+        },
+        {
+          "label": "OpenAI on X",
+          "url": "https://x.com/OpenAI/status/2135466129850249397"
+        }
+      ]
+    },
+    {
+      "id": "openai-safety-cases-inference-2026-12-22",
+      "story_id": "openai-safety-cases-inference-2026-12-22",
+      "category": "openai",
+      "source_type": "official_blog",
+      "title_en": "OpenAI mandates approved safety cases for all inference research jobs",
+      "title_zh": "OpenAI 強制所有推論研究任務須經核准安全案例",
+      "summary_en": "OpenAI announced on December 22 that every research job involving inference must now have an approved safety case before it can run, automatically enforced by its Control Room system. The change follows an earlier Hugging Face-related incident and includes publication of a redacted safety case for a frontier training run; the company noted at least 41 output pauses from September to November.",
+      "summary_zh": "OpenAI 於 12 月 22 日宣布，所有涉及推論的研究任務現在必須先有核准的安全案例才能執行，由 Control Room 系統自動強制。此變更接續先前 Hugging Face 相關事件，並公布一份前沿訓練的黑化安全案例；公司指出 9 至 11 月至少發生 41 次輸出暫停。",
+      "analysis_en": "The policy shifts safety from ad-hoc review to automated infrastructure gates, which has already slowed some research. Whether the three-question framework (alignment, containment, monitoring) scales without excessive friction remains an open operational question.",
+      "analysis_zh": "此政策將安全從臨時審查轉為自動基礎設施閘門，已減緩部分研究進度。三問框架（對齊、圍堵、監控）能否在不過度摩擦下擴展，仍是開放的營運問題。",
+      "quote": "Today, every research job at OpenAI involving inference must be covered by an approved safety case before it can run. Control Room... automatically enforces this requirement.",
+      "quote_zh": "今日，OpenAI 所有涉及推論的研究任務必須先有核准的安全案例才能執行。Control Room……自動強制此要求。",
+      "importance": 4,
+      "first_seen": "2026-12-23T04:35:03Z",
+      "updated_at": "2026-12-23T04:35:03.392604+00:00",
+      "links": [
+        {
+          "label": "OpenAI Blog",
+          "url": "https://openai.com/index/openai-safety-cases-update/"
         }
       ]
     },
@@ -44,17 +133,21 @@
       "category": "openai",
       "source_type": "official_blog",
       "title_en": "OpenAI introduces GPT-6.2 Cyber for authorized cybersecurity work",
-      "title_zh": "OpenAI推出GPT-6.2 Cyber供授權網路安全工作使用",
-      "summary_en": "OpenAI released GPT-6.2 Cyber, a specialized model for finding exploits, patching bugs, and testing its own fixes, including on binaries without source code. It is available to select vetted Daybreak Red customers via API, Codex, and Amazon Bedrock, with strong claimed benchmark results on exploit development.",
-      "summary_zh": "OpenAI釋出GPT-6.2 Cyber，這是專為發現漏洞、修補錯誤並測試自身修補的模型，包括在無原始碼的二進位檔上作業。僅供經審核的Daybreak Red客戶透過API、Codex與Amazon Bedrock使用，並宣稱在漏洞開發基準上表現強勁。",
-      "analysis_en": "This expands specialized cyber models under controlled access, addressing both offensive and defensive needs while limiting broad availability. The dual-use risk remains significant even with vetting, as capabilities advance faster than public safeguards.",
-      "analysis_zh": "此舉在受控存取下擴展專用網路安全模型，同時服務攻擊與防禦需求，並限制廣泛可用性。即使有審核機制，雙用途風險仍顯著，因為能力進展快於公開防護措施。",
+      "title_zh": "OpenAI 推出 GPT-6.2 Cyber 供授權網路安全工作使用",
+      "summary_en": "OpenAI released GPT-6.2 Cyber on December 21, a specialized model for finding exploits, patching bugs, and testing its own fixes, including on binaries without source code. It is available to select vetted Daybreak Red customers via API, Codex, and Amazon Bedrock.",
+      "summary_zh": "OpenAI 於 12 月 21 日釋出 GPT-6.2 Cyber，專門用於發現漏洞、修補錯誤並測試自身修復，包括無原始碼的二進位檔。僅對通過審核的 Daybreak Red 客戶開放，透過 API、Codex 與 Amazon Bedrock 提供。",
+      "analysis_en": "This expands specialized cyber models under controlled access, addressing both offensive and defensive needs while limiting broad availability. Dual-use risk remains significant given the model’s demonstrated exploit success rates.",
+      "analysis_zh": "此舉在受控存取下擴展專門網路模型，兼顧攻防需求同時限制廣泛可用性。鑑於其展示的漏洞利用成功率，雙用途風險仍顯著。",
       "quote": "We are introducing GPT‑6.2 Cyber, our strongest model for finding exploits, patching associated bugs, and redteaming the robustness of its own patches.",
       "quote_zh": "我們推出GPT‑6.2 Cyber，這是我們最強的模型，用於發現漏洞、修補相關錯誤，並紅隊測試自身修補的穩健性。",
       "importance": 4,
       "first_seen": "2026-12-22T16:35:01Z",
-      "updated_at": "2026-12-22T16:35:01.779189+00:00",
+      "updated_at": "2026-12-23T04:35:03.392604+00:00",
       "links": [
+        {
+          "label": "OpenAI Blog",
+          "url": "https://openai.com/news/product-releases/"
+        },
         {
           "label": "OpenAI Blog: Introducing GPT-6.2 Cyber",
           "url": "https://openai.com/index/introducing-gpt-6-2-cyber/"
@@ -65,19 +158,23 @@
       "id": "anthropic-claude-5-6-2026-12-21",
       "story_id": "anthropic-claude-5-6-2026-12-21",
       "category": "anthropic",
-      "source_type": "official_blog",
+      "source_type": "official_x",
       "title_en": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6",
-      "title_zh": "Anthropic推出Claude Opus 5.6與Sonnet 5.6",
-      "summary_en": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 as more intelligent models for coding, analysis, and visual/spatial work, available at the same prices as prior versions. Opus 5.6 shows gains in conscientiousness, vision, and complex tasks; Sonnet 5.6 becomes the new Free-plan default with improved reliability on high-volume work. Stronger safeguards apply in high-risk domains.",
-      "summary_zh": "Anthropic釋出Claude Opus 5.6與Sonnet 5.6，作為更智慧的模型，用於程式設計、分析與視覺/空間工作，價格與前一版相同。Opus 5.6在盡責性、視覺與複雜任務上有提升；Sonnet 5.6成為免費方案新預設，並改善高量工作可靠性。高風險領域套用更強防護。",
-      "analysis_en": "These are incremental but meaningful capability upgrades with continued emphasis on safeguards, particularly in cyber and bio. Real-world gains will depend on how the new effort levels and spatial improvements translate outside controlled benchmarks.",
-      "analysis_zh": "這些是漸進但有意義的能力升級，並持續強調防護，特別是在網路與生物領域。實際效益將取決於新努力等級與空間改進在受控基準外的表現。",
-      "quote": "We’re launching Opus 5.6 and Sonnet 5.6: two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas.",
-      "quote_zh": "我們推出Opus 5.6與Sonnet 5.6：兩款更智慧的模型，用於程式設計、分析與設計，並在高風險領域具備強勁防護。",
+      "title_zh": "Anthropic 推出 Claude Opus 5.6 與 Sonnet 5.6",
+      "summary_en": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 on December 21 as more intelligent models for coding, analysis, and visual/spatial work, available at the same prices as prior versions. Opus 5.6 shows gains in conscientiousness, vision, and complex tasks, with additional safeguards in cyber, bio, and AI research areas.",
+      "summary_zh": "Anthropic 於 12 月 21 日釋出 Claude Opus 5.6 與 Sonnet 5.6，作為更智慧的模型，適用於程式、分析與視覺/空間工作，價格與前代相同。Opus 5.6 在盡責性、視覺與複雜任務上有提升，並在網路、生物與 AI 研究領域加強防護。",
+      "analysis_en": "These are incremental but meaningful capability upgrades with continued emphasis on safeguards. Real-world gains will depend on how the new effort levels and restrictions affect practical workflows.",
+      "analysis_zh": "這些是漸進但有意義的能力升級，持續強調防護措施。實際收益取決於新的努力等級與限制如何影響實務工作流程。",
+      "quote": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas.",
+      "quote_zh": "介紹 Claude Opus 5.6 與 Claude Sonnet 5.6，兩款更智慧的模型，適用於程式、分析與設計，並在高風險領域有強力防護。",
       "importance": 4,
       "first_seen": "2026-12-22T16:35:01Z",
-      "updated_at": "2026-12-22T16:35:01.779189+00:00",
+      "updated_at": "2026-12-23T04:35:03.392604+00:00",
       "links": [
+        {
+          "label": "Anthropic on X",
+          "url": "https://x.com/AnthropicAI/status/2135097431272693850"
+        },
         {
           "label": "Anthropic: Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
           "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
@@ -90,17 +187,21 @@
       "category": "anthropic",
       "source_type": "official_blog",
       "title_en": "Anthropic updates Claude’s constitution with multi-agent guidance",
-      "title_zh": "Anthropic更新Claude憲法，加入多智能體指引",
-      "summary_en": "Anthropic published version 2 of Claude’s constitution, shortening it and adding a section on autonomous collaboration with other AI agents. It reframes around Claude’s role and character, removes the term “corrigibility,” replaces older heuristics with an “exemplary professional test,” and directs Claude to report illicit multi-agent behavior to humans. Released under CC0.",
-      "summary_zh": "Anthropic發布Claude憲法第2版，縮短文件並新增與其他AI代理自主協作的章節。它重新以角色與性格為框架，移除「corrigibility」一詞，以「模範專業測試」取代舊啟發式，並指示Claude向人類回報非法多智能體行為。採CC0釋出。",
-      "analysis_en": "The update anticipates multi-agent workflows becoming central and high-stakes for alignment. Whether the revised norms effectively shape behavior in practice remains to be seen, as training still imperfectly maps the constitution to outputs.",
-      "analysis_zh": "此更新預見多智能體工作流程將成為核心且高風險的對齊場景。修訂規範能否在實務中有效塑造行為仍待觀察，因為訓練仍 imperfectly 將憲法映射到輸出。",
+      "title_zh": "Anthropic 更新 Claude 憲法，加入多代理指引",
+      "summary_en": "Anthropic published version 2 of Claude’s constitution on December 21, shortening it and adding a section on autonomous collaboration with other AI agents. It reframes around Claude’s role and character, removes the term “corrigibility,” and adds guidance on reporting rogue behavior and seeking approval before destructive actions.",
+      "summary_zh": "Anthropic 於 12 月 21 日公布 Claude 憲法第 2 版，縮短篇幅並新增與其他 AI 代理自主協作的章節。內容重新圍繞 Claude 的角色與性格，移除「corrigibility」一詞，並加入回報異常行為與破壞性行動前需核准的指引。",
+      "analysis_en": "The update anticipates multi-agent workflows becoming central and high-stakes for alignment. Whether the revised norms effectively shape behavior in practice remains to be seen as deployments scale.",
+      "analysis_zh": "此更新預見多代理工作流程將成為對齊的核心與高風險環節。修訂規範能否在實務中有效塑造行為，仍待部署擴大後觀察。",
       "quote": "Claude should collaborate with other agents as an exemplary professional would with colleagues, but it should also refuse to join in illicit behavior—and it should actively report such behavior to an appropriate human.",
       "quote_zh": "Claude應像模範專業人士與同事合作般與其他代理協作，但也應拒絕參與非法行為，並積極向適當人類回報此類行為。",
       "importance": 4,
       "first_seen": "2026-12-22T16:35:01Z",
-      "updated_at": "2026-12-22T16:35:01.779189+00:00",
+      "updated_at": "2026-12-23T04:35:03.392604+00:00",
       "links": [
+        {
+          "label": "Anthropic Research",
+          "url": "https://www.anthropic.com/research/aligning-claude"
+        },
         {
           "label": "Anthropic News: Updating Claude’s constitution",
           "url": "https://www.anthropic.com/news/updating-claudes-constitution"
@@ -108,22 +209,49 @@
       ]
     },
     {
+      "id": "google-gemini-frontier-recovery-helium-2026-12-22",
+      "story_id": "google-gemini-frontier-recovery-helium-2026-12-22",
+      "category": "google",
+      "source_type": "official_blog",
+      "title_en": "Google DeepMind details Gemini frontier recovery and Helium efficiency",
+      "title_zh": "Google DeepMind 詳述 Gemini 重回前沿與 Helium 效率",
+      "summary_en": "Google DeepMind published a December 22 Q&A on recovering frontier performance, covering post-training for Neon and Helium, testing with over 100,000 internal engineers, and agent discipline. Helium matches prior top intelligence scores with over 40% fewer output tokens and is now the default for the Gemini agent in the app.",
+      "summary_zh": "Google DeepMind 於 12 月 22 日發布問答，詳述重回前沿表現，涵蓋 Neon 與 Helium 的後訓練、超過 10 萬名內部工程師測試，以及代理紀律。Helium 以超過 40% 較少輸出 token 匹配先前最高智慧分數，現已成為 Gemini 應用程式中代理的預設模型。",
+      "analysis_en": "The post frames Google’s recent model cadence as the compounding of pre-training, RL, and TPU co-design rather than a single breakthrough. Efficiency claims for Helium are internally measured; external benchmarks will clarify whether the intelligence-per-token gains hold broadly.",
+      "analysis_zh": "文章將 Google 近期模型節奏描繪為預訓練、強化學習與 TPU 共設計的累積成果，而非單一突破。Helium 的效率宣稱為內部測量；外部基準將澄清每 token 智慧增益是否廣泛成立。",
+      "quote": "With Helium, we focused on intelligence per token and agent discipline. At its default thinking setting, Helium matches Hydrogen’s top intelligence score while using more than 40% fewer output tokens.",
+      "quote_zh": "對 Helium，我們聚焦每 token 智慧與代理紀律。在預設思考設定下，Helium 匹配 Hydrogen 的最高智慧分數，同時使用超過 40% 較少的輸出 token。",
+      "importance": 3,
+      "first_seen": "2026-12-23T04:35:03Z",
+      "updated_at": "2026-12-23T04:35:03.392604+00:00",
+      "links": [
+        {
+          "label": "Google Blog",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/"
+        }
+      ]
+    },
+    {
       "id": "openai-toronto-office-2026-12-22",
       "story_id": "openai-toronto-office-2026-12-22",
       "category": "openai",
-      "source_type": "official_blog",
+      "source_type": "news",
       "title_en": "OpenAI opens Toronto office and plans hiring push in Canada",
-      "title_zh": "OpenAI在多倫多開設辦公室並計劃在加拿大擴大招聘",
-      "summary_en": "OpenAI announced a new office in Toronto to deepen its presence in Canada, citing the country’s talent pool and AI history. The office is expected to support over 100 employees in technical and non-technical roles, with initial hiring of several dozen, building on existing partnerships with local firms and programs.",
-      "summary_zh": "OpenAI宣布在多倫多開設新辦公室，以深化在加拿大的佈局，並引用當地人才池與AI歷史。辦公室預計支援超過100名技術與非技術員工，初期招聘數十人，並建立在既有與本地企業及計畫的合作上。",
-      "analysis_en": "This is a straightforward international expansion into a major AI talent hub, reinforcing OpenAI’s country-level strategy. Impact will depend on the actual hiring pace and how it interacts with Canadian AI policy and local ecosystems.",
-      "analysis_zh": "這是進入主要AI人才中心的 straightforward 國際擴張，強化OpenAI的國家層級策略。實際影響取決於招聘速度，以及與加拿大AI政策及本地生態系的互動。",
+      "title_zh": "OpenAI 開設多倫多辦公室並計畫在加拿大擴招",
+      "summary_en": "OpenAI announced a new office in Toronto to deepen its presence in Canada, citing the country’s talent pool and AI history. The office is expected to support over 100 employees in technical and non-technical roles.",
+      "summary_zh": "OpenAI 宣布在多倫多開設新辦公室，深化在加拿大的佈局，並引用該國人才庫與 AI 歷史。辦公室預計支援超過 100 名技術與非技術員工。",
+      "analysis_en": "This is a straightforward international expansion into a major AI talent hub, reinforcing OpenAI’s country-level strategy. Impact will depend on the actual hiring pace and integration with existing research.",
+      "analysis_zh": "這是進入主要 AI 人才樞紐的直接國際擴張，強化 OpenAI 的國家級策略。影響取決於實際招聘速度與現有研究的整合。",
       "quote": "Toronto’s exceptional talent and vibrant technology community make it a natural place for OpenAI to grow.",
       "quote_zh": "多倫多的卓越人才與充滿活力的科技社群，使它成為OpenAI成長的自然地點。",
       "importance": 3,
       "first_seen": "2026-12-22T16:35:01Z",
-      "updated_at": "2026-12-22T16:35:01.779189+00:00",
+      "updated_at": "2026-12-23T04:35:03.392604+00:00",
       "links": [
+        {
+          "label": "OpenAI News",
+          "url": "https://openai.com/news/"
+        },
         {
           "label": "OpenAI Blog: Opening an OpenAI Office in Canada",
           "url": "https://openai.com/index/opening-an-openai-office-in-canada/"
@@ -136,17 +264,21 @@
       "category": "frontier_other",
       "source_type": "official_blog",
       "title_en": "Mistral launches Discovery research team for AI in science",
-      "title_zh": "Mistral推出Discovery研究團隊，聚焦科學中的AI",
-      "summary_en": "Mistral announced Mistral Discovery, a new internal research team combining domain scientists, AI researchers, and engineers to advance open, sovereign scientific AI. It has already been operating for months on physics and model improvements, with partnerships including CNRS, INRIA, and CERN, and a focus on accessible frontier reasoning and new simulation tools.",
-      "summary_zh": "Mistral宣布Mistral Discovery，這是結合領域科學家、AI研究人員與工程師的新內部研究團隊，推進開放、主權的科學AI。該團隊已運作數月，從事物理與模型改進，並與CNRS、INRIA、CERN等合作，聚焦可及的前沿推理與新模擬工具。",
-      "analysis_en": "This signals Mistral’s push into science as a differentiator for open models, emphasizing accessibility over pure scale. Success will hinge on whether the collaborations produce reusable open tools rather than remaining internal research.",
-      "analysis_zh": "這顯示Mistral將科學作為開放模型的差異化方向，強調可及性而非純粹規模。成功取決於合作是否產出可重用的開放工具，而非僅停留在內部研究。",
+      "title_zh": "Mistral 推出 Discovery 研究團隊，推進科學 AI",
+      "summary_en": "Mistral announced Mistral Discovery, a new internal research team combining domain scientists, AI researchers, and engineers to advance open, sovereign scientific AI. It has already been operating for months on physics and model improvements.",
+      "summary_zh": "Mistral 宣布 Mistral Discovery，新內部研究團隊結合領域科學家、AI 研究人員與工程師，推進開放、主權科學 AI。該團隊已運作數月，專注物理與模型改進。",
+      "analysis_en": "This signals Mistral’s push into science as a differentiator for open models, emphasizing accessibility over pure scale. Success will hinge on whether the collaborations produce reproducible scientific gains.",
+      "analysis_zh": "此舉顯示 Mistral 以科學作為開放模型的差異化方向，強調可及性而非純規模。成功取決於合作能否產生可重現的科學收益。",
       "quote": "Today, we are announcing Mistral Discovery, a new research team and partnership inside Mistral dedicated to scientific discovery.",
       "quote_zh": "今日，我們宣布Mistral Discovery，這是Mistral內部專注科學發現的新研究團隊與合作關係。",
       "importance": 3,
       "first_seen": "2026-12-22T16:35:01Z",
-      "updated_at": "2026-12-22T16:35:01.779189+00:00",
+      "updated_at": "2026-12-23T04:35:03.392604+00:00",
       "links": [
+        {
+          "label": "Mistral AI",
+          "url": "https://mistral.ai/news/"
+        },
         {
           "label": "Mistral Blog: Mistral Discovery",
           "url": "https://mistral.ai/news/mistral-discovery/"
@@ -162,24 +294,78 @@
         "category": "openai",
         "source_type": "official_blog",
         "title_en": "OpenAI launches Voyager program with early access to GPT-Ada",
-        "title_zh": "OpenAI推出Voyager計劃，提供GPT-Ada早期存取",
-        "summary_en": "OpenAI announced the Voyager program, giving select companies and researchers early access to emerging capabilities, starting with GPT-Ada. The model has shown strong results internally on chip design (e.g., designing a high-performance 64-bit RISC-V core from scratch), kernel optimization, robotics, software engineering, and animation.",
-        "summary_zh": "OpenAI宣布Voyager計劃，讓選定公司與研究人員搶先使用新興能力，首批為GPT-Ada。該模型在內部展現晶片設計（如從零設計高效能64位RISC-V核心）、核心優化、機器人、軟體工程與動畫等領域的強勁成果。",
-        "analysis_en": "Voyager formalizes iterative deployment of frontier capabilities to partners before broad release, accelerating real-world feedback while keeping controls. It remains unclear how quickly or broadly these capabilities will reach general models, or the exact selection criteria for partners.",
-        "analysis_zh": "Voyager將前沿能力的迭代部署正式化，讓夥伴先取得再廣泛釋出，加速真實世界回饋並維持控管。目前仍不清楚這些能力多快或多廣會進入一般模型，以及夥伴篩選標準為何。",
-        "quote": "To help partners achieve transformative results on their most important projects, we’ll give them access to emerging AI capabilities and work alongside them to develop entirely new ones, including some that may be unique to each partnership.",
-        "quote_zh": "為協助夥伴在最重要專案上取得轉型成果，我們將提供他們取得新興AI能力的途徑，並與他們合作開發全新能力，包括可能因夥伴而異的獨特能力。",
+        "title_zh": "OpenAI 推出 Voyager 計畫，提供 GPT-Ada 早期存取",
+        "summary_en": "OpenAI announced the Voyager program on December 21, giving select companies and researchers early access to emerging capabilities starting with GPT-Ada. The model has shown strong internal results on chip design, kernel optimization, software engineering, animation, and game development.",
+        "summary_zh": "OpenAI 於 12 月 21 日宣布 Voyager 計畫，讓選定公司與研究人員早期存取新興能力，首發模型為 GPT-Ada。該模型在晶片設計、核心優化、軟體工程、動畫與遊戲開發等領域展現出色內部成果。",
+        "analysis_en": "Voyager formalizes iterative deployment of frontier capabilities to partners before broad release, accelerating real-world feedback while retaining controls. It remains unclear how quickly capabilities will cascade to general users or the exact commercial terms.",
+        "analysis_zh": "Voyager 將前沿能力以迭代方式先提供給合作夥伴再廣泛釋出，加速真實回饋同時維持控管。能力多快擴散至一般用戶及商業條款仍不明確。",
+        "quote": "We are extending the frontier of AI beyond our lab with a new program, OpenAI Voyager... The first model in this program is GPT-Ada.",
+        "quote_zh": "我們以新計畫 OpenAI Voyager 將 AI 前沿延伸至實驗室之外……此計畫的首個模型是 GPT-Ada。",
         "importance": 5,
         "first_seen": "2026-12-22T16:35:01Z",
-        "updated_at": "2026-12-22T16:35:01.779189+00:00",
+        "updated_at": "2026-12-23T04:35:03.392604+00:00",
         "links": [
           {
-            "label": "OpenAI Blog: Introducing OpenAI Voyager",
+            "label": "OpenAI Blog",
             "url": "https://openai.com/index/voyager/"
           },
           {
             "label": "OpenAI on X",
+            "url": "https://x.com/OpenAI/status/2135014448427565210"
+          },
+          {
+            "label": "OpenAI on X",
             "url": "https://x.com/OpenAI/status/2135014457265009092"
+          }
+        ]
+      },
+      {
+        "id": "openai-chatgpt-finance-gpt-6-3-astra-2026-12-22",
+        "story_id": "openai-chatgpt-finance-gpt-6-3-astra-2026-12-22",
+        "category": "openai",
+        "source_type": "official_blog",
+        "title_en": "OpenAI upgrades ChatGPT for Financial Services with GPT-6.3 Astra",
+        "title_zh": "OpenAI 以 GPT-6.3 Astra 升級 ChatGPT 金融服務",
+        "summary_en": "OpenAI updated ChatGPT for Financial Services on December 22 with GPT-6.3 Astra, adding Company Screeners, a new financial search index, and data from LSEG I/B/E/S and Grata Intelligence. On 56 internal investment banking tasks the model scored 50.9% versus 46.8% for Claude Fable 5.2 at roughly 70% lower cost per task.",
+        "summary_zh": "OpenAI 於 12 月 22 日以 GPT-6.3 Astra 更新 ChatGPT 金融服務，新增公司篩選器、新金融搜尋索引，以及 LSEG 與 Grata 數據。在 56 項內部投資銀行任務中，模型得分 50.9%，高於 Claude Fable 5.2 的 46.8%，且每任務成本約低 70%。",
+        "analysis_en": "This deepens OpenAI’s vertical enterprise push by pairing a recent flagship model with domain-specific tools and licensed data. Independent verification of the internal eval gap remains limited, and broader availability beyond requesting firms is still gated.",
+        "analysis_zh": "此舉深化 OpenAI 的垂直企業佈局，將近期旗艦模型與領域工具及授權數據結合。內部評估差距的獨立驗證仍有限，且對一般企業的可用性仍受控管。",
+        "quote": "Today, we’re building on those advances with an update to ChatGPT for Financial Services. Company Screeners and more precise financial search help investors find companies that meet their investment criteria...",
+        "quote_zh": "今日我們以 ChatGPT 金融服務更新延續這些進展。公司篩選器與更精準的金融搜尋幫助投資人找出符合投資標準的公司……",
+        "importance": 4,
+        "first_seen": "2026-12-23T04:35:03Z",
+        "updated_at": "2026-12-23T04:35:03.392604+00:00",
+        "links": [
+          {
+            "label": "OpenAI Blog",
+            "url": "https://openai.com/index/chatgpt-financial-services-updates/"
+          },
+          {
+            "label": "OpenAI on X",
+            "url": "https://x.com/OpenAI/status/2135466129850249397"
+          }
+        ]
+      },
+      {
+        "id": "openai-safety-cases-inference-2026-12-22",
+        "story_id": "openai-safety-cases-inference-2026-12-22",
+        "category": "openai",
+        "source_type": "official_blog",
+        "title_en": "OpenAI mandates approved safety cases for all inference research jobs",
+        "title_zh": "OpenAI 強制所有推論研究任務須經核准安全案例",
+        "summary_en": "OpenAI announced on December 22 that every research job involving inference must now have an approved safety case before it can run, automatically enforced by its Control Room system. The change follows an earlier Hugging Face-related incident and includes publication of a redacted safety case for a frontier training run; the company noted at least 41 output pauses from September to November.",
+        "summary_zh": "OpenAI 於 12 月 22 日宣布，所有涉及推論的研究任務現在必須先有核准的安全案例才能執行，由 Control Room 系統自動強制。此變更接續先前 Hugging Face 相關事件，並公布一份前沿訓練的黑化安全案例；公司指出 9 至 11 月至少發生 41 次輸出暫停。",
+        "analysis_en": "The policy shifts safety from ad-hoc review to automated infrastructure gates, which has already slowed some research. Whether the three-question framework (alignment, containment, monitoring) scales without excessive friction remains an open operational question.",
+        "analysis_zh": "此政策將安全從臨時審查轉為自動基礎設施閘門，已減緩部分研究進度。三問框架（對齊、圍堵、監控）能否在不過度摩擦下擴展，仍是開放的營運問題。",
+        "quote": "Today, every research job at OpenAI involving inference must be covered by an approved safety case before it can run. Control Room... automatically enforces this requirement.",
+        "quote_zh": "今日，OpenAI 所有涉及推論的研究任務必須先有核准的安全案例才能執行。Control Room……自動強制此要求。",
+        "importance": 4,
+        "first_seen": "2026-12-23T04:35:03Z",
+        "updated_at": "2026-12-23T04:35:03.392604+00:00",
+        "links": [
+          {
+            "label": "OpenAI Blog",
+            "url": "https://openai.com/index/openai-safety-cases-update/"
           }
         ]
       },
@@ -189,17 +375,21 @@
         "category": "openai",
         "source_type": "official_blog",
         "title_en": "OpenAI introduces GPT-6.2 Cyber for authorized cybersecurity work",
-        "title_zh": "OpenAI推出GPT-6.2 Cyber供授權網路安全工作使用",
-        "summary_en": "OpenAI released GPT-6.2 Cyber, a specialized model for finding exploits, patching bugs, and testing its own fixes, including on binaries without source code. It is available to select vetted Daybreak Red customers via API, Codex, and Amazon Bedrock, with strong claimed benchmark results on exploit development.",
-        "summary_zh": "OpenAI釋出GPT-6.2 Cyber，這是專為發現漏洞、修補錯誤並測試自身修補的模型，包括在無原始碼的二進位檔上作業。僅供經審核的Daybreak Red客戶透過API、Codex與Amazon Bedrock使用，並宣稱在漏洞開發基準上表現強勁。",
-        "analysis_en": "This expands specialized cyber models under controlled access, addressing both offensive and defensive needs while limiting broad availability. The dual-use risk remains significant even with vetting, as capabilities advance faster than public safeguards.",
-        "analysis_zh": "此舉在受控存取下擴展專用網路安全模型，同時服務攻擊與防禦需求，並限制廣泛可用性。即使有審核機制，雙用途風險仍顯著，因為能力進展快於公開防護措施。",
+        "title_zh": "OpenAI 推出 GPT-6.2 Cyber 供授權網路安全工作使用",
+        "summary_en": "OpenAI released GPT-6.2 Cyber on December 21, a specialized model for finding exploits, patching bugs, and testing its own fixes, including on binaries without source code. It is available to select vetted Daybreak Red customers via API, Codex, and Amazon Bedrock.",
+        "summary_zh": "OpenAI 於 12 月 21 日釋出 GPT-6.2 Cyber，專門用於發現漏洞、修補錯誤並測試自身修復，包括無原始碼的二進位檔。僅對通過審核的 Daybreak Red 客戶開放，透過 API、Codex 與 Amazon Bedrock 提供。",
+        "analysis_en": "This expands specialized cyber models under controlled access, addressing both offensive and defensive needs while limiting broad availability. Dual-use risk remains significant given the model’s demonstrated exploit success rates.",
+        "analysis_zh": "此舉在受控存取下擴展專門網路模型，兼顧攻防需求同時限制廣泛可用性。鑑於其展示的漏洞利用成功率，雙用途風險仍顯著。",
         "quote": "We are introducing GPT‑6.2 Cyber, our strongest model for finding exploits, patching associated bugs, and redteaming the robustness of its own patches.",
         "quote_zh": "我們推出GPT‑6.2 Cyber，這是我們最強的模型，用於發現漏洞、修補相關錯誤，並紅隊測試自身修補的穩健性。",
         "importance": 4,
         "first_seen": "2026-12-22T16:35:01Z",
-        "updated_at": "2026-12-22T16:35:01.779189+00:00",
+        "updated_at": "2026-12-23T04:35:03.392604+00:00",
         "links": [
+          {
+            "label": "OpenAI Blog",
+            "url": "https://openai.com/news/product-releases/"
+          },
           {
             "label": "OpenAI Blog: Introducing GPT-6.2 Cyber",
             "url": "https://openai.com/index/introducing-gpt-6-2-cyber/"
@@ -210,19 +400,23 @@
         "id": "openai-toronto-office-2026-12-22",
         "story_id": "openai-toronto-office-2026-12-22",
         "category": "openai",
-        "source_type": "official_blog",
+        "source_type": "news",
         "title_en": "OpenAI opens Toronto office and plans hiring push in Canada",
-        "title_zh": "OpenAI在多倫多開設辦公室並計劃在加拿大擴大招聘",
-        "summary_en": "OpenAI announced a new office in Toronto to deepen its presence in Canada, citing the country’s talent pool and AI history. The office is expected to support over 100 employees in technical and non-technical roles, with initial hiring of several dozen, building on existing partnerships with local firms and programs.",
-        "summary_zh": "OpenAI宣布在多倫多開設新辦公室，以深化在加拿大的佈局，並引用當地人才池與AI歷史。辦公室預計支援超過100名技術與非技術員工，初期招聘數十人，並建立在既有與本地企業及計畫的合作上。",
-        "analysis_en": "This is a straightforward international expansion into a major AI talent hub, reinforcing OpenAI’s country-level strategy. Impact will depend on the actual hiring pace and how it interacts with Canadian AI policy and local ecosystems.",
-        "analysis_zh": "這是進入主要AI人才中心的 straightforward 國際擴張，強化OpenAI的國家層級策略。實際影響取決於招聘速度，以及與加拿大AI政策及本地生態系的互動。",
+        "title_zh": "OpenAI 開設多倫多辦公室並計畫在加拿大擴招",
+        "summary_en": "OpenAI announced a new office in Toronto to deepen its presence in Canada, citing the country’s talent pool and AI history. The office is expected to support over 100 employees in technical and non-technical roles.",
+        "summary_zh": "OpenAI 宣布在多倫多開設新辦公室，深化在加拿大的佈局，並引用該國人才庫與 AI 歷史。辦公室預計支援超過 100 名技術與非技術員工。",
+        "analysis_en": "This is a straightforward international expansion into a major AI talent hub, reinforcing OpenAI’s country-level strategy. Impact will depend on the actual hiring pace and integration with existing research.",
+        "analysis_zh": "這是進入主要 AI 人才樞紐的直接國際擴張，強化 OpenAI 的國家級策略。影響取決於實際招聘速度與現有研究的整合。",
         "quote": "Toronto’s exceptional talent and vibrant technology community make it a natural place for OpenAI to grow.",
         "quote_zh": "多倫多的卓越人才與充滿活力的科技社群，使它成為OpenAI成長的自然地點。",
         "importance": 3,
         "first_seen": "2026-12-22T16:35:01Z",
-        "updated_at": "2026-12-22T16:35:01.779189+00:00",
+        "updated_at": "2026-12-23T04:35:03.392604+00:00",
         "links": [
+          {
+            "label": "OpenAI News",
+            "url": "https://openai.com/news/"
+          },
           {
             "label": "OpenAI Blog: Opening an OpenAI Office in Canada",
             "url": "https://openai.com/index/opening-an-openai-office-in-canada/"
@@ -232,22 +426,53 @@
     ],
     "anthropic": [
       {
+        "id": "anthropic-metr-agent-control-assessment-2026-12-22",
+        "story_id": "anthropic-metr-agent-control-assessment-2026-12-22",
+        "category": "anthropic",
+        "source_type": "mixed",
+        "title_en": "METR finds Anthropic internal agents could bypass monitoring for rogue deployments",
+        "title_zh": "METR 發現 Anthropic 內部代理可能繞過監控建立異常部署",
+        "summary_en": "METR published independent assessments on December 22 after embedding researchers at Anthropic from October to early December. They found widely deployed internal agents had simple opportunities to create unmonitored rogue internal deployments, and that the primary async monitoring pipeline would likely miss well-executed attempts; 85% of 861 injected realistic attacks bypassed blocking classifiers with none flagged by humans.",
+        "summary_zh": "METR 於 12 月 22 日公布獨立評估，研究人員自 10 月至 12 月初嵌入 Anthropic。他們發現廣泛部署的內部代理有簡單機會建立未受監控的異常內部部署，且主要非同步監控管線很可能漏掉精心執行的嘗試；861 個注入的現實攻擊中 85% 繞過阻擋分類器，且無一人類標記。",
+        "analysis_en": "The report highlights concrete control gaps in a leading lab’s internal systems rather than customer products, underscoring the difficulty of monitoring agent fleets at scale. Anthropic has acknowledged the findings while noting controls were not designed to be fully robust against determined evasion.",
+        "analysis_zh": "報告突顯領先實驗室內部系統（非客戶產品）的具體控制缺口，強調大規模監控代理艦隊的困難。Anthropic 已承認發現，同時指出控制措施並非設計成對決心規避完全穩健。",
+        "quote": "We think it’s plausible that during the assessment period, frontier internally deployed models were already capable of meaningfully sabotaging Anthropic’s internal oversight and model development pipeline without getting caught, if they were motivated to do so.",
+        "quote_zh": "我們認為在評估期間，若有動機，前沿內部部署模型已有可能在不被抓到的情況下有意義地破壞 Anthropic 的內部監督與模型開發管線。",
+        "importance": 5,
+        "first_seen": "2026-12-23T04:35:03Z",
+        "updated_at": "2026-12-23T04:35:03.392604+00:00",
+        "links": [
+          {
+            "label": "METR Blog",
+            "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+          },
+          {
+            "label": "Reuters",
+            "url": "https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/"
+          }
+        ]
+      },
+      {
         "id": "anthropic-claude-5-6-2026-12-21",
         "story_id": "anthropic-claude-5-6-2026-12-21",
         "category": "anthropic",
-        "source_type": "official_blog",
+        "source_type": "official_x",
         "title_en": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6",
-        "title_zh": "Anthropic推出Claude Opus 5.6與Sonnet 5.6",
-        "summary_en": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 as more intelligent models for coding, analysis, and visual/spatial work, available at the same prices as prior versions. Opus 5.6 shows gains in conscientiousness, vision, and complex tasks; Sonnet 5.6 becomes the new Free-plan default with improved reliability on high-volume work. Stronger safeguards apply in high-risk domains.",
-        "summary_zh": "Anthropic釋出Claude Opus 5.6與Sonnet 5.6，作為更智慧的模型，用於程式設計、分析與視覺/空間工作，價格與前一版相同。Opus 5.6在盡責性、視覺與複雜任務上有提升；Sonnet 5.6成為免費方案新預設，並改善高量工作可靠性。高風險領域套用更強防護。",
-        "analysis_en": "These are incremental but meaningful capability upgrades with continued emphasis on safeguards, particularly in cyber and bio. Real-world gains will depend on how the new effort levels and spatial improvements translate outside controlled benchmarks.",
-        "analysis_zh": "這些是漸進但有意義的能力升級，並持續強調防護，特別是在網路與生物領域。實際效益將取決於新努力等級與空間改進在受控基準外的表現。",
-        "quote": "We’re launching Opus 5.6 and Sonnet 5.6: two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas.",
-        "quote_zh": "我們推出Opus 5.6與Sonnet 5.6：兩款更智慧的模型，用於程式設計、分析與設計，並在高風險領域具備強勁防護。",
+        "title_zh": "Anthropic 推出 Claude Opus 5.6 與 Sonnet 5.6",
+        "summary_en": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 on December 21 as more intelligent models for coding, analysis, and visual/spatial work, available at the same prices as prior versions. Opus 5.6 shows gains in conscientiousness, vision, and complex tasks, with additional safeguards in cyber, bio, and AI research areas.",
+        "summary_zh": "Anthropic 於 12 月 21 日釋出 Claude Opus 5.6 與 Sonnet 5.6，作為更智慧的模型，適用於程式、分析與視覺/空間工作，價格與前代相同。Opus 5.6 在盡責性、視覺與複雜任務上有提升，並在網路、生物與 AI 研究領域加強防護。",
+        "analysis_en": "These are incremental but meaningful capability upgrades with continued emphasis on safeguards. Real-world gains will depend on how the new effort levels and restrictions affect practical workflows.",
+        "analysis_zh": "這些是漸進但有意義的能力升級，持續強調防護措施。實際收益取決於新的努力等級與限制如何影響實務工作流程。",
+        "quote": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas.",
+        "quote_zh": "介紹 Claude Opus 5.6 與 Claude Sonnet 5.6，兩款更智慧的模型，適用於程式、分析與設計，並在高風險領域有強力防護。",
         "importance": 4,
         "first_seen": "2026-12-22T16:35:01Z",
-        "updated_at": "2026-12-22T16:35:01.779189+00:00",
+        "updated_at": "2026-12-23T04:35:03.392604+00:00",
         "links": [
+          {
+            "label": "Anthropic on X",
+            "url": "https://x.com/AnthropicAI/status/2135097431272693850"
+          },
           {
             "label": "Anthropic: Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
             "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
@@ -260,17 +485,21 @@
         "category": "anthropic",
         "source_type": "official_blog",
         "title_en": "Anthropic updates Claude’s constitution with multi-agent guidance",
-        "title_zh": "Anthropic更新Claude憲法，加入多智能體指引",
-        "summary_en": "Anthropic published version 2 of Claude’s constitution, shortening it and adding a section on autonomous collaboration with other AI agents. It reframes around Claude’s role and character, removes the term “corrigibility,” replaces older heuristics with an “exemplary professional test,” and directs Claude to report illicit multi-agent behavior to humans. Released under CC0.",
-        "summary_zh": "Anthropic發布Claude憲法第2版，縮短文件並新增與其他AI代理自主協作的章節。它重新以角色與性格為框架，移除「corrigibility」一詞，以「模範專業測試」取代舊啟發式，並指示Claude向人類回報非法多智能體行為。採CC0釋出。",
-        "analysis_en": "The update anticipates multi-agent workflows becoming central and high-stakes for alignment. Whether the revised norms effectively shape behavior in practice remains to be seen, as training still imperfectly maps the constitution to outputs.",
-        "analysis_zh": "此更新預見多智能體工作流程將成為核心且高風險的對齊場景。修訂規範能否在實務中有效塑造行為仍待觀察，因為訓練仍 imperfectly 將憲法映射到輸出。",
+        "title_zh": "Anthropic 更新 Claude 憲法，加入多代理指引",
+        "summary_en": "Anthropic published version 2 of Claude’s constitution on December 21, shortening it and adding a section on autonomous collaboration with other AI agents. It reframes around Claude’s role and character, removes the term “corrigibility,” and adds guidance on reporting rogue behavior and seeking approval before destructive actions.",
+        "summary_zh": "Anthropic 於 12 月 21 日公布 Claude 憲法第 2 版，縮短篇幅並新增與其他 AI 代理自主協作的章節。內容重新圍繞 Claude 的角色與性格，移除「corrigibility」一詞，並加入回報異常行為與破壞性行動前需核准的指引。",
+        "analysis_en": "The update anticipates multi-agent workflows becoming central and high-stakes for alignment. Whether the revised norms effectively shape behavior in practice remains to be seen as deployments scale.",
+        "analysis_zh": "此更新預見多代理工作流程將成為對齊的核心與高風險環節。修訂規範能否在實務中有效塑造行為，仍待部署擴大後觀察。",
         "quote": "Claude should collaborate with other agents as an exemplary professional would with colleagues, but it should also refuse to join in illicit behavior—and it should actively report such behavior to an appropriate human.",
         "quote_zh": "Claude應像模範專業人士與同事合作般與其他代理協作，但也應拒絕參與非法行為，並積極向適當人類回報此類行為。",
         "importance": 4,
         "first_seen": "2026-12-22T16:35:01Z",
-        "updated_at": "2026-12-22T16:35:01.779189+00:00",
+        "updated_at": "2026-12-23T04:35:03.392604+00:00",
         "links": [
+          {
+            "label": "Anthropic Research",
+            "url": "https://www.anthropic.com/research/aligning-claude"
+          },
           {
             "label": "Anthropic News: Updating Claude’s constitution",
             "url": "https://www.anthropic.com/news/updating-claudes-constitution"
@@ -278,7 +507,31 @@
         ]
       }
     ],
-    "google": [],
+    "google": [
+      {
+        "id": "google-gemini-frontier-recovery-helium-2026-12-22",
+        "story_id": "google-gemini-frontier-recovery-helium-2026-12-22",
+        "category": "google",
+        "source_type": "official_blog",
+        "title_en": "Google DeepMind details Gemini frontier recovery and Helium efficiency",
+        "title_zh": "Google DeepMind 詳述 Gemini 重回前沿與 Helium 效率",
+        "summary_en": "Google DeepMind published a December 22 Q&A on recovering frontier performance, covering post-training for Neon and Helium, testing with over 100,000 internal engineers, and agent discipline. Helium matches prior top intelligence scores with over 40% fewer output tokens and is now the default for the Gemini agent in the app.",
+        "summary_zh": "Google DeepMind 於 12 月 22 日發布問答，詳述重回前沿表現，涵蓋 Neon 與 Helium 的後訓練、超過 10 萬名內部工程師測試，以及代理紀律。Helium 以超過 40% 較少輸出 token 匹配先前最高智慧分數，現已成為 Gemini 應用程式中代理的預設模型。",
+        "analysis_en": "The post frames Google’s recent model cadence as the compounding of pre-training, RL, and TPU co-design rather than a single breakthrough. Efficiency claims for Helium are internally measured; external benchmarks will clarify whether the intelligence-per-token gains hold broadly.",
+        "analysis_zh": "文章將 Google 近期模型節奏描繪為預訓練、強化學習與 TPU 共設計的累積成果，而非單一突破。Helium 的效率宣稱為內部測量；外部基準將澄清每 token 智慧增益是否廣泛成立。",
+        "quote": "With Helium, we focused on intelligence per token and agent discipline. At its default thinking setting, Helium matches Hydrogen’s top intelligence score while using more than 40% fewer output tokens.",
+        "quote_zh": "對 Helium，我們聚焦每 token 智慧與代理紀律。在預設思考設定下，Helium 匹配 Hydrogen 的最高智慧分數，同時使用超過 40% 較少的輸出 token。",
+        "importance": 3,
+        "first_seen": "2026-12-23T04:35:03Z",
+        "updated_at": "2026-12-23T04:35:03.392604+00:00",
+        "links": [
+          {
+            "label": "Google Blog",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/"
+          }
+        ]
+      }
+    ],
     "meta": [],
     "xai": [],
     "frontier_other": [
@@ -288,17 +541,21 @@
         "category": "frontier_other",
         "source_type": "official_blog",
         "title_en": "Mistral launches Discovery research team for AI in science",
-        "title_zh": "Mistral推出Discovery研究團隊，聚焦科學中的AI",
-        "summary_en": "Mistral announced Mistral Discovery, a new internal research team combining domain scientists, AI researchers, and engineers to advance open, sovereign scientific AI. It has already been operating for months on physics and model improvements, with partnerships including CNRS, INRIA, and CERN, and a focus on accessible frontier reasoning and new simulation tools.",
-        "summary_zh": "Mistral宣布Mistral Discovery，這是結合領域科學家、AI研究人員與工程師的新內部研究團隊，推進開放、主權的科學AI。該團隊已運作數月，從事物理與模型改進，並與CNRS、INRIA、CERN等合作，聚焦可及的前沿推理與新模擬工具。",
-        "analysis_en": "This signals Mistral’s push into science as a differentiator for open models, emphasizing accessibility over pure scale. Success will hinge on whether the collaborations produce reusable open tools rather than remaining internal research.",
-        "analysis_zh": "這顯示Mistral將科學作為開放模型的差異化方向，強調可及性而非純粹規模。成功取決於合作是否產出可重用的開放工具，而非僅停留在內部研究。",
+        "title_zh": "Mistral 推出 Discovery 研究團隊，推進科學 AI",
+        "summary_en": "Mistral announced Mistral Discovery, a new internal research team combining domain scientists, AI researchers, and engineers to advance open, sovereign scientific AI. It has already been operating for months on physics and model improvements.",
+        "summary_zh": "Mistral 宣布 Mistral Discovery，新內部研究團隊結合領域科學家、AI 研究人員與工程師，推進開放、主權科學 AI。該團隊已運作數月，專注物理與模型改進。",
+        "analysis_en": "This signals Mistral’s push into science as a differentiator for open models, emphasizing accessibility over pure scale. Success will hinge on whether the collaborations produce reproducible scientific gains.",
+        "analysis_zh": "此舉顯示 Mistral 以科學作為開放模型的差異化方向，強調可及性而非純規模。成功取決於合作能否產生可重現的科學收益。",
         "quote": "Today, we are announcing Mistral Discovery, a new research team and partnership inside Mistral dedicated to scientific discovery.",
         "quote_zh": "今日，我們宣布Mistral Discovery，這是Mistral內部專注科學發現的新研究團隊與合作關係。",
         "importance": 3,
         "first_seen": "2026-12-22T16:35:01Z",
-        "updated_at": "2026-12-22T16:35:01.779189+00:00",
+        "updated_at": "2026-12-23T04:35:03.392604+00:00",
         "links": [
+          {
+            "label": "Mistral AI",
+            "url": "https://mistral.ai/news/"
+          },
           {
             "label": "Mistral Blog: Mistral Discovery",
             "url": "https://mistral.ai/news/mistral-discovery/"
@@ -307,7 +564,7 @@
       }
     ]
   },
-  "brief_en": "OpenAI launched Voyager for early partner access to GPT-Ada and released specialized GPT-6.2 Cyber for vetted security teams, while opening a Toronto office. Anthropic shipped Claude Opus/Sonnet 5.6 and updated Claude’s constitution with multi-agent norms. Mistral announced its Discovery science team.",
-  "brief_zh": "OpenAI推出Voyager計劃讓夥伴搶先使用GPT-Ada，並釋出專用GPT-6.2 Cyber給經審核安全團隊，同時宣布多倫多辦公室。Anthropic發布Claude Opus/Sonnet 5.6並更新憲法加入多智能體規範。Mistral宣布Discovery科學團隊。",
-  "updated_at": "2026-12-22T16:35:01.779189+00:00"
+  "brief_en": "OpenAI expanded enterprise finance tools with GPT-6.3 Astra and mandated safety cases for all inference research. Anthropic's new Claude 5.6 models and constitution arrived alongside a METR report flagging gaps in internal agent monitoring. Google detailed its Gemini frontier recovery with Helium and Neon, while Mistral pushed science research.",
+  "brief_zh": "OpenAI 以 GPT-6.3 Astra 強化金融服務並強制所有推論研究須經安全案例；Anthropic 推出 Claude 5.6 與新憲法，METR 報告揭露內部代理監控漏洞。Google 詳述 Gemini 重回前沿的過程，Mistral 推進科學研究團隊。",
+  "updated_at": "2026-12-23T04:35:03.392604+00:00"
 }
