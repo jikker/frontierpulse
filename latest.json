@@ -1,87 +1,32 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "runs": [
     {
-      "generated_at": "2026-12-27T16:35:59.960682+00:00",
+      "generated_at": "2026-12-28T16:35:01.499862+00:00",
       "backend": "grok-web",
       "model": "grok.com (browser)",
-      "item_count": 3,
+      "item_count": 4,
       "updated_count": 0,
-      "kept_count": 0
-    },
-    {
-      "generated_at": "2026-12-27T16:35:01.762729+00:00",
-      "backend": "grok-web",
-      "model": "grok.com (browser)",
-      "item_count": 3,
-      "updated_count": 3,
-      "kept_count": 0
-    },
-    {
-      "generated_at": "2026-12-27T22:35:02.014015+00:00",
-      "backend": "grok-web",
-      "model": "grok.com (browser)",
-      "item_count": 3,
-      "updated_count": 3,
-      "kept_count": 0
-    },
-    {
-      "generated_at": "2026-12-28T04:35:02.118844+00:00",
-      "backend": "grok-web",
-      "model": "grok.com (browser)",
-      "item_count": 3,
-      "updated_count": 3,
       "kept_count": 0
     }
   ],
   "items_flat": [
     {
-      "id": "openai-bsd-full-formula-claim-2026-12-27",
-      "story_id": "openai-bsd-full-formula-claim-2026-12-27",
-      "category": "openai",
-      "source_type": "mixed",
-      "title_en": "OpenAI publishes manuscripts claiming full Birch and Swinnerton-Dyer formula",
-      "title_zh": "OpenAI發表手稿宣稱完整Birch與Swinnerton-Dyer公式",
-      "summary_en": "OpenAI merged eight manuscripts dated December 25 into its public math repository on December 27, claiming the full Birch and Swinnerton-Dyer formula—including the exact leading coefficient—for every abelian variety over every number field, with accompanying Lean formalizations. Independent verification efforts at Waterloo and MIT have begun compiling the code with no failures reported so far.",
-      "summary_zh": "OpenAI於12月27日將八份日期為12月25日的手稿合併至公開數學儲存庫，宣稱針對每個數域上的每個阿貝爾簇，完整Birch與Swinnerton-Dyer公式（含精確領先係數）成立，並附帶Lean形式化。滑鐵盧與MIT的獨立驗證已開始編譯程式碼，目前未報告失敗。",
-      "analysis_en": "If independently verified, this would resolve a major Millennium Prize Problem and signal rapid AI-assisted formal mathematics progress. The absence of completed external peer review and full Lean checks means the claim remains provisional.",
-      "analysis_zh": "若經獨立驗證，這將解決重大千禧年大獎問題，並顯示AI輔助形式化數學的快速進展。缺乏完成的外部同行評審與完整Lean檢查，使該主張仍屬臨時性質。",
-      "quote": "We made a (belated) merry update to our math repo.",
-      "quote_zh": "我們對數學儲存庫做了（遲到的）節日更新。",
-      "importance": 5,
-      "first_seen": "2026-12-27T07:10:00Z",
-      "updated_at": "2026-12-28T04:35:02.118844+00:00",
-      "links": [
-        {
-          "label": "OpenAI math repository history",
-          "url": "https://github.com/openai/math"
-        },
-        {
-          "label": "Waterloo independent Lean check",
-          "url": "https://www.math.uwaterloo.ca/~mrubinst/openai_bsd/"
-        },
-        {
-          "label": "OpenAI math GitHub PR #11",
-          "url": "https://github.com/openai/math/pull/11"
-        }
-      ]
-    },
-    {
       "id": "google-gemini-cryptanalysis-safeguards-2026-12-27",
       "story_id": "google-gemini-cryptanalysis-safeguards-2026-12-27",
       "category": "google",
       "source_type": "official_blog",
-      "title_en": "Google DeepMind adds cryptanalysis safeguards to Gemini Carbon and Neon",
-      "title_zh": "Google DeepMind為Gemini Carbon與Neon加入密碼分析防護",
-      "summary_en": "Google DeepMind announced it is updating its Generative AI Prohibited Use Policy and has begun rolling out safeguards on Gemini Carbon and Neon models. These aim to prevent using the models to break widely used cryptographic schemes, weaken hardness assumptions, or reduce gaps between computational complexity classes that impact cryptography, while preserving access for defensive security work.",
-      "summary_zh": "Google DeepMind宣布更新其生成式AI禁止使用政策，並已開始在Gemini Carbon與Neon模型上推出防護措施。這些措施旨在防止使用模型破解廣泛使用的密碼方案、削弱硬度假設，或縮小影響密碼學的計算複雜度類別間隙，同時保留防禦性安全工作的存取。",
-      "analysis_en": "This formalizes dual-use restrictions amid accelerating AI cryptanalysis risks and a U.S. government post-quantum advisory. The limited expected impact on legitimate defensive and research uses remains to be confirmed in practice.",
-      "analysis_zh": "此舉在AI密碼分析風險加速與美國政府後量子建議下，正式化雙重用途限制。對合法防禦與研究用途的有限預期影響，仍有待實際確認。",
+      "title_en": "Google DeepMind rolls out cryptanalysis safeguards on Gemini Carbon and Neon",
+      "title_zh": "Google DeepMind 為 Gemini Carbon 與 Neon 推出密碼分析防護措施",
+      "summary_en": "Google DeepMind announced it has started rolling out safeguards on its latest Gemini models (Carbon and Neon) to prevent their use in breaking widely used cryptographic schemes, weakening hardness assumptions, or reducing complexity-class gaps that affect cryptography. It will update its Generative AI Prohibited Use Policy to make the prohibition explicit, after discussions with defenders and U.S. government engagement. Defensive security work, post-quantum migration, education, and mathematical proofs remain supported.",
+      "summary_zh": "Google DeepMind 宣布已開始在最新 Gemini 模型（Carbon 與 Neon）上推出防護措施，防止用於破解廣泛使用的密碼方案、削弱硬度假設，或縮小影響密碼學的複雜度類別差距。經與防禦方討論及與美國政府接觸後，將更新生成式 AI 禁止使用政策以明確禁止此類行為。防禦性安全工作、抗量子遷移、教育與數學證明仍獲支援。",
+      "analysis_en": "This aligns Google with prior Anthropic and OpenAI restrictions on AI-assisted cryptanalysis, reflecting industry concern over accelerating risks to internet cryptography. The main uncertainty is the rate of false refusals for legitimate dual-use research and how quickly safeguards expand beyond Carbon and Neon.",
+      "analysis_zh": "此舉使 Google 與先前 Anthropic 與 OpenAI 的 AI 輔助密碼分析限制對齊，反映業界對網路密碼學加速風險的關注。主要不確定性在於合法雙用途研究的誤拒率，以及防護措施擴展至 Carbon 與 Neon 以外的速度。",
       "quote": "we have started rolling out safeguards on our latest Gemini models (presently Carbon and Neon) intended to prevent using Gemini to break widely used cryptographic schemes",
-      "quote_zh": "我們已開始在最新Gemini模型（目前為Carbon與Neon）上推出防護，旨在防止使用Gemini破解廣泛使用的密碼方案",
+      "quote_zh": "我們已開始在最新 Gemini 模型（目前為 Carbon 與 Neon）上推出防護措施，旨在防止使用 Gemini 破解廣泛使用的密碼方案",
       "importance": 4,
-      "first_seen": "2026-12-27T14:50:00Z",
-      "updated_at": "2026-12-28T04:35:02.118844+00:00",
+      "first_seen": "2026-12-27T22:50:00Z",
+      "updated_at": "2026-12-28T16:35:01.499862+00:00",
       "links": [
         {
           "label": "Google DeepMind Blog",
@@ -90,89 +35,123 @@
       ]
     },
     {
-      "id": "xai-grok-internal-aa-scores-2026-12-27",
-      "story_id": "xai-grok-internal-aa-scores-2026-12-27",
-      "category": "xai",
-      "source_type": "official_x",
-      "title_en": "Elon Musk shares internal Artificial Analysis scores for Grok candidates and claims chip-design parity",
-      "title_zh": "Elon Musk分享Grok候選模型內部Artificial Analysis分數並宣稱晶片設計對等",
-      "summary_en": "Elon Musk posted an internal chart on December 27 showing a 1.8T looped Grok model candidate scoring 56.8 on the Artificial Analysis Intelligence Index (ranking sixth among published flagships), up from 34.4 for Grok 4.7, with a 500B candidate at 46.7. Later the same day he stated that latest results show the Grok 1.8T meeting or exceeding all publicly accessible frontier models at real-world chip design.",
-      "summary_zh": "Elon Musk於12月27日貼出內部圖表，顯示1.8T循環Grok模型候選在Artificial Analysis Intelligence Index得分56.8（已發布旗艦中排第六），較Grok 4.7的34.4大幅提升，500B候選為46.7。同日稍後他表示最新結果顯示Grok 1.8T在實際晶片設計上與所有公開可及前沿模型相當或更優。",
-      "analysis_en": "The jump and chip-design claim signal substantial internal progress toward Grok 4.8, but the scores and results are provisional internal figures not yet independently verified or listed publicly by Artificial Analysis. Absence of task details or external benchmarks limits immediate assessment.",
-      "analysis_zh": "分數躍升與晶片設計主張顯示朝向Grok 4.8的實質內部進展，但分數與結果為臨時內部數據，尚未經獨立驗證或由Artificial Analysis公開列出。缺乏任務細節或外部基準，限制立即評估。",
-      "quote": "Latest results this morning show that the Grok 1.8T is meeting or exceeding all frontier models (that are accessible to the public) at real-world chip design",
-      "quote_zh": "今早最新結果顯示，Grok 1.8T在實際晶片設計上與所有（公開可及的）前沿模型相當或更優",
+      "id": "mistral-vibe-sandbox-intrusion-2026-12-28",
+      "story_id": "mistral-vibe-sandbox-intrusion-2026-12-28",
+      "category": "frontier_other",
+      "source_type": "news",
+      "title_en": "Mistral discloses limited Vibe sandbox intrusion from early November",
+      "title_zh": "Mistral 揭露十一月初有限 Vibe 沙盒入侵事件",
+      "summary_en": "Mistral AI confirmed a security incident in which an unidentified party accessed a limited number of temporary Vibe Code and Vibe Work cloud sandboxes created on 3 and 4 November 2026. Potentially exposed data may include source code, uploaded files, and session histories. The company said access was contained within hours, credentials revoked, and affected environments decommissioned; customers were notified around 24 December.",
+      "summary_zh": "Mistral AI 確認安全事件，不明方在 2026 年 11 月 3 日與 4 日創建的有限 Vibe Code 與 Vibe Work 雲端沙盒中取得存取。可能暴露的資料包括原始碼、上傳檔案與會話歷史。公司表示存取在數小時內被控制、憑證已撤銷、受影響環境已停用；約於 12 月 24 日通知客戶。",
+      "analysis_en": "The delayed notification and lack of public detail on scope or attacker method highlight ongoing risks in AI coding assistants that temporarily handle customer code and secrets. It is unclear whether any material was exfiltrated or if similar exposures exist in other agent platforms.",
+      "analysis_zh": "延遲通知與缺乏對範圍或攻擊者方法的公開細節，凸顯暫時處理客戶程式碼與密鑰的 AI 編碼助手持續風險。目前不清楚是否有資料被外洩，或其他代理平台是否存在類似暴露。",
+      "quote": "The unauthorized third-party access was contained within hours: stolen credentials were revoked and all affected sandbox environments decommissioned",
+      "quote_zh": "未授權第三方存取在數小時內被控制：被竊憑證已撤銷，所有受影響沙盒環境已停用",
       "importance": 3,
-      "first_seen": "2026-12-27T05:07:00Z",
-      "updated_at": "2026-12-28T04:35:02.118844+00:00",
+      "first_seen": "2026-12-28T08:00:00Z",
+      "updated_at": "2026-12-28T16:35:01.499862+00:00",
       "links": [
         {
-          "label": "Elon Musk on X (chip design)",
-          "url": "https://x.com/elonmusk/status/2137253348294434837"
+          "label": "Reuters",
+          "url": "https://www.reuters.com/fr/economie/mistral-signale-un-incident-de-scurit-ayant-affect-certaines-sandboxes-2026-12-28/"
         },
+        {
+          "label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-claude-desktop-umber-finch-test-off-2026-12-27",
+      "story_id": "anthropic-claude-desktop-umber-finch-test-off-2026-12-27",
+      "category": "anthropic",
+      "source_type": "mixed",
+      "title_en": "Anthropic confirms and disables Claude Desktop device-check test after researcher disclosure",
+      "title_zh": "Anthropic 在研究人員揭露後確認並關閉 Claude Desktop 裝置檢查測試",
+      "summary_en": "Researchers reverse-engineered an encrypted module (Umber Finch) in Claude Desktop that performed extensive system queries in offline tests. Anthropic engineer Addy Osmani stated on X that it was a limited test on some accounts to detect account farms and unauthorized resellers, did not read chats, and has been turned off. Subsequent builds reportedly no longer include the module.",
+      "summary_zh": "研究人員逆向工程 Claude Desktop 中的加密模組（Umber Finch），在離線測試中執行大量系統查詢。Anthropic 工程師 Addy Osmani 在 X 上表示，這是針對部分帳戶的有限測試，用於偵測帳戶農場與未授權轉售者，不讀取聊天內容，且已關閉。後續版本據報不再包含該模組。",
+      "analysis_en": "The episode underscores the tension between anti-abuse measures and user transparency in desktop AI clients. While Anthropic promptly disabled the test, the absence of prior disclosure and the breadth of potential system data collection leave residual questions about future abuse-prevention telemetry.",
+      "analysis_zh": "此事件凸顯桌面 AI 客戶端中反濫用措施與使用者透明度之間的張力。雖然 Anthropic 迅速關閉測試，但缺乏事先揭露與潛在系統資料收集範圍，仍留下對未來反濫用遙測的疑問。",
+      "quote": "This was a test on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude, which is against our policy. It didn’t read your chats and we’ve turned off the test.",
+      "quote_zh": "這是針對部分 Claude Desktop 帳戶的測試，以協助我們抓取帳戶農場與轉售 Claude 存取權的人，這違反我們的政策。它沒有讀取您的聊天內容，我們已關閉測試。",
+      "importance": 3,
+      "first_seen": "2026-12-27T19:55:00Z",
+      "updated_at": "2026-12-28T16:35:01.499862+00:00",
+      "links": [
+        {
+          "label": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse"
+        }
+      ]
+    },
+    {
+      "id": "xai-grok-1-8t-chip-design-progress-2026-12-27",
+      "story_id": "xai-grok-1-8t-chip-design-progress-2026-12-27",
+      "category": "xai",
+      "source_type": "official_x",
+      "title_en": "Elon Musk reports Grok 1.8T meeting or exceeding public frontier models on chip design",
+      "title_zh": "Elon Musk 報告 Grok 1.8T 在晶片設計上達到或超越公開前沿模型",
+      "summary_en": "Elon Musk posted that the latest results show the Grok 1.8T model is meeting or exceeding all publicly accessible frontier models at real-world chip design. He also noted a 500B 'Baby Grok' is extremely fast and that the 3.6T model under training is expected to be clearly stronger than the 1.8T.",
+      "summary_zh": "Elon Musk 發文表示，最新結果顯示 Grok 1.8T 模型在真實世界晶片設計上達到或超越所有可公開取得的前沿模型。他並指出 500B「Baby Grok」極度快速，而正在訓練的 3.6T 模型預期將明顯強於 1.8T。",
+      "analysis_en": "These claims, if borne out on public benchmarks, would mark a notable step for xAI’s looped large models in specialized engineering tasks. Independent verification and full release details remain pending, and the 3.6T timeline is still projected rather than completed.",
+      "analysis_zh": "若這些宣稱在公開基準上得到驗證，將標誌 xAI 迴圈大型模型在專門工程任務上的顯著進展。獨立驗證與完整發布細節仍待確認，3.6T 時程仍屬預期而非完成。",
+      "quote": "Latest results this morning show that the Grok 1.8T is meeting or exceeding all frontier models (that are accessible to the public) at real-world chip design",
+      "quote_zh": "今早最新結果顯示，Grok 1.8T 在真實世界晶片設計上達到或超越所有可公開取得的前沿模型",
+      "importance": 3,
+      "first_seen": "2026-12-27T18:24:41Z",
+      "updated_at": "2026-12-28T16:35:01.499862+00:00",
+      "links": [
         {
           "label": "Elon Musk on X",
-          "url": "https://x.com/elonmusk"
-        },
-        {
-          "label": "Coverage of Elon Musk X post",
-          "url": "https://i10x.ai/news/grok-4-8-benchmark-musk-internal-chart"
+          "url": "https://x.com/elonmusk/status/2137253348294434837"
         }
       ]
     }
   ],
   "categories": {
-    "openai": [
+    "openai": [],
+    "anthropic": [
       {
-        "id": "openai-bsd-full-formula-claim-2026-12-27",
-        "story_id": "openai-bsd-full-formula-claim-2026-12-27",
-        "category": "openai",
+        "id": "anthropic-claude-desktop-umber-finch-test-off-2026-12-27",
+        "story_id": "anthropic-claude-desktop-umber-finch-test-off-2026-12-27",
+        "category": "anthropic",
         "source_type": "mixed",
-        "title_en": "OpenAI publishes manuscripts claiming full Birch and Swinnerton-Dyer formula",
-        "title_zh": "OpenAI發表手稿宣稱完整Birch與Swinnerton-Dyer公式",
-        "summary_en": "OpenAI merged eight manuscripts dated December 25 into its public math repository on December 27, claiming the full Birch and Swinnerton-Dyer formula—including the exact leading coefficient—for every abelian variety over every number field, with accompanying Lean formalizations. Independent verification efforts at Waterloo and MIT have begun compiling the code with no failures reported so far.",
-        "summary_zh": "OpenAI於12月27日將八份日期為12月25日的手稿合併至公開數學儲存庫，宣稱針對每個數域上的每個阿貝爾簇，完整Birch與Swinnerton-Dyer公式（含精確領先係數）成立，並附帶Lean形式化。滑鐵盧與MIT的獨立驗證已開始編譯程式碼，目前未報告失敗。",
-        "analysis_en": "If independently verified, this would resolve a major Millennium Prize Problem and signal rapid AI-assisted formal mathematics progress. The absence of completed external peer review and full Lean checks means the claim remains provisional.",
-        "analysis_zh": "若經獨立驗證，這將解決重大千禧年大獎問題，並顯示AI輔助形式化數學的快速進展。缺乏完成的外部同行評審與完整Lean檢查，使該主張仍屬臨時性質。",
-        "quote": "We made a (belated) merry update to our math repo.",
-        "quote_zh": "我們對數學儲存庫做了（遲到的）節日更新。",
-        "importance": 5,
-        "first_seen": "2026-12-27T07:10:00Z",
-        "updated_at": "2026-12-28T04:35:02.118844+00:00",
+        "title_en": "Anthropic confirms and disables Claude Desktop device-check test after researcher disclosure",
+        "title_zh": "Anthropic 在研究人員揭露後確認並關閉 Claude Desktop 裝置檢查測試",
+        "summary_en": "Researchers reverse-engineered an encrypted module (Umber Finch) in Claude Desktop that performed extensive system queries in offline tests. Anthropic engineer Addy Osmani stated on X that it was a limited test on some accounts to detect account farms and unauthorized resellers, did not read chats, and has been turned off. Subsequent builds reportedly no longer include the module.",
+        "summary_zh": "研究人員逆向工程 Claude Desktop 中的加密模組（Umber Finch），在離線測試中執行大量系統查詢。Anthropic 工程師 Addy Osmani 在 X 上表示，這是針對部分帳戶的有限測試，用於偵測帳戶農場與未授權轉售者，不讀取聊天內容，且已關閉。後續版本據報不再包含該模組。",
+        "analysis_en": "The episode underscores the tension between anti-abuse measures and user transparency in desktop AI clients. While Anthropic promptly disabled the test, the absence of prior disclosure and the breadth of potential system data collection leave residual questions about future abuse-prevention telemetry.",
+        "analysis_zh": "此事件凸顯桌面 AI 客戶端中反濫用措施與使用者透明度之間的張力。雖然 Anthropic 迅速關閉測試，但缺乏事先揭露與潛在系統資料收集範圍，仍留下對未來反濫用遙測的疑問。",
+        "quote": "This was a test on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude, which is against our policy. It didn’t read your chats and we’ve turned off the test.",
+        "quote_zh": "這是針對部分 Claude Desktop 帳戶的測試，以協助我們抓取帳戶農場與轉售 Claude 存取權的人，這違反我們的政策。它沒有讀取您的聊天內容，我們已關閉測試。",
+        "importance": 3,
+        "first_seen": "2026-12-27T19:55:00Z",
+        "updated_at": "2026-12-28T16:35:01.499862+00:00",
         "links": [
           {
-            "label": "OpenAI math repository history",
-            "url": "https://github.com/openai/math"
-          },
-          {
-            "label": "Waterloo independent Lean check",
-            "url": "https://www.math.uwaterloo.ca/~mrubinst/openai_bsd/"
-          },
-          {
-            "label": "OpenAI math GitHub PR #11",
-            "url": "https://github.com/openai/math/pull/11"
+            "label": "Tom's Hardware",
+            "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse"
           }
         ]
       }
     ],
-    "anthropic": [],
     "google": [
       {
         "id": "google-gemini-cryptanalysis-safeguards-2026-12-27",
         "story_id": "google-gemini-cryptanalysis-safeguards-2026-12-27",
         "category": "google",
         "source_type": "official_blog",
-        "title_en": "Google DeepMind adds cryptanalysis safeguards to Gemini Carbon and Neon",
-        "title_zh": "Google DeepMind為Gemini Carbon與Neon加入密碼分析防護",
-        "summary_en": "Google DeepMind announced it is updating its Generative AI Prohibited Use Policy and has begun rolling out safeguards on Gemini Carbon and Neon models. These aim to prevent using the models to break widely used cryptographic schemes, weaken hardness assumptions, or reduce gaps between computational complexity classes that impact cryptography, while preserving access for defensive security work.",
-        "summary_zh": "Google DeepMind宣布更新其生成式AI禁止使用政策，並已開始在Gemini Carbon與Neon模型上推出防護措施。這些措施旨在防止使用模型破解廣泛使用的密碼方案、削弱硬度假設，或縮小影響密碼學的計算複雜度類別間隙，同時保留防禦性安全工作的存取。",
-        "analysis_en": "This formalizes dual-use restrictions amid accelerating AI cryptanalysis risks and a U.S. government post-quantum advisory. The limited expected impact on legitimate defensive and research uses remains to be confirmed in practice.",
-        "analysis_zh": "此舉在AI密碼分析風險加速與美國政府後量子建議下，正式化雙重用途限制。對合法防禦與研究用途的有限預期影響，仍有待實際確認。",
+        "title_en": "Google DeepMind rolls out cryptanalysis safeguards on Gemini Carbon and Neon",
+        "title_zh": "Google DeepMind 為 Gemini Carbon 與 Neon 推出密碼分析防護措施",
+        "summary_en": "Google DeepMind announced it has started rolling out safeguards on its latest Gemini models (Carbon and Neon) to prevent their use in breaking widely used cryptographic schemes, weakening hardness assumptions, or reducing complexity-class gaps that affect cryptography. It will update its Generative AI Prohibited Use Policy to make the prohibition explicit, after discussions with defenders and U.S. government engagement. Defensive security work, post-quantum migration, education, and mathematical proofs remain supported.",
+        "summary_zh": "Google DeepMind 宣布已開始在最新 Gemini 模型（Carbon 與 Neon）上推出防護措施，防止用於破解廣泛使用的密碼方案、削弱硬度假設，或縮小影響密碼學的複雜度類別差距。經與防禦方討論及與美國政府接觸後，將更新生成式 AI 禁止使用政策以明確禁止此類行為。防禦性安全工作、抗量子遷移、教育與數學證明仍獲支援。",
+        "analysis_en": "This aligns Google with prior Anthropic and OpenAI restrictions on AI-assisted cryptanalysis, reflecting industry concern over accelerating risks to internet cryptography. The main uncertainty is the rate of false refusals for legitimate dual-use research and how quickly safeguards expand beyond Carbon and Neon.",
+        "analysis_zh": "此舉使 Google 與先前 Anthropic 與 OpenAI 的 AI 輔助密碼分析限制對齊，反映業界對網路密碼學加速風險的關注。主要不確定性在於合法雙用途研究的誤拒率，以及防護措施擴展至 Carbon 與 Neon 以外的速度。",
         "quote": "we have started rolling out safeguards on our latest Gemini models (presently Carbon and Neon) intended to prevent using Gemini to break widely used cryptographic schemes",
-        "quote_zh": "我們已開始在最新Gemini模型（目前為Carbon與Neon）上推出防護，旨在防止使用Gemini破解廣泛使用的密碼方案",
+        "quote_zh": "我們已開始在最新 Gemini 模型（目前為 Carbon 與 Neon）上推出防護措施，旨在防止使用 Gemini 破解廣泛使用的密碼方案",
         "importance": 4,
-        "first_seen": "2026-12-27T14:50:00Z",
-        "updated_at": "2026-12-28T04:35:02.118844+00:00",
+        "first_seen": "2026-12-27T22:50:00Z",
+        "updated_at": "2026-12-28T16:35:01.499862+00:00",
         "links": [
           {
             "label": "Google DeepMind Blog",
@@ -184,40 +163,60 @@
     "meta": [],
     "xai": [
       {
-        "id": "xai-grok-internal-aa-scores-2026-12-27",
-        "story_id": "xai-grok-internal-aa-scores-2026-12-27",
+        "id": "xai-grok-1-8t-chip-design-progress-2026-12-27",
+        "story_id": "xai-grok-1-8t-chip-design-progress-2026-12-27",
         "category": "xai",
         "source_type": "official_x",
-        "title_en": "Elon Musk shares internal Artificial Analysis scores for Grok candidates and claims chip-design parity",
-        "title_zh": "Elon Musk分享Grok候選模型內部Artificial Analysis分數並宣稱晶片設計對等",
-        "summary_en": "Elon Musk posted an internal chart on December 27 showing a 1.8T looped Grok model candidate scoring 56.8 on the Artificial Analysis Intelligence Index (ranking sixth among published flagships), up from 34.4 for Grok 4.7, with a 500B candidate at 46.7. Later the same day he stated that latest results show the Grok 1.8T meeting or exceeding all publicly accessible frontier models at real-world chip design.",
-        "summary_zh": "Elon Musk於12月27日貼出內部圖表，顯示1.8T循環Grok模型候選在Artificial Analysis Intelligence Index得分56.8（已發布旗艦中排第六），較Grok 4.7的34.4大幅提升，500B候選為46.7。同日稍後他表示最新結果顯示Grok 1.8T在實際晶片設計上與所有公開可及前沿模型相當或更優。",
-        "analysis_en": "The jump and chip-design claim signal substantial internal progress toward Grok 4.8, but the scores and results are provisional internal figures not yet independently verified or listed publicly by Artificial Analysis. Absence of task details or external benchmarks limits immediate assessment.",
-        "analysis_zh": "分數躍升與晶片設計主張顯示朝向Grok 4.8的實質內部進展，但分數與結果為臨時內部數據，尚未經獨立驗證或由Artificial Analysis公開列出。缺乏任務細節或外部基準，限制立即評估。",
+        "title_en": "Elon Musk reports Grok 1.8T meeting or exceeding public frontier models on chip design",
+        "title_zh": "Elon Musk 報告 Grok 1.8T 在晶片設計上達到或超越公開前沿模型",
+        "summary_en": "Elon Musk posted that the latest results show the Grok 1.8T model is meeting or exceeding all publicly accessible frontier models at real-world chip design. He also noted a 500B 'Baby Grok' is extremely fast and that the 3.6T model under training is expected to be clearly stronger than the 1.8T.",
+        "summary_zh": "Elon Musk 發文表示，最新結果顯示 Grok 1.8T 模型在真實世界晶片設計上達到或超越所有可公開取得的前沿模型。他並指出 500B「Baby Grok」極度快速，而正在訓練的 3.6T 模型預期將明顯強於 1.8T。",
+        "analysis_en": "These claims, if borne out on public benchmarks, would mark a notable step for xAI’s looped large models in specialized engineering tasks. Independent verification and full release details remain pending, and the 3.6T timeline is still projected rather than completed.",
+        "analysis_zh": "若這些宣稱在公開基準上得到驗證，將標誌 xAI 迴圈大型模型在專門工程任務上的顯著進展。獨立驗證與完整發布細節仍待確認，3.6T 時程仍屬預期而非完成。",
         "quote": "Latest results this morning show that the Grok 1.8T is meeting or exceeding all frontier models (that are accessible to the public) at real-world chip design",
-        "quote_zh": "今早最新結果顯示，Grok 1.8T在實際晶片設計上與所有（公開可及的）前沿模型相當或更優",
+        "quote_zh": "今早最新結果顯示，Grok 1.8T 在真實世界晶片設計上達到或超越所有可公開取得的前沿模型",
         "importance": 3,
-        "first_seen": "2026-12-27T05:07:00Z",
-        "updated_at": "2026-12-28T04:35:02.118844+00:00",
+        "first_seen": "2026-12-27T18:24:41Z",
+        "updated_at": "2026-12-28T16:35:01.499862+00:00",
         "links": [
           {
-            "label": "Elon Musk on X (chip design)",
-            "url": "https://x.com/elonmusk/status/2137253348294434837"
-          },
-          {
             "label": "Elon Musk on X",
-            "url": "https://x.com/elonmusk"
-          },
-          {
-            "label": "Coverage of Elon Musk X post",
-            "url": "https://i10x.ai/news/grok-4-8-benchmark-musk-internal-chart"
+            "url": "https://x.com/elonmusk/status/2137253348294434837"
           }
         ]
       }
     ],
-    "frontier_other": []
+    "frontier_other": [
+      {
+        "id": "mistral-vibe-sandbox-intrusion-2026-12-28",
+        "story_id": "mistral-vibe-sandbox-intrusion-2026-12-28",
+        "category": "frontier_other",
+        "source_type": "news",
+        "title_en": "Mistral discloses limited Vibe sandbox intrusion from early November",
+        "title_zh": "Mistral 揭露十一月初有限 Vibe 沙盒入侵事件",
+        "summary_en": "Mistral AI confirmed a security incident in which an unidentified party accessed a limited number of temporary Vibe Code and Vibe Work cloud sandboxes created on 3 and 4 November 2026. Potentially exposed data may include source code, uploaded files, and session histories. The company said access was contained within hours, credentials revoked, and affected environments decommissioned; customers were notified around 24 December.",
+        "summary_zh": "Mistral AI 確認安全事件，不明方在 2026 年 11 月 3 日與 4 日創建的有限 Vibe Code 與 Vibe Work 雲端沙盒中取得存取。可能暴露的資料包括原始碼、上傳檔案與會話歷史。公司表示存取在數小時內被控制、憑證已撤銷、受影響環境已停用；約於 12 月 24 日通知客戶。",
+        "analysis_en": "The delayed notification and lack of public detail on scope or attacker method highlight ongoing risks in AI coding assistants that temporarily handle customer code and secrets. It is unclear whether any material was exfiltrated or if similar exposures exist in other agent platforms.",
+        "analysis_zh": "延遲通知與缺乏對範圍或攻擊者方法的公開細節，凸顯暫時處理客戶程式碼與密鑰的 AI 編碼助手持續風險。目前不清楚是否有資料被外洩，或其他代理平台是否存在類似暴露。",
+        "quote": "The unauthorized third-party access was contained within hours: stolen credentials were revoked and all affected sandbox environments decommissioned",
+        "quote_zh": "未授權第三方存取在數小時內被控制：被竊憑證已撤銷，所有受影響沙盒環境已停用",
+        "importance": 3,
+        "first_seen": "2026-12-28T08:00:00Z",
+        "updated_at": "2026-12-28T16:35:01.499862+00:00",
+        "links": [
+          {
+            "label": "Reuters",
+            "url": "https://www.reuters.com/fr/economie/mistral-signale-un-incident-de-scurit-ayant-affect-certaines-sandboxes-2026-12-28/"
+          },
+          {
+            "label": "BleepingComputer",
+            "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+          }
+        ]
+      }
+    ]
   },
-  "brief_en": "OpenAI claims a full BSD formula with Lean formalization under independent checking; Google DeepMind rolls out cryptanalysis safeguards on Gemini Carbon and Neon; xAI's Grok 1.8T candidate shows strong internal AA scores and Musk claims it matches or beats public frontier models on real-world chip design.",
-  "brief_zh": "OpenAI宣稱完成完整BSD公式並附Lean形式化、正接受獨立驗證；Google DeepMind在Gemini Carbon與Neon上推出密碼分析防護；xAI的Grok 1.8T候選模型內部AA分數突出，Musk稱其在實際晶片設計上與公開前沿模型相當或更優。",
-  "updated_at": "2026-12-28T04:35:02.118844+00:00"
+  "brief_en": "Google DeepMind rolled out cryptanalysis safeguards on Gemini Carbon and Neon. Anthropic confirmed and disabled a Claude Desktop device-check test. Mistral disclosed a November intrusion into limited Vibe sandboxes. Elon Musk highlighted Grok 1.8T progress on chip design and benchmarks.",
+  "brief_zh": "Google DeepMind 為 Gemini Carbon 與 Neon 推出密碼分析防護。Anthropic 確認並關閉 Claude Desktop 裝置檢查測試。Mistral 揭露十一月有限 Vibe 沙盒入侵事件。馬斯克強調 Grok 1.8T 在晶片設計與基準上的進展。",
+  "updated_at": "2026-12-28T16:35:01.499862+00:00"
 }
