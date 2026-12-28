@@ -8,6 +8,14 @@
       "item_count": 4,
       "updated_count": 0,
       "kept_count": 0
+    },
+    {
+      "generated_at": "2026-12-28T22:35:02.417496+00:00",
+      "backend": "grok-web",
+      "model": "grok.com (browser)",
+      "item_count": 6,
+      "updated_count": 4,
+      "kept_count": 0
     }
   ],
   "items_flat": [
@@ -17,20 +25,43 @@
       "category": "google",
       "source_type": "official_blog",
       "title_en": "Google DeepMind rolls out cryptanalysis safeguards on Gemini Carbon and Neon",
-      "title_zh": "Google DeepMind 為 Gemini Carbon 與 Neon 推出密碼分析防護措施",
-      "summary_en": "Google DeepMind announced it has started rolling out safeguards on its latest Gemini models (Carbon and Neon) to prevent their use in breaking widely used cryptographic schemes, weakening hardness assumptions, or reducing complexity-class gaps that affect cryptography. It will update its Generative AI Prohibited Use Policy to make the prohibition explicit, after discussions with defenders and U.S. government engagement. Defensive security work, post-quantum migration, education, and mathematical proofs remain supported.",
-      "summary_zh": "Google DeepMind 宣布已開始在最新 Gemini 模型（Carbon 與 Neon）上推出防護措施，防止用於破解廣泛使用的密碼方案、削弱硬度假設，或縮小影響密碼學的複雜度類別差距。經與防禦方討論及與美國政府接觸後，將更新生成式 AI 禁止使用政策以明確禁止此類行為。防禦性安全工作、抗量子遷移、教育與數學證明仍獲支援。",
-      "analysis_en": "This aligns Google with prior Anthropic and OpenAI restrictions on AI-assisted cryptanalysis, reflecting industry concern over accelerating risks to internet cryptography. The main uncertainty is the rate of false refusals for legitimate dual-use research and how quickly safeguards expand beyond Carbon and Neon.",
-      "analysis_zh": "此舉使 Google 與先前 Anthropic 與 OpenAI 的 AI 輔助密碼分析限制對齊，反映業界對網路密碼學加速風險的關注。主要不確定性在於合法雙用途研究的誤拒率，以及防護措施擴展至 Carbon 與 Neon 以外的速度。",
-      "quote": "we have started rolling out safeguards on our latest Gemini models (presently Carbon and Neon) intended to prevent using Gemini to break widely used cryptographic schemes",
-      "quote_zh": "我們已開始在最新 Gemini 模型（目前為 Carbon 與 Neon）上推出防護措施，旨在防止使用 Gemini 破解廣泛使用的密碼方案",
+      "title_zh": "Google DeepMind 在 Gemini Carbon 與 Neon 推出密碼分析防護",
+      "summary_en": "Google DeepMind announced it has started rolling out safeguards on its latest Gemini models (presently Carbon and Neon) to prevent their use in breaking widely used cryptographic schemes, weakening hardness assumptions, or reducing complexity-class gaps that impact cryptography. It is also updating its Generative AI Prohibited Use Policy to make this explicit, while stating that defensive post-quantum migration, security reviews, education, and mathematical proof work remain supported.",
+      "summary_zh": "Google DeepMind 宣布已開始在最新 Gemini 模型（目前為 Carbon 與 Neon）推出防護措施，防止用於破解廣泛使用的密碼方案、削弱硬度假設，或縮小影響密碼學的複雜度類別差距。同時將更新生成式 AI 禁止使用政策以明確禁止此類行為，並表示防禦性後量子遷移、安全審查、教育與數學證明工作仍受支持。",
+      "analysis_en": "This aligns Google with prior Anthropic and OpenAI restrictions on AI-assisted cryptanalysis, reflecting industry concern over accelerating risks to internet cryptography following the December 2 U.S. advisory on post-quantum migration. The main uncertainty is the rate of false-positive refusals on legitimate dual-use research.",
+      "analysis_zh": "此舉使 Google 與先前 Anthropic 及 OpenAI 對 AI 輔助密碼分析的限制對齊，反映產業對 AI 加速互聯網密碼風險的擔憂（呼應 12 月 2 日美國後量子遷移建議）。主要不確定性在於對合法雙用途研究的誤拒率。",
+      "quote": "we have started rolling out safeguards on our latest Gemini models (presently Carbon and Neon) intended to prevent using Gemini to break widely used cryptographic schemes, weaken hardness assumptions underlying cryptography, or reduce the gap between computational complexity classes in ways that impact cryptography.",
+      "quote_zh": "我們已開始在最新 Gemini 模型（目前為 Carbon 與 Neon）推出防護措施，旨在防止使用 Gemini 破解廣泛使用的密碼方案、削弱密碼學底層的硬度假設，或以影響密碼學的方式縮小計算複雜度類別之間的差距。",
       "importance": 4,
       "first_seen": "2026-12-27T22:50:00Z",
-      "updated_at": "2026-12-28T16:35:01.499862+00:00",
+      "updated_at": "2026-12-28T22:35:02.417496+00:00",
       "links": [
         {
           "label": "Google DeepMind Blog",
           "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+        }
+      ]
+    },
+    {
+      "id": "openai-bsd-full-formula-claim-2026-12-27",
+      "story_id": "openai-bsd-full-formula-claim-2026-12-27",
+      "category": "openai",
+      "source_type": "mixed",
+      "title_en": "OpenAI publishes manuscripts claiming full Birch and Swinnerton-Dyer formula",
+      "title_zh": "OpenAI 發布手稿宣稱完整 Birch and Swinnerton-Dyer 公式",
+      "summary_en": "OpenAI merged eight manuscripts dated 25 December (family 387, ~2,478 pages) with Lean formalizations into its public openai/math repository on 27 December, claiming the full Birch and Swinnerton-Dyer formula (rank equality plus exact leading coefficient) for abelian varieties over number fields, extending its earlier rank-only claim for elliptic curves over the rationals. The work is credited to an internal model and has not yet undergone independent peer review.",
+      "summary_zh": "OpenAI 於 12 月 27 日將八份日期為 12 月 25 日的手稿（family 387，約 2,478 頁）連同 Lean 形式化證明合併至公開的 openai/math 儲存庫，宣稱對數域上的阿貝爾簇證明完整 Birch and Swinnerton-Dyer 公式（秩等式加上精確領先係數），延伸先前僅針對有理數上橢圓曲線的秩聲稱。該工作歸功於內部模型，尚未經過獨立同儕審查。",
+      "analysis_en": "If verified, this would represent a rapid AI-assisted advance on a Millennium Prize problem, but the absence of independent mathematical review and the internal origin of the model leave the claim provisional. Lean checks provide partial formal verification but do not substitute for expert scrutiny.",
+      "analysis_zh": "若獲驗證，這將代表 AI 輔助在千禧年大獎問題上的快速進展，但缺乏獨立數學審查與模型內部來源使聲稱仍屬臨時。Lean 檢查提供部分形式驗證，但無法取代專家審視。",
+      "quote": "",
+      "quote_zh": "",
+      "importance": 4,
+      "first_seen": "2026-12-27T07:10:00Z",
+      "updated_at": "2026-12-28T22:35:02.417496+00:00",
+      "links": [
+        {
+          "label": "OpenAI Math GitHub PR",
+          "url": "https://github.com/openai/math/pull/11"
         }
       ]
     },
@@ -40,17 +71,21 @@
       "category": "frontier_other",
       "source_type": "news",
       "title_en": "Mistral discloses limited Vibe sandbox intrusion from early November",
-      "title_zh": "Mistral 揭露十一月初有限 Vibe 沙盒入侵事件",
-      "summary_en": "Mistral AI confirmed a security incident in which an unidentified party accessed a limited number of temporary Vibe Code and Vibe Work cloud sandboxes created on 3 and 4 November 2026. Potentially exposed data may include source code, uploaded files, and session histories. The company said access was contained within hours, credentials revoked, and affected environments decommissioned; customers were notified around 24 December.",
-      "summary_zh": "Mistral AI 確認安全事件，不明方在 2026 年 11 月 3 日與 4 日創建的有限 Vibe Code 與 Vibe Work 雲端沙盒中取得存取。可能暴露的資料包括原始碼、上傳檔案與會話歷史。公司表示存取在數小時內被控制、憑證已撤銷、受影響環境已停用；約於 12 月 24 日通知客戶。",
-      "analysis_en": "The delayed notification and lack of public detail on scope or attacker method highlight ongoing risks in AI coding assistants that temporarily handle customer code and secrets. It is unclear whether any material was exfiltrated or if similar exposures exist in other agent platforms.",
-      "analysis_zh": "延遲通知與缺乏對範圍或攻擊者方法的公開細節，凸顯暫時處理客戶程式碼與密鑰的 AI 編碼助手持續風險。目前不清楚是否有資料被外洩，或其他代理平台是否存在類似暴露。",
+      "title_zh": "Mistral 披露 11 月初有限的 Vibe 沙盒入侵",
+      "summary_en": "Mistral AI confirmed a security incident in which an unidentified party accessed a limited number of temporary Vibe Code and Vibe Work cloud sandboxes created on 3 and 4 November 2026. Potentially exposed data may include source code, uploaded files, session histories, and credentials; the company said the access was contained within hours, credentials revoked, and affected sandboxes decommissioned, with customers notified by email on 24 December.",
+      "summary_zh": "Mistral AI 確認一起安全事件，不明人士存取了 2026 年 11 月 3 日與 4 日建立的有限數量臨時 Vibe Code 與 Vibe Work 雲端沙盒。可能暴露的資料包括原始碼、上傳檔案、會話歷史與憑證；公司表示存取在數小時內被遏制、憑證已撤銷、受影響沙盒已下線，並於 12 月 24 日以電子郵件通知客戶。",
+      "analysis_en": "The delayed notification and lack of public detail on scope or attacker method highlight ongoing risks in AI coding assistants that temporarily handle customer code and secrets. Independent verification of containment claims remains limited.",
+      "analysis_zh": "延遲通知與缺乏公開範圍或攻擊手法細節，突顯 AI 編碼助手暫時處理客戶程式碼與機密的持續風險。遏制聲稱的獨立驗證仍有限。",
       "quote": "The unauthorized third-party access was contained within hours: stolen credentials were revoked and all affected sandbox environments decommissioned",
       "quote_zh": "未授權第三方存取在數小時內被控制：被竊憑證已撤銷，所有受影響沙盒環境已停用",
       "importance": 3,
       "first_seen": "2026-12-28T08:00:00Z",
-      "updated_at": "2026-12-28T16:35:01.499862+00:00",
+      "updated_at": "2026-12-28T22:35:02.417496+00:00",
       "links": [
+        {
+          "label": "SecurityWeek",
+          "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/"
+        },
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/fr/economie/mistral-signale-un-incident-de-scurit-ayant-affect-certaines-sandboxes-2026-12-28/"
@@ -65,19 +100,23 @@
       "id": "anthropic-claude-desktop-umber-finch-test-off-2026-12-27",
       "story_id": "anthropic-claude-desktop-umber-finch-test-off-2026-12-27",
       "category": "anthropic",
-      "source_type": "mixed",
+      "source_type": "official_x",
       "title_en": "Anthropic confirms and disables Claude Desktop device-check test after researcher disclosure",
-      "title_zh": "Anthropic 在研究人員揭露後確認並關閉 Claude Desktop 裝置檢查測試",
-      "summary_en": "Researchers reverse-engineered an encrypted module (Umber Finch) in Claude Desktop that performed extensive system queries in offline tests. Anthropic engineer Addy Osmani stated on X that it was a limited test on some accounts to detect account farms and unauthorized resellers, did not read chats, and has been turned off. Subsequent builds reportedly no longer include the module.",
-      "summary_zh": "研究人員逆向工程 Claude Desktop 中的加密模組（Umber Finch），在離線測試中執行大量系統查詢。Anthropic 工程師 Addy Osmani 在 X 上表示，這是針對部分帳戶的有限測試，用於偵測帳戶農場與未授權轉售者，不讀取聊天內容，且已關閉。後續版本據報不再包含該模組。",
-      "analysis_en": "The episode underscores the tension between anti-abuse measures and user transparency in desktop AI clients. While Anthropic promptly disabled the test, the absence of prior disclosure and the breadth of potential system data collection leave residual questions about future abuse-prevention telemetry.",
-      "analysis_zh": "此事件凸顯桌面 AI 客戶端中反濫用措施與使用者透明度之間的張力。雖然 Anthropic 迅速關閉測試，但缺乏事先揭露與潛在系統資料收集範圍，仍留下對未來反濫用遙測的疑問。",
+      "title_zh": "Anthropic 確認並關閉 Claude Desktop 裝置檢查測試",
+      "summary_en": "Researchers reverse-engineered an encrypted module (Umber Finch) in Claude Desktop that performed extensive system queries in offline tests. Anthropic engineer Addy Osmani stated on X that it was a limited test on some accounts to detect account farms and resellers, did not read chats, and has been turned off; subsequent builds removed the module.",
+      "summary_zh": "研究人員逆向工程 Claude Desktop 中的加密模組（Umber Finch），離線測試顯示其執行大量系統查詢。Anthropic 工程師 Addy Osmani 在 X 上表示這是針對部分帳號的有限測試，用於偵測帳號農場與轉售者，並未讀取聊天內容，且已關閉；後續版本已移除該模組。",
+      "analysis_en": "The episode underscores the tension between anti-abuse measures and user transparency in desktop AI clients. While Anthropic promptly disabled the test, the absence of prior disclosure remains a transparency gap.",
+      "analysis_zh": "此事件突顯桌面 AI 客戶端中反濫用措施與用戶透明度之間的張力。雖然 Anthropic 迅速關閉測試，但事前未披露仍是透明度缺口。",
       "quote": "This was a test on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude, which is against our policy. It didn’t read your chats and we’ve turned off the test.",
-      "quote_zh": "這是針對部分 Claude Desktop 帳戶的測試，以協助我們抓取帳戶農場與轉售 Claude 存取權的人，這違反我們的政策。它沒有讀取您的聊天內容，我們已關閉測試。",
+      "quote_zh": "這是對部分 Claude Desktop 帳號的測試，幫助我們抓取帳號農場與轉售 Claude 存取權的人，這違反我們的政策。它沒有讀取你的聊天內容，我們已經關閉測試。",
       "importance": 3,
       "first_seen": "2026-12-27T19:55:00Z",
-      "updated_at": "2026-12-28T16:35:01.499862+00:00",
+      "updated_at": "2026-12-28T22:35:02.417496+00:00",
       "links": [
+        {
+          "label": "Addy Osmani on X (via reports)",
+          "url": "https://sysnote.net/news/claude-desktop-s-hidden-umber-finch-device-check-anthropic-s-addy-osmani-says-th"
+        },
         {
           "label": "Tom's Hardware",
           "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse"
@@ -90,44 +129,122 @@
       "category": "xai",
       "source_type": "official_x",
       "title_en": "Elon Musk reports Grok 1.8T meeting or exceeding public frontier models on chip design",
-      "title_zh": "Elon Musk 報告 Grok 1.8T 在晶片設計上達到或超越公開前沿模型",
-      "summary_en": "Elon Musk posted that the latest results show the Grok 1.8T model is meeting or exceeding all publicly accessible frontier models at real-world chip design. He also noted a 500B 'Baby Grok' is extremely fast and that the 3.6T model under training is expected to be clearly stronger than the 1.8T.",
-      "summary_zh": "Elon Musk 發文表示，最新結果顯示 Grok 1.8T 模型在真實世界晶片設計上達到或超越所有可公開取得的前沿模型。他並指出 500B「Baby Grok」極度快速，而正在訓練的 3.6T 模型預期將明顯強於 1.8T。",
-      "analysis_en": "These claims, if borne out on public benchmarks, would mark a notable step for xAI’s looped large models in specialized engineering tasks. Independent verification and full release details remain pending, and the 3.6T timeline is still projected rather than completed.",
-      "analysis_zh": "若這些宣稱在公開基準上得到驗證，將標誌 xAI 迴圈大型模型在專門工程任務上的顯著進展。獨立驗證與完整發布細節仍待確認，3.6T 時程仍屬預期而非完成。",
+      "title_zh": "Elon Musk 稱 Grok 1.8T 在晶片設計達到或超越公開前沿模型",
+      "summary_en": "Elon Musk posted that the latest results show the Grok 1.8T model is meeting or exceeding all publicly accessible frontier models at real-world chip design. He also noted a 500B 'Baby Grok' is extremely fast and that the 3.6T model under training is expected to further advance capabilities.",
+      "summary_zh": "Elon Musk 發文表示，最新結果顯示 Grok 1.8T 模型在真實世界晶片設計上達到或超越所有公開可及的前沿模型。他也提到 500B 的「Baby Grok」極快，且訓練中的 3.6T 模型預計將進一步提升能力。",
+      "analysis_en": "These claims, if borne out on public benchmarks, would mark a notable step for xAI’s looped large models in specialized engineering tasks. Independent verification and full release details remain pending.",
+      "analysis_zh": "若這些聲稱在公開基準上得到驗證，將標誌 xAI 迴圈大型模型在專業工程任務上的顯著進展。獨立驗證與完整發布細節仍待確認。",
       "quote": "Latest results this morning show that the Grok 1.8T is meeting or exceeding all frontier models (that are accessible to the public) at real-world chip design",
-      "quote_zh": "今早最新結果顯示，Grok 1.8T 在真實世界晶片設計上達到或超越所有可公開取得的前沿模型",
+      "quote_zh": "今早的最新結果顯示，Grok 1.8T 在實際晶片設計場景中的表現達到或超越了所有面向公眾開放的前沿模型。",
       "importance": 3,
       "first_seen": "2026-12-27T18:24:41Z",
-      "updated_at": "2026-12-28T16:35:01.499862+00:00",
+      "updated_at": "2026-12-28T22:35:02.417496+00:00",
       "links": [
+        {
+          "label": "Elon Musk on X",
+          "url": "https://x.com/elonmusk/status/2137416651914317937"
+        },
         {
           "label": "Elon Musk on X",
           "url": "https://x.com/elonmusk/status/2137253348294434837"
         }
       ]
+    },
+    {
+      "id": "openai-codex-cloud-iphone-preview-2026-12-28",
+      "story_id": "openai-codex-cloud-iphone-preview-2026-12-28",
+      "category": "openai",
+      "source_type": "official_x",
+      "title_en": "OpenAI adds live iPhone and iPad app previews to Codex Cloud",
+      "title_zh": "OpenAI 為 Codex Cloud 新增即時 iPhone 與 iPad App 預覽",
+      "summary_en": "OpenAI Developers announced that Codex Cloud now supports live interactive previews of iPhone and iPad apps directly alongside the chat, on desktop or mobile, with no Xcode setup required for the preview stage. Available to ChatGPT Plus, Pro, and Business users with Codex Cloud access; building, signing, and installing the native app still requires a Mac with Xcode.",
+      "summary_zh": "OpenAI Developers 宣布 Codex Cloud 現已支援直接在聊天旁即時互動預覽 iPhone 與 iPad App，桌面或行動端皆可，預覽階段無需設定 Xcode。適用於擁有 Codex Cloud 存取權的 ChatGPT Plus、Pro 與 Business 用戶；建置、簽署與安裝原生 App 仍需搭載 Xcode 的 Mac。",
+      "analysis_en": "This lowers the barrier to early-stage iOS prototyping from mobile devices, expanding Codex’s reach for non-Mac users in the iteration loop. The continued dependence on Xcode for final deployment limits how far the democratization extends.",
+      "analysis_zh": "這降低了從行動裝置進行早期 iOS 原型設計的門檻，擴大 Codex 在迭代迴圈中對非 Mac 用戶的觸及。最終部署仍依賴 Xcode，限制了民主化的範圍。",
+      "quote": "You can now build and preview iPhone apps from your iPhone. On desktop or mobile, describe the iOS app you want to build in Codex Cloud, interact with a live preview right alongside your chat, and iterate as you go. No Xcode setup required.",
+      "quote_zh": "你現在可以從你的 iPhone 建置與預覽 iPhone App。在桌面或行動端，在 Codex Cloud 中描述你想建置的 iOS App，在聊天旁與即時預覽互動，並持續迭代。無需設定 Xcode。",
+      "importance": 3,
+      "first_seen": "2026-12-28T18:38:00Z",
+      "updated_at": "2026-12-28T22:35:02.417496+00:00",
+      "links": [
+        {
+          "label": "OpenAI Developers on X",
+          "url": "https://x.com/OpenAIDevs/status/2137619269257191865"
+        }
+      ]
     }
   ],
   "categories": {
-    "openai": [],
+    "openai": [
+      {
+        "id": "openai-bsd-full-formula-claim-2026-12-27",
+        "story_id": "openai-bsd-full-formula-claim-2026-12-27",
+        "category": "openai",
+        "source_type": "mixed",
+        "title_en": "OpenAI publishes manuscripts claiming full Birch and Swinnerton-Dyer formula",
+        "title_zh": "OpenAI 發布手稿宣稱完整 Birch and Swinnerton-Dyer 公式",
+        "summary_en": "OpenAI merged eight manuscripts dated 25 December (family 387, ~2,478 pages) with Lean formalizations into its public openai/math repository on 27 December, claiming the full Birch and Swinnerton-Dyer formula (rank equality plus exact leading coefficient) for abelian varieties over number fields, extending its earlier rank-only claim for elliptic curves over the rationals. The work is credited to an internal model and has not yet undergone independent peer review.",
+        "summary_zh": "OpenAI 於 12 月 27 日將八份日期為 12 月 25 日的手稿（family 387，約 2,478 頁）連同 Lean 形式化證明合併至公開的 openai/math 儲存庫，宣稱對數域上的阿貝爾簇證明完整 Birch and Swinnerton-Dyer 公式（秩等式加上精確領先係數），延伸先前僅針對有理數上橢圓曲線的秩聲稱。該工作歸功於內部模型，尚未經過獨立同儕審查。",
+        "analysis_en": "If verified, this would represent a rapid AI-assisted advance on a Millennium Prize problem, but the absence of independent mathematical review and the internal origin of the model leave the claim provisional. Lean checks provide partial formal verification but do not substitute for expert scrutiny.",
+        "analysis_zh": "若獲驗證，這將代表 AI 輔助在千禧年大獎問題上的快速進展，但缺乏獨立數學審查與模型內部來源使聲稱仍屬臨時。Lean 檢查提供部分形式驗證，但無法取代專家審視。",
+        "quote": "",
+        "quote_zh": "",
+        "importance": 4,
+        "first_seen": "2026-12-27T07:10:00Z",
+        "updated_at": "2026-12-28T22:35:02.417496+00:00",
+        "links": [
+          {
+            "label": "OpenAI Math GitHub PR",
+            "url": "https://github.com/openai/math/pull/11"
+          }
+        ]
+      },
+      {
+        "id": "openai-codex-cloud-iphone-preview-2026-12-28",
+        "story_id": "openai-codex-cloud-iphone-preview-2026-12-28",
+        "category": "openai",
+        "source_type": "official_x",
+        "title_en": "OpenAI adds live iPhone and iPad app previews to Codex Cloud",
+        "title_zh": "OpenAI 為 Codex Cloud 新增即時 iPhone 與 iPad App 預覽",
+        "summary_en": "OpenAI Developers announced that Codex Cloud now supports live interactive previews of iPhone and iPad apps directly alongside the chat, on desktop or mobile, with no Xcode setup required for the preview stage. Available to ChatGPT Plus, Pro, and Business users with Codex Cloud access; building, signing, and installing the native app still requires a Mac with Xcode.",
+        "summary_zh": "OpenAI Developers 宣布 Codex Cloud 現已支援直接在聊天旁即時互動預覽 iPhone 與 iPad App，桌面或行動端皆可，預覽階段無需設定 Xcode。適用於擁有 Codex Cloud 存取權的 ChatGPT Plus、Pro 與 Business 用戶；建置、簽署與安裝原生 App 仍需搭載 Xcode 的 Mac。",
+        "analysis_en": "This lowers the barrier to early-stage iOS prototyping from mobile devices, expanding Codex’s reach for non-Mac users in the iteration loop. The continued dependence on Xcode for final deployment limits how far the democratization extends.",
+        "analysis_zh": "這降低了從行動裝置進行早期 iOS 原型設計的門檻，擴大 Codex 在迭代迴圈中對非 Mac 用戶的觸及。最終部署仍依賴 Xcode，限制了民主化的範圍。",
+        "quote": "You can now build and preview iPhone apps from your iPhone. On desktop or mobile, describe the iOS app you want to build in Codex Cloud, interact with a live preview right alongside your chat, and iterate as you go. No Xcode setup required.",
+        "quote_zh": "你現在可以從你的 iPhone 建置與預覽 iPhone App。在桌面或行動端，在 Codex Cloud 中描述你想建置的 iOS App，在聊天旁與即時預覽互動，並持續迭代。無需設定 Xcode。",
+        "importance": 3,
+        "first_seen": "2026-12-28T18:38:00Z",
+        "updated_at": "2026-12-28T22:35:02.417496+00:00",
+        "links": [
+          {
+            "label": "OpenAI Developers on X",
+            "url": "https://x.com/OpenAIDevs/status/2137619269257191865"
+          }
+        ]
+      }
+    ],
     "anthropic": [
       {
         "id": "anthropic-claude-desktop-umber-finch-test-off-2026-12-27",
         "story_id": "anthropic-claude-desktop-umber-finch-test-off-2026-12-27",
         "category": "anthropic",
-        "source_type": "mixed",
+        "source_type": "official_x",
         "title_en": "Anthropic confirms and disables Claude Desktop device-check test after researcher disclosure",
-        "title_zh": "Anthropic 在研究人員揭露後確認並關閉 Claude Desktop 裝置檢查測試",
-        "summary_en": "Researchers reverse-engineered an encrypted module (Umber Finch) in Claude Desktop that performed extensive system queries in offline tests. Anthropic engineer Addy Osmani stated on X that it was a limited test on some accounts to detect account farms and unauthorized resellers, did not read chats, and has been turned off. Subsequent builds reportedly no longer include the module.",
-        "summary_zh": "研究人員逆向工程 Claude Desktop 中的加密模組（Umber Finch），在離線測試中執行大量系統查詢。Anthropic 工程師 Addy Osmani 在 X 上表示，這是針對部分帳戶的有限測試，用於偵測帳戶農場與未授權轉售者，不讀取聊天內容，且已關閉。後續版本據報不再包含該模組。",
-        "analysis_en": "The episode underscores the tension between anti-abuse measures and user transparency in desktop AI clients. While Anthropic promptly disabled the test, the absence of prior disclosure and the breadth of potential system data collection leave residual questions about future abuse-prevention telemetry.",
-        "analysis_zh": "此事件凸顯桌面 AI 客戶端中反濫用措施與使用者透明度之間的張力。雖然 Anthropic 迅速關閉測試，但缺乏事先揭露與潛在系統資料收集範圍，仍留下對未來反濫用遙測的疑問。",
+        "title_zh": "Anthropic 確認並關閉 Claude Desktop 裝置檢查測試",
+        "summary_en": "Researchers reverse-engineered an encrypted module (Umber Finch) in Claude Desktop that performed extensive system queries in offline tests. Anthropic engineer Addy Osmani stated on X that it was a limited test on some accounts to detect account farms and resellers, did not read chats, and has been turned off; subsequent builds removed the module.",
+        "summary_zh": "研究人員逆向工程 Claude Desktop 中的加密模組（Umber Finch），離線測試顯示其執行大量系統查詢。Anthropic 工程師 Addy Osmani 在 X 上表示這是針對部分帳號的有限測試，用於偵測帳號農場與轉售者，並未讀取聊天內容，且已關閉；後續版本已移除該模組。",
+        "analysis_en": "The episode underscores the tension between anti-abuse measures and user transparency in desktop AI clients. While Anthropic promptly disabled the test, the absence of prior disclosure remains a transparency gap.",
+        "analysis_zh": "此事件突顯桌面 AI 客戶端中反濫用措施與用戶透明度之間的張力。雖然 Anthropic 迅速關閉測試，但事前未披露仍是透明度缺口。",
         "quote": "This was a test on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude, which is against our policy. It didn’t read your chats and we’ve turned off the test.",
-        "quote_zh": "這是針對部分 Claude Desktop 帳戶的測試，以協助我們抓取帳戶農場與轉售 Claude 存取權的人，這違反我們的政策。它沒有讀取您的聊天內容，我們已關閉測試。",
+        "quote_zh": "這是對部分 Claude Desktop 帳號的測試，幫助我們抓取帳號農場與轉售 Claude 存取權的人，這違反我們的政策。它沒有讀取你的聊天內容，我們已經關閉測試。",
         "importance": 3,
         "first_seen": "2026-12-27T19:55:00Z",
-        "updated_at": "2026-12-28T16:35:01.499862+00:00",
+        "updated_at": "2026-12-28T22:35:02.417496+00:00",
         "links": [
+          {
+            "label": "Addy Osmani on X (via reports)",
+            "url": "https://sysnote.net/news/claude-desktop-s-hidden-umber-finch-device-check-anthropic-s-addy-osmani-says-th"
+          },
           {
             "label": "Tom's Hardware",
             "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse"
@@ -142,16 +259,16 @@
         "category": "google",
         "source_type": "official_blog",
         "title_en": "Google DeepMind rolls out cryptanalysis safeguards on Gemini Carbon and Neon",
-        "title_zh": "Google DeepMind 為 Gemini Carbon 與 Neon 推出密碼分析防護措施",
-        "summary_en": "Google DeepMind announced it has started rolling out safeguards on its latest Gemini models (Carbon and Neon) to prevent their use in breaking widely used cryptographic schemes, weakening hardness assumptions, or reducing complexity-class gaps that affect cryptography. It will update its Generative AI Prohibited Use Policy to make the prohibition explicit, after discussions with defenders and U.S. government engagement. Defensive security work, post-quantum migration, education, and mathematical proofs remain supported.",
-        "summary_zh": "Google DeepMind 宣布已開始在最新 Gemini 模型（Carbon 與 Neon）上推出防護措施，防止用於破解廣泛使用的密碼方案、削弱硬度假設，或縮小影響密碼學的複雜度類別差距。經與防禦方討論及與美國政府接觸後，將更新生成式 AI 禁止使用政策以明確禁止此類行為。防禦性安全工作、抗量子遷移、教育與數學證明仍獲支援。",
-        "analysis_en": "This aligns Google with prior Anthropic and OpenAI restrictions on AI-assisted cryptanalysis, reflecting industry concern over accelerating risks to internet cryptography. The main uncertainty is the rate of false refusals for legitimate dual-use research and how quickly safeguards expand beyond Carbon and Neon.",
-        "analysis_zh": "此舉使 Google 與先前 Anthropic 與 OpenAI 的 AI 輔助密碼分析限制對齊，反映業界對網路密碼學加速風險的關注。主要不確定性在於合法雙用途研究的誤拒率，以及防護措施擴展至 Carbon 與 Neon 以外的速度。",
-        "quote": "we have started rolling out safeguards on our latest Gemini models (presently Carbon and Neon) intended to prevent using Gemini to break widely used cryptographic schemes",
-        "quote_zh": "我們已開始在最新 Gemini 模型（目前為 Carbon 與 Neon）上推出防護措施，旨在防止使用 Gemini 破解廣泛使用的密碼方案",
+        "title_zh": "Google DeepMind 在 Gemini Carbon 與 Neon 推出密碼分析防護",
+        "summary_en": "Google DeepMind announced it has started rolling out safeguards on its latest Gemini models (presently Carbon and Neon) to prevent their use in breaking widely used cryptographic schemes, weakening hardness assumptions, or reducing complexity-class gaps that impact cryptography. It is also updating its Generative AI Prohibited Use Policy to make this explicit, while stating that defensive post-quantum migration, security reviews, education, and mathematical proof work remain supported.",
+        "summary_zh": "Google DeepMind 宣布已開始在最新 Gemini 模型（目前為 Carbon 與 Neon）推出防護措施，防止用於破解廣泛使用的密碼方案、削弱硬度假設，或縮小影響密碼學的複雜度類別差距。同時將更新生成式 AI 禁止使用政策以明確禁止此類行為，並表示防禦性後量子遷移、安全審查、教育與數學證明工作仍受支持。",
+        "analysis_en": "This aligns Google with prior Anthropic and OpenAI restrictions on AI-assisted cryptanalysis, reflecting industry concern over accelerating risks to internet cryptography following the December 2 U.S. advisory on post-quantum migration. The main uncertainty is the rate of false-positive refusals on legitimate dual-use research.",
+        "analysis_zh": "此舉使 Google 與先前 Anthropic 及 OpenAI 對 AI 輔助密碼分析的限制對齊，反映產業對 AI 加速互聯網密碼風險的擔憂（呼應 12 月 2 日美國後量子遷移建議）。主要不確定性在於對合法雙用途研究的誤拒率。",
+        "quote": "we have started rolling out safeguards on our latest Gemini models (presently Carbon and Neon) intended to prevent using Gemini to break widely used cryptographic schemes, weaken hardness assumptions underlying cryptography, or reduce the gap between computational complexity classes in ways that impact cryptography.",
+        "quote_zh": "我們已開始在最新 Gemini 模型（目前為 Carbon 與 Neon）推出防護措施，旨在防止使用 Gemini 破解廣泛使用的密碼方案、削弱密碼學底層的硬度假設，或以影響密碼學的方式縮小計算複雜度類別之間的差距。",
         "importance": 4,
         "first_seen": "2026-12-27T22:50:00Z",
-        "updated_at": "2026-12-28T16:35:01.499862+00:00",
+        "updated_at": "2026-12-28T22:35:02.417496+00:00",
         "links": [
           {
             "label": "Google DeepMind Blog",
@@ -168,17 +285,21 @@
         "category": "xai",
         "source_type": "official_x",
         "title_en": "Elon Musk reports Grok 1.8T meeting or exceeding public frontier models on chip design",
-        "title_zh": "Elon Musk 報告 Grok 1.8T 在晶片設計上達到或超越公開前沿模型",
-        "summary_en": "Elon Musk posted that the latest results show the Grok 1.8T model is meeting or exceeding all publicly accessible frontier models at real-world chip design. He also noted a 500B 'Baby Grok' is extremely fast and that the 3.6T model under training is expected to be clearly stronger than the 1.8T.",
-        "summary_zh": "Elon Musk 發文表示，最新結果顯示 Grok 1.8T 模型在真實世界晶片設計上達到或超越所有可公開取得的前沿模型。他並指出 500B「Baby Grok」極度快速，而正在訓練的 3.6T 模型預期將明顯強於 1.8T。",
-        "analysis_en": "These claims, if borne out on public benchmarks, would mark a notable step for xAI’s looped large models in specialized engineering tasks. Independent verification and full release details remain pending, and the 3.6T timeline is still projected rather than completed.",
-        "analysis_zh": "若這些宣稱在公開基準上得到驗證，將標誌 xAI 迴圈大型模型在專門工程任務上的顯著進展。獨立驗證與完整發布細節仍待確認，3.6T 時程仍屬預期而非完成。",
+        "title_zh": "Elon Musk 稱 Grok 1.8T 在晶片設計達到或超越公開前沿模型",
+        "summary_en": "Elon Musk posted that the latest results show the Grok 1.8T model is meeting or exceeding all publicly accessible frontier models at real-world chip design. He also noted a 500B 'Baby Grok' is extremely fast and that the 3.6T model under training is expected to further advance capabilities.",
+        "summary_zh": "Elon Musk 發文表示，最新結果顯示 Grok 1.8T 模型在真實世界晶片設計上達到或超越所有公開可及的前沿模型。他也提到 500B 的「Baby Grok」極快，且訓練中的 3.6T 模型預計將進一步提升能力。",
+        "analysis_en": "These claims, if borne out on public benchmarks, would mark a notable step for xAI’s looped large models in specialized engineering tasks. Independent verification and full release details remain pending.",
+        "analysis_zh": "若這些聲稱在公開基準上得到驗證，將標誌 xAI 迴圈大型模型在專業工程任務上的顯著進展。獨立驗證與完整發布細節仍待確認。",
         "quote": "Latest results this morning show that the Grok 1.8T is meeting or exceeding all frontier models (that are accessible to the public) at real-world chip design",
-        "quote_zh": "今早最新結果顯示，Grok 1.8T 在真實世界晶片設計上達到或超越所有可公開取得的前沿模型",
+        "quote_zh": "今早的最新結果顯示，Grok 1.8T 在實際晶片設計場景中的表現達到或超越了所有面向公眾開放的前沿模型。",
         "importance": 3,
         "first_seen": "2026-12-27T18:24:41Z",
-        "updated_at": "2026-12-28T16:35:01.499862+00:00",
+        "updated_at": "2026-12-28T22:35:02.417496+00:00",
         "links": [
+          {
+            "label": "Elon Musk on X",
+            "url": "https://x.com/elonmusk/status/2137416651914317937"
+          },
           {
             "label": "Elon Musk on X",
             "url": "https://x.com/elonmusk/status/2137253348294434837"
@@ -193,17 +314,21 @@
         "category": "frontier_other",
         "source_type": "news",
         "title_en": "Mistral discloses limited Vibe sandbox intrusion from early November",
-        "title_zh": "Mistral 揭露十一月初有限 Vibe 沙盒入侵事件",
-        "summary_en": "Mistral AI confirmed a security incident in which an unidentified party accessed a limited number of temporary Vibe Code and Vibe Work cloud sandboxes created on 3 and 4 November 2026. Potentially exposed data may include source code, uploaded files, and session histories. The company said access was contained within hours, credentials revoked, and affected environments decommissioned; customers were notified around 24 December.",
-        "summary_zh": "Mistral AI 確認安全事件，不明方在 2026 年 11 月 3 日與 4 日創建的有限 Vibe Code 與 Vibe Work 雲端沙盒中取得存取。可能暴露的資料包括原始碼、上傳檔案與會話歷史。公司表示存取在數小時內被控制、憑證已撤銷、受影響環境已停用；約於 12 月 24 日通知客戶。",
-        "analysis_en": "The delayed notification and lack of public detail on scope or attacker method highlight ongoing risks in AI coding assistants that temporarily handle customer code and secrets. It is unclear whether any material was exfiltrated or if similar exposures exist in other agent platforms.",
-        "analysis_zh": "延遲通知與缺乏對範圍或攻擊者方法的公開細節，凸顯暫時處理客戶程式碼與密鑰的 AI 編碼助手持續風險。目前不清楚是否有資料被外洩，或其他代理平台是否存在類似暴露。",
+        "title_zh": "Mistral 披露 11 月初有限的 Vibe 沙盒入侵",
+        "summary_en": "Mistral AI confirmed a security incident in which an unidentified party accessed a limited number of temporary Vibe Code and Vibe Work cloud sandboxes created on 3 and 4 November 2026. Potentially exposed data may include source code, uploaded files, session histories, and credentials; the company said the access was contained within hours, credentials revoked, and affected sandboxes decommissioned, with customers notified by email on 24 December.",
+        "summary_zh": "Mistral AI 確認一起安全事件，不明人士存取了 2026 年 11 月 3 日與 4 日建立的有限數量臨時 Vibe Code 與 Vibe Work 雲端沙盒。可能暴露的資料包括原始碼、上傳檔案、會話歷史與憑證；公司表示存取在數小時內被遏制、憑證已撤銷、受影響沙盒已下線，並於 12 月 24 日以電子郵件通知客戶。",
+        "analysis_en": "The delayed notification and lack of public detail on scope or attacker method highlight ongoing risks in AI coding assistants that temporarily handle customer code and secrets. Independent verification of containment claims remains limited.",
+        "analysis_zh": "延遲通知與缺乏公開範圍或攻擊手法細節，突顯 AI 編碼助手暫時處理客戶程式碼與機密的持續風險。遏制聲稱的獨立驗證仍有限。",
         "quote": "The unauthorized third-party access was contained within hours: stolen credentials were revoked and all affected sandbox environments decommissioned",
         "quote_zh": "未授權第三方存取在數小時內被控制：被竊憑證已撤銷，所有受影響沙盒環境已停用",
         "importance": 3,
         "first_seen": "2026-12-28T08:00:00Z",
-        "updated_at": "2026-12-28T16:35:01.499862+00:00",
+        "updated_at": "2026-12-28T22:35:02.417496+00:00",
         "links": [
+          {
+            "label": "SecurityWeek",
+            "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/"
+          },
           {
             "label": "Reuters",
             "url": "https://www.reuters.com/fr/economie/mistral-signale-un-incident-de-scurit-ayant-affect-certaines-sandboxes-2026-12-28/"
@@ -216,7 +341,7 @@
       }
     ]
   },
-  "brief_en": "Google DeepMind rolled out cryptanalysis safeguards on Gemini Carbon and Neon. Anthropic confirmed and disabled a Claude Desktop device-check test. Mistral disclosed a November intrusion into limited Vibe sandboxes. Elon Musk highlighted Grok 1.8T progress on chip design and benchmarks.",
-  "brief_zh": "Google DeepMind 為 Gemini Carbon 與 Neon 推出密碼分析防護。Anthropic 確認並關閉 Claude Desktop 裝置檢查測試。Mistral 揭露十一月有限 Vibe 沙盒入侵事件。馬斯克強調 Grok 1.8T 在晶片設計與基準上的進展。",
-  "updated_at": "2026-12-28T16:35:01.499862+00:00"
+  "brief_en": "Google DeepMind rolled out cryptanalysis safeguards on Gemini Carbon and Neon. Anthropic disabled its Claude Desktop device-check test after researcher disclosure. Mistral confirmed a limited early-November Vibe sandbox intrusion. Elon Musk said Grok 1.8T matches or exceeds public frontier models on chip design. OpenAI published manuscripts claiming the full Birch and Swinnerton-Dyer formula, and Codex Cloud added live iPhone/iPad app previews.",
+  "brief_zh": "Google 對 Gemini Carbon 與 Neon 推出密碼分析防護；Anthropic 關閉 Claude Desktop 裝置檢查測試；Mistral 披露有限的 Vibe 沙盒入侵；Musk 稱 Grok 1.8T 在晶片設計達標或超越公開前沿模型；OpenAI 發布宣稱完整 BSD 猜想的手稿，Codex Cloud 新增即時 iPhone/iPad App 預覽。",
+  "updated_at": "2026-12-28T22:35:02.417496+00:00"
 }
