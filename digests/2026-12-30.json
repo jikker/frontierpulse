@@ -8,6 +8,14 @@
       "item_count": 4,
       "updated_count": 0,
       "kept_count": 0
+    },
+    {
+      "generated_at": "2026-12-29T22:35:01.984145+00:00",
+      "backend": "grok-web",
+      "model": "grok.com (browser)",
+      "item_count": 4,
+      "updated_count": 4,
+      "kept_count": 0
     }
   ],
   "items_flat": [
@@ -17,20 +25,24 @@
       "category": "google",
       "source_type": "official_blog",
       "title_en": "Google discloses intrusion that copied code from Gemini 4 Hydrogen and Carbon",
-      "title_zh": "Google揭露入侵事件，Gemini 4 Hydrogen與Carbon程式碼被複製",
-      "summary_en": "Google said an attacker exploited a vulnerability involving an employee credential on December 24–25 to obtain copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon in a standalone cloud testing environment. Security teams blocked access; the company reported no signs of model tampering, insider involvement, or access to customer, user, or training data, and no indication other models including unreleased ones were reached.",
-      "summary_zh": "Google表示，攻擊者於12月24至25日利用涉及員工憑證的漏洞，從獨立雲端測試環境取得Gemini 4 Hydrogen與Gemini 4 Carbon版本的程式碼副本。安全團隊已封鎖存取；公司稱無模型遭篡改、內部人員涉入，或客戶、用戶、訓練資料遭未授權存取的跡象，也無證據顯示其他模型（含未發布版本）被觸及。",
-      "analysis_en": "This is a material cybersecurity disclosure for a frontier lab, highlighting rising targeting of model code even in isolated test environments. While Google says core production systems and data were unaffected, the incident underscores the difficulty of protecting high-value AI intellectual property amid broader industry attempts at distillation and exfiltration.",
-      "analysis_zh": "這是前沿實驗室的重大資安揭露，顯示即使在隔離測試環境中，模型程式碼仍遭針對。Google稱生產系統與資料未受影響，但事件凸顯保護高價值AI智慧財產的難度，尤其在業界普遍出現蒸餾與外洩企圖的背景下。",
+      "title_zh": "Google 披露入侵事件：複製 Gemini 4 Hydrogen 與 Carbon 程式碼",
+      "summary_en": "On December 29, Google said an attacker exploited a vulnerability involving an employee credential on December 24–25 to obtain copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon in a standalone cloud testing environment. Security teams blocked access; Google reported no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data, nor to unreleased models, and said products continue to operate normally while working with law enforcement.",
+      "summary_zh": "12 月 29 日 Google 表示，攻擊者於 12 月 24–25 日利用涉及員工憑證的漏洞，從獨立雲端測試環境取得 Gemini 4 Hydrogen 與 Gemini 4 Carbon 版本的程式碼副本。安全團隊已阻擋存取；Google 稱未發現模型遭竄改、內部人員涉入，或未授權存取客戶、使用者或訓練資料，也未觸及未發布模型，產品運作正常，並正與執法單位調查。",
+      "analysis_en": "This is a material cybersecurity disclosure for a frontier lab, highlighting rising targeting of model code even in isolated test environments. While Google says core production systems and user data were unaffected, the lack of detail on whether weights were included and the broader pattern of attempted AI code exfiltration leave residual uncertainty about the full scope.",
+      "analysis_zh": "這是前沿實驗室的重大資安揭露，凸顯即使在隔離測試環境，模型程式碼也成為攻擊目標。Google 稱核心生產系統與使用者資料未受影響，但未說明是否包含權重，加上近期針對 AI 程式碼外洩的多起嘗試，仍留下範圍不明的不確定性。",
       "quote": "On December 24 and 25, 2026, Google experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models. The attacker exploited a vulnerability involving an employee credential to obtain copies of code from versions of two widely available AI models — Gemini 4 Hydrogen and Gemini 4 Carbon.",
-      "quote_zh": "2026年12月24日與25日，Google在託管Gemini模型的獨立雲端測試環境遭遇網路入侵。攻擊者利用涉及員工憑證的漏洞，取得兩個廣泛可用AI模型版本——Gemini 4 Hydrogen與Gemini 4 Carbon——的程式碼副本。",
+      "quote_zh": "2026 年 12 月 24 與 25 日，Google 遭遇針對獨立雲端測試環境（託管 Gemini 模型）的網路入侵。攻擊者利用涉及員工憑證的漏洞，取得兩個廣泛可用 AI 模型——Gemini 4 Hydrogen 與 Gemini 4 Carbon——版本的程式碼副本。",
       "importance": 5,
       "first_seen": "2026-12-29T16:35:02Z",
-      "updated_at": "2026-12-29T16:35:02.015484+00:00",
+      "updated_at": "2026-12-29T22:35:01.984145+00:00",
       "links": [
         {
           "label": "Google Blog",
           "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+        },
+        {
+          "label": "Reuters / Bloomberg coverage",
+          "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach"
         },
         {
           "label": "Reuters",
@@ -42,22 +54,26 @@
       "id": "anthropic-claude-fraud-test-removal-2026-12-29",
       "story_id": "anthropic-claude-fraud-test-removal-2026-12-29",
       "category": "anthropic",
-      "source_type": "official_blog",
+      "source_type": "product",
       "title_en": "Anthropic removes Claude Desktop fraud-prevention device check after user concerns",
-      "title_zh": "Anthropic在用戶關切後移除Claude Desktop防詐欺裝置檢查",
-      "summary_en": "Anthropic published a support article confirming it ran a fraud-prevention test (internally linked to Umber Finch) in Claude Desktop from December 15–27 on fewer than 10% of Free, Pro, Max, and Ultra accounts. The test collected certain device identifiers and hardware details but did not read chats, documents, or typed content; the company is deleting the data, has turned the test off, and is removing the code via app updates. It acknowledged the code was broader than required and caused confusion.",
-      "summary_zh": "Anthropic發布支援文章，確認於12月15至27日在Claude Desktop對不到10%的Free、Pro、Max與Ultra帳戶執行防詐欺測試（內部與Umber Finch相關）。測試收集特定裝置識別碼與硬體細節，但未讀取聊天、文件或輸入內容；公司正在刪除資料、已關閉測試，並透過應用更新移除程式碼。公司承認程式碼範圍超過所需並造成混淆。",
-      "analysis_en": "The episode highlights the tension between abuse prevention at scale and user trust in desktop AI clients. Anthropic’s limited scope and data-deletion commitment reduce immediate risk, but the lack of prior disclosure and the breadth of the code (as noted by reverse engineers) may reinforce skepticism about client-side checks among privacy-conscious users and enterprises.",
-      "analysis_zh": "此事件凸顯大規模濫用防制與使用者對桌面AI客戶端信任之間的張力。Anthropic的有限範圍與資料刪除承諾降低即時風險，但缺乏事前揭露加上程式碼範圍（逆向工程者指出）較廣，可能加劇注重隱私的用戶與企業對客戶端檢查的疑慮。",
-      "quote": "We've updated Claude Desktop to remove a recent fraud prevention test we ran across fewer than 10% of Free, Pro, Max, and Ultra accounts. We did not run this test on Team or Enterprise accounts. The test did not read your chats, documents, or anything you typed. Additionally, we are deleting the information collected as part of this test.",
-      "quote_zh": "我們已更新Claude Desktop，以移除最近在不到10%的Free、Pro、Max與Ultra帳戶上執行的防詐欺測試。我們未在Team或Enterprise帳戶執行此測試。測試未讀取您的聊天、文件或您輸入的任何內容。此外，我們正在刪除此測試所收集的資訊。",
+      "title_zh": "Anthropic 移除 Claude Desktop 防欺詐裝置檢查",
+      "summary_en": "Anthropic published a support article confirming it ran a fraud-prevention test (internally linked to Umber Finch) in Claude Desktop from December 15–27 on fewer than 10% of Free, Pro, Max, and Ultra accounts. The test collected certain device identifiers, hardware, security, network, and region details but did not read chats, documents, or typed input; Anthropic has turned it off for all users, is deleting collected data, and is removing the code via app updates (similar limited code existed in mobile apps and is also disabled).",
+      "summary_zh": "Anthropic 發布支援文章確認，12 月 15–27 日在 Claude Desktop 針對不到 10% 的 Free、Pro、Max、Ultra 帳戶進行防欺詐測試（內部稱為 Umber Finch）。測試收集部分裝置識別碼、硬體、安全、網路與地區資訊，但未讀取聊天、文件或輸入內容；公司已對所有使用者關閉測試、刪除收集資料，並透過應用更新移除程式碼（行動版也有類似有限程式碼，同樣已停用）。",
+      "analysis_en": "The episode highlights the tension between abuse prevention at scale and user trust in desktop AI clients. Anthropic’s limited scope and data-deletion commitment reduce immediate risk, yet the undisclosed nature of the test and residual mobile code leave questions about transparency standards for future safeguards.",
+      "analysis_zh": "此事件凸顯大規模濫用防禦與桌面 AI 客戶端使用者信任之間的張力。Anthropic 的有限範圍與資料刪除承諾降低即時風險，但測試未事先揭露以及行動端殘留程式碼，仍對未來防護的透明度標準留下疑問。",
+      "quote": "We've updated Claude Desktop to remove a recent fraud prevention test we ran across fewer than 10% of Free, Pro, Max, and Ultra accounts. We did not run this test on Team or Enterprise accounts. The test did not read your chats, documents, or anything you typed.",
+      "quote_zh": "我們已更新 Claude Desktop，以移除最近在少於 10% 的 Free、Pro、Max 與 Ultra 帳戶上運行的防欺詐測試。我們未在 Team 或 Enterprise 帳戶上運行此測試。該測試未讀取您的聊天、文件或您輸入的任何內容。",
       "importance": 4,
       "first_seen": "2026-12-29T16:35:02Z",
-      "updated_at": "2026-12-29T16:35:02.015484+00:00",
+      "updated_at": "2026-12-29T22:35:01.984145+00:00",
       "links": [
         {
           "label": "Anthropic Help Center",
           "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+        },
+        {
+          "label": "MacRumors coverage",
+          "url": "https://www.macrumors.com/2026/12/29/anthropic-removes-claude-spyware/"
         },
         {
           "label": "The Verge",
@@ -69,26 +85,30 @@
       "id": "openai-codex-cloud-iphone-previews-2026-12-28",
       "story_id": "openai-codex-cloud-iphone-previews-2026-12-28",
       "category": "openai",
-      "source_type": "official_x",
+      "source_type": "product",
       "title_en": "OpenAI adds live iPhone and iPad app previews to Codex Cloud",
-      "title_zh": "OpenAI在Codex Cloud加入iPhone與iPad應用即時預覽",
-      "summary_en": "OpenAI announced that Codex Cloud users on Plus, Pro, and Business plans can now describe an iOS app in chat (from desktop or mobile), interact with a live browser preview of the prototype, and iterate without an initial Xcode setup. Previews support a subset of SwiftUI for iPhone and iPad; building, signing, and installing a native app still requires a Mac with Xcode.",
-      "summary_zh": "OpenAI宣布，Plus、Pro與Business方案的Codex Cloud用戶現可在聊天中（桌面或行動裝置）描述iOS應用，並與原型的即時瀏覽器預覽互動、迭代，無需先設定Xcode。預覽支援iPhone與iPad的部分SwiftUI；建置、簽署與安裝原生應用仍需配備Xcode的Mac。",
-      "analysis_en": "This lowers the friction for early-stage iOS prototyping and expands Codex’s reach beyond desktop-centric workflows. The remaining Mac/Xcode dependency for shipping means it is primarily a discovery and iteration tool rather than a full end-to-end mobile development replacement.",
-      "analysis_zh": "這降低iOS早期原型開發的門檻，並擴展Codex超越以桌面為中心的工作流程。出貨仍需Mac/Xcode的依賴，意味它主要是發現與迭代工具，而非完整的端到端行動開發替代方案。",
+      "title_zh": "OpenAI 為 Codex Cloud 加入 iPhone 與 iPad 即時應用預覽",
+      "summary_en": "OpenAI announced that Codex Cloud users on Plus, Pro, and Business plans can now describe an iOS app in chat (from desktop or mobile), interact with a live browser preview of the prototype, and iterate without an initial Xcode setup. Previews support a subset of SwiftUI and open via a private link on the device of the environment owner; building, signing, and installing a native app still requires a Mac with Xcode.",
+      "summary_zh": "OpenAI 宣布，Plus、Pro 與 Business 方案的 Codex Cloud 使用者現可在聊天中（桌面或行動端）描述 iOS 應用，與原型即時瀏覽器預覽互動並迭代，無需先設定 Xcode。預覽支援部分 SwiftUI，並可透過環境擁有者裝置上的私人連結開啟；建置、簽章與安裝原生應用仍需配備 Xcode 的 Mac。",
+      "analysis_en": "This lowers the friction for early-stage iOS prototyping and expands Codex’s reach beyond desktop-centric workflows. The remaining Mac/Xcode dependency for shipping means it is primarily a design-and-iterate tool rather than a full end-to-end mobile development replacement.",
+      "analysis_zh": "這降低了早期 iOS 原型製作的門檻，並將 Codex 的觸及範圍擴展到桌面為中心的工作流程之外。出貨仍需 Mac/Xcode 依賴，代表它主要是設計與迭代工具，而非完整的端到端行動開發替代方案。",
       "quote": "You can now build and preview iPhone apps from your iPhone. On desktop or mobile, describe the iOS app you want to build in Codex Cloud, interact with a live preview right alongside your chat, and iterate as you go. No Xcode setup required.",
       "quote_zh": "你現在可以從你的iPhone建置並預覽iPhone應用。在桌面或行動裝置上，在Codex Cloud描述你想建置的iOS應用，與聊天旁的即時預覽互動，並持續迭代。無需Xcode設定。",
       "importance": 3,
       "first_seen": "2026-12-29T16:35:02Z",
-      "updated_at": "2026-12-29T16:35:02.015484+00:00",
+      "updated_at": "2026-12-29T22:35:01.984145+00:00",
       "links": [
         {
-          "label": "OpenAI Developers on X / community reports",
-          "url": "https://community.openai.com/t/build-and-preview-iphone-apps-from-your-iphone/1450446"
+          "label": "9to5Mac coverage",
+          "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/"
         },
         {
           "label": "SiliconANGLE",
           "url": "https://siliconangle.com/2026/12/28/openais-codex-cloud-adds-support-for-live-app-previews-on-iphones-and-ipads/"
+        },
+        {
+          "label": "OpenAI Developers on X / community reports",
+          "url": "https://community.openai.com/t/build-and-preview-iphone-apps-from-your-iphone/1450446"
         }
       ]
     },
@@ -98,16 +118,16 @@
       "category": "google",
       "source_type": "official_blog",
       "title_en": "Google DeepMind rolls out cryptanalysis safeguards on Gemini Carbon and Neon",
-      "title_zh": "Google DeepMind為Gemini Carbon與Neon推出密碼分析防護",
-      "summary_en": "Google DeepMind said it has started rolling out safeguards on Gemini Carbon and Neon intended to prevent use of the models to break widely used cryptographic schemes, weaken hardness assumptions, or reduce complexity-class gaps in ways that impact cryptography. The company is updating its Prohibited Use Policy accordingly; defensive work such as post-quantum migration, security reviews, and textbook study remains allowed.",
-      "summary_zh": "Google DeepMind表示已開始在Gemini Carbon與Neon推出防護，旨在防止模型被用於破解廣泛使用的密碼方案、削弱硬度假設，或以影響密碼學的方式縮減複雜度類別差距。公司正相應更新禁止使用政策；後量子遷移、安全審查與教科書式研究等防禦性工作仍獲允許。",
-      "analysis_en": "The move aligns Google with prior joint industry statements on post-quantum risks and mirrors restrictions seen at other labs. Effectiveness will depend on false-refusal rates for legitimate research; Google has not published quantitative evaluation of the safeguards.",
-      "analysis_zh": "此舉使Google與先前業界關於後量子風險的共同聲明一致，並與其他實驗室的限制相似。成效將取決於對合法研究的誤拒率；Google尚未公布防護措施的量化評估。",
+      "title_zh": "Google DeepMind 對 Gemini Carbon 與 Neon 上線密碼分析防護",
+      "summary_en": "Google DeepMind said it has started rolling out safeguards on Gemini Carbon and Neon intended to prevent use of the models to break widely used cryptographic schemes, weaken hardness assumptions, or reduce complexity-class gaps in ways that impact cryptography. Defensive work, post-quantum migration, textbook study, and mathematical proof generation remain supported; the lab expects only a limited number of very specific requests to be affected and is refining against false refusals.",
+      "summary_zh": "Google DeepMind 表示已開始在 Gemini Carbon 與 Neon 上部署防護，旨在防止利用模型破解廣泛使用的密碼方案、削弱其硬度假設，或以影響密碼學的方式縮小複雜度類別差距。防禦性工作、後量子遷移、教科書研究與數學證明生成仍獲支援；實驗室預期僅影響有限數量的非常具體請求，並持續優化以降低誤拒。",
+      "analysis_en": "The move aligns Google with prior joint industry statements on post-quantum risks and mirrors restrictions seen at other labs. Effectiveness will depend on false-refusal rates for legitimate defensive and research use, which Google has not yet quantified.",
+      "analysis_zh": "此舉使 Google 與先前業界對後量子風險的聯合聲明一致，並呼應其他實驗室的限制。成效將取決於對合法防禦與研究用途的誤拒率，而 Google 尚未公布具體數字。",
       "quote": "In line with this policy update, we have started rolling out safeguards on our latest Gemini models (presently Carbon and Neon) intended to prevent using Gemini to break widely used cryptographic schemes, weaken hardness assumptions underlying cryptography, or reduce the gap between computational complexity classes in ways that impact cryptography.",
-      "quote_zh": "配合此政策更新，我們已開始在最新的Gemini模型（目前為Carbon與Neon）推出防護，旨在防止使用Gemini破解廣泛使用的密碼方案、削弱密碼學所依賴的硬度假設，或以影響密碼學的方式縮減計算複雜度類別之間的差距。",
+      "quote_zh": "配合此政策更新，我們已開始在最新 Gemini 模型（目前為 Carbon 與 Neon）上部署防護，旨在防止利用 Gemini 破解廣泛使用的密碼方案、削弱密碼學底層硬度假設，或以影響密碼學的方式縮小計算複雜度類別之間的差距。",
       "importance": 3,
       "first_seen": "2026-12-29T16:35:02Z",
-      "updated_at": "2026-12-29T16:35:02.015484+00:00",
+      "updated_at": "2026-12-29T22:35:01.984145+00:00",
       "links": [
         {
           "label": "Google DeepMind Blog",
@@ -122,26 +142,30 @@
         "id": "openai-codex-cloud-iphone-previews-2026-12-28",
         "story_id": "openai-codex-cloud-iphone-previews-2026-12-28",
         "category": "openai",
-        "source_type": "official_x",
+        "source_type": "product",
         "title_en": "OpenAI adds live iPhone and iPad app previews to Codex Cloud",
-        "title_zh": "OpenAI在Codex Cloud加入iPhone與iPad應用即時預覽",
-        "summary_en": "OpenAI announced that Codex Cloud users on Plus, Pro, and Business plans can now describe an iOS app in chat (from desktop or mobile), interact with a live browser preview of the prototype, and iterate without an initial Xcode setup. Previews support a subset of SwiftUI for iPhone and iPad; building, signing, and installing a native app still requires a Mac with Xcode.",
-        "summary_zh": "OpenAI宣布，Plus、Pro與Business方案的Codex Cloud用戶現可在聊天中（桌面或行動裝置）描述iOS應用，並與原型的即時瀏覽器預覽互動、迭代，無需先設定Xcode。預覽支援iPhone與iPad的部分SwiftUI；建置、簽署與安裝原生應用仍需配備Xcode的Mac。",
-        "analysis_en": "This lowers the friction for early-stage iOS prototyping and expands Codex’s reach beyond desktop-centric workflows. The remaining Mac/Xcode dependency for shipping means it is primarily a discovery and iteration tool rather than a full end-to-end mobile development replacement.",
-        "analysis_zh": "這降低iOS早期原型開發的門檻，並擴展Codex超越以桌面為中心的工作流程。出貨仍需Mac/Xcode的依賴，意味它主要是發現與迭代工具，而非完整的端到端行動開發替代方案。",
+        "title_zh": "OpenAI 為 Codex Cloud 加入 iPhone 與 iPad 即時應用預覽",
+        "summary_en": "OpenAI announced that Codex Cloud users on Plus, Pro, and Business plans can now describe an iOS app in chat (from desktop or mobile), interact with a live browser preview of the prototype, and iterate without an initial Xcode setup. Previews support a subset of SwiftUI and open via a private link on the device of the environment owner; building, signing, and installing a native app still requires a Mac with Xcode.",
+        "summary_zh": "OpenAI 宣布，Plus、Pro 與 Business 方案的 Codex Cloud 使用者現可在聊天中（桌面或行動端）描述 iOS 應用，與原型即時瀏覽器預覽互動並迭代，無需先設定 Xcode。預覽支援部分 SwiftUI，並可透過環境擁有者裝置上的私人連結開啟；建置、簽章與安裝原生應用仍需配備 Xcode 的 Mac。",
+        "analysis_en": "This lowers the friction for early-stage iOS prototyping and expands Codex’s reach beyond desktop-centric workflows. The remaining Mac/Xcode dependency for shipping means it is primarily a design-and-iterate tool rather than a full end-to-end mobile development replacement.",
+        "analysis_zh": "這降低了早期 iOS 原型製作的門檻，並將 Codex 的觸及範圍擴展到桌面為中心的工作流程之外。出貨仍需 Mac/Xcode 依賴，代表它主要是設計與迭代工具，而非完整的端到端行動開發替代方案。",
         "quote": "You can now build and preview iPhone apps from your iPhone. On desktop or mobile, describe the iOS app you want to build in Codex Cloud, interact with a live preview right alongside your chat, and iterate as you go. No Xcode setup required.",
         "quote_zh": "你現在可以從你的iPhone建置並預覽iPhone應用。在桌面或行動裝置上，在Codex Cloud描述你想建置的iOS應用，與聊天旁的即時預覽互動，並持續迭代。無需Xcode設定。",
         "importance": 3,
         "first_seen": "2026-12-29T16:35:02Z",
-        "updated_at": "2026-12-29T16:35:02.015484+00:00",
+        "updated_at": "2026-12-29T22:35:01.984145+00:00",
         "links": [
           {
-            "label": "OpenAI Developers on X / community reports",
-            "url": "https://community.openai.com/t/build-and-preview-iphone-apps-from-your-iphone/1450446"
+            "label": "9to5Mac coverage",
+            "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/"
           },
           {
             "label": "SiliconANGLE",
             "url": "https://siliconangle.com/2026/12/28/openais-codex-cloud-adds-support-for-live-app-previews-on-iphones-and-ipads/"
+          },
+          {
+            "label": "OpenAI Developers on X / community reports",
+            "url": "https://community.openai.com/t/build-and-preview-iphone-apps-from-your-iphone/1450446"
           }
         ]
       }
@@ -151,22 +175,26 @@
         "id": "anthropic-claude-fraud-test-removal-2026-12-29",
         "story_id": "anthropic-claude-fraud-test-removal-2026-12-29",
         "category": "anthropic",
-        "source_type": "official_blog",
+        "source_type": "product",
         "title_en": "Anthropic removes Claude Desktop fraud-prevention device check after user concerns",
-        "title_zh": "Anthropic在用戶關切後移除Claude Desktop防詐欺裝置檢查",
-        "summary_en": "Anthropic published a support article confirming it ran a fraud-prevention test (internally linked to Umber Finch) in Claude Desktop from December 15–27 on fewer than 10% of Free, Pro, Max, and Ultra accounts. The test collected certain device identifiers and hardware details but did not read chats, documents, or typed content; the company is deleting the data, has turned the test off, and is removing the code via app updates. It acknowledged the code was broader than required and caused confusion.",
-        "summary_zh": "Anthropic發布支援文章，確認於12月15至27日在Claude Desktop對不到10%的Free、Pro、Max與Ultra帳戶執行防詐欺測試（內部與Umber Finch相關）。測試收集特定裝置識別碼與硬體細節，但未讀取聊天、文件或輸入內容；公司正在刪除資料、已關閉測試，並透過應用更新移除程式碼。公司承認程式碼範圍超過所需並造成混淆。",
-        "analysis_en": "The episode highlights the tension between abuse prevention at scale and user trust in desktop AI clients. Anthropic’s limited scope and data-deletion commitment reduce immediate risk, but the lack of prior disclosure and the breadth of the code (as noted by reverse engineers) may reinforce skepticism about client-side checks among privacy-conscious users and enterprises.",
-        "analysis_zh": "此事件凸顯大規模濫用防制與使用者對桌面AI客戶端信任之間的張力。Anthropic的有限範圍與資料刪除承諾降低即時風險，但缺乏事前揭露加上程式碼範圍（逆向工程者指出）較廣，可能加劇注重隱私的用戶與企業對客戶端檢查的疑慮。",
-        "quote": "We've updated Claude Desktop to remove a recent fraud prevention test we ran across fewer than 10% of Free, Pro, Max, and Ultra accounts. We did not run this test on Team or Enterprise accounts. The test did not read your chats, documents, or anything you typed. Additionally, we are deleting the information collected as part of this test.",
-        "quote_zh": "我們已更新Claude Desktop，以移除最近在不到10%的Free、Pro、Max與Ultra帳戶上執行的防詐欺測試。我們未在Team或Enterprise帳戶執行此測試。測試未讀取您的聊天、文件或您輸入的任何內容。此外，我們正在刪除此測試所收集的資訊。",
+        "title_zh": "Anthropic 移除 Claude Desktop 防欺詐裝置檢查",
+        "summary_en": "Anthropic published a support article confirming it ran a fraud-prevention test (internally linked to Umber Finch) in Claude Desktop from December 15–27 on fewer than 10% of Free, Pro, Max, and Ultra accounts. The test collected certain device identifiers, hardware, security, network, and region details but did not read chats, documents, or typed input; Anthropic has turned it off for all users, is deleting collected data, and is removing the code via app updates (similar limited code existed in mobile apps and is also disabled).",
+        "summary_zh": "Anthropic 發布支援文章確認，12 月 15–27 日在 Claude Desktop 針對不到 10% 的 Free、Pro、Max、Ultra 帳戶進行防欺詐測試（內部稱為 Umber Finch）。測試收集部分裝置識別碼、硬體、安全、網路與地區資訊，但未讀取聊天、文件或輸入內容；公司已對所有使用者關閉測試、刪除收集資料，並透過應用更新移除程式碼（行動版也有類似有限程式碼，同樣已停用）。",
+        "analysis_en": "The episode highlights the tension between abuse prevention at scale and user trust in desktop AI clients. Anthropic’s limited scope and data-deletion commitment reduce immediate risk, yet the undisclosed nature of the test and residual mobile code leave questions about transparency standards for future safeguards.",
+        "analysis_zh": "此事件凸顯大規模濫用防禦與桌面 AI 客戶端使用者信任之間的張力。Anthropic 的有限範圍與資料刪除承諾降低即時風險，但測試未事先揭露以及行動端殘留程式碼，仍對未來防護的透明度標準留下疑問。",
+        "quote": "We've updated Claude Desktop to remove a recent fraud prevention test we ran across fewer than 10% of Free, Pro, Max, and Ultra accounts. We did not run this test on Team or Enterprise accounts. The test did not read your chats, documents, or anything you typed.",
+        "quote_zh": "我們已更新 Claude Desktop，以移除最近在少於 10% 的 Free、Pro、Max 與 Ultra 帳戶上運行的防欺詐測試。我們未在 Team 或 Enterprise 帳戶上運行此測試。該測試未讀取您的聊天、文件或您輸入的任何內容。",
         "importance": 4,
         "first_seen": "2026-12-29T16:35:02Z",
-        "updated_at": "2026-12-29T16:35:02.015484+00:00",
+        "updated_at": "2026-12-29T22:35:01.984145+00:00",
         "links": [
           {
             "label": "Anthropic Help Center",
             "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+          },
+          {
+            "label": "MacRumors coverage",
+            "url": "https://www.macrumors.com/2026/12/29/anthropic-removes-claude-spyware/"
           },
           {
             "label": "The Verge",
@@ -182,20 +210,24 @@
         "category": "google",
         "source_type": "official_blog",
         "title_en": "Google discloses intrusion that copied code from Gemini 4 Hydrogen and Carbon",
-        "title_zh": "Google揭露入侵事件，Gemini 4 Hydrogen與Carbon程式碼被複製",
-        "summary_en": "Google said an attacker exploited a vulnerability involving an employee credential on December 24–25 to obtain copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon in a standalone cloud testing environment. Security teams blocked access; the company reported no signs of model tampering, insider involvement, or access to customer, user, or training data, and no indication other models including unreleased ones were reached.",
-        "summary_zh": "Google表示，攻擊者於12月24至25日利用涉及員工憑證的漏洞，從獨立雲端測試環境取得Gemini 4 Hydrogen與Gemini 4 Carbon版本的程式碼副本。安全團隊已封鎖存取；公司稱無模型遭篡改、內部人員涉入，或客戶、用戶、訓練資料遭未授權存取的跡象，也無證據顯示其他模型（含未發布版本）被觸及。",
-        "analysis_en": "This is a material cybersecurity disclosure for a frontier lab, highlighting rising targeting of model code even in isolated test environments. While Google says core production systems and data were unaffected, the incident underscores the difficulty of protecting high-value AI intellectual property amid broader industry attempts at distillation and exfiltration.",
-        "analysis_zh": "這是前沿實驗室的重大資安揭露，顯示即使在隔離測試環境中，模型程式碼仍遭針對。Google稱生產系統與資料未受影響，但事件凸顯保護高價值AI智慧財產的難度，尤其在業界普遍出現蒸餾與外洩企圖的背景下。",
+        "title_zh": "Google 披露入侵事件：複製 Gemini 4 Hydrogen 與 Carbon 程式碼",
+        "summary_en": "On December 29, Google said an attacker exploited a vulnerability involving an employee credential on December 24–25 to obtain copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon in a standalone cloud testing environment. Security teams blocked access; Google reported no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data, nor to unreleased models, and said products continue to operate normally while working with law enforcement.",
+        "summary_zh": "12 月 29 日 Google 表示，攻擊者於 12 月 24–25 日利用涉及員工憑證的漏洞，從獨立雲端測試環境取得 Gemini 4 Hydrogen 與 Gemini 4 Carbon 版本的程式碼副本。安全團隊已阻擋存取；Google 稱未發現模型遭竄改、內部人員涉入，或未授權存取客戶、使用者或訓練資料，也未觸及未發布模型，產品運作正常，並正與執法單位調查。",
+        "analysis_en": "This is a material cybersecurity disclosure for a frontier lab, highlighting rising targeting of model code even in isolated test environments. While Google says core production systems and user data were unaffected, the lack of detail on whether weights were included and the broader pattern of attempted AI code exfiltration leave residual uncertainty about the full scope.",
+        "analysis_zh": "這是前沿實驗室的重大資安揭露，凸顯即使在隔離測試環境，模型程式碼也成為攻擊目標。Google 稱核心生產系統與使用者資料未受影響，但未說明是否包含權重，加上近期針對 AI 程式碼外洩的多起嘗試，仍留下範圍不明的不確定性。",
         "quote": "On December 24 and 25, 2026, Google experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models. The attacker exploited a vulnerability involving an employee credential to obtain copies of code from versions of two widely available AI models — Gemini 4 Hydrogen and Gemini 4 Carbon.",
-        "quote_zh": "2026年12月24日與25日，Google在託管Gemini模型的獨立雲端測試環境遭遇網路入侵。攻擊者利用涉及員工憑證的漏洞，取得兩個廣泛可用AI模型版本——Gemini 4 Hydrogen與Gemini 4 Carbon——的程式碼副本。",
+        "quote_zh": "2026 年 12 月 24 與 25 日，Google 遭遇針對獨立雲端測試環境（託管 Gemini 模型）的網路入侵。攻擊者利用涉及員工憑證的漏洞，取得兩個廣泛可用 AI 模型——Gemini 4 Hydrogen 與 Gemini 4 Carbon——版本的程式碼副本。",
         "importance": 5,
         "first_seen": "2026-12-29T16:35:02Z",
-        "updated_at": "2026-12-29T16:35:02.015484+00:00",
+        "updated_at": "2026-12-29T22:35:01.984145+00:00",
         "links": [
           {
             "label": "Google Blog",
             "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+          },
+          {
+            "label": "Reuters / Bloomberg coverage",
+            "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach"
           },
           {
             "label": "Reuters",
@@ -209,16 +241,16 @@
         "category": "google",
         "source_type": "official_blog",
         "title_en": "Google DeepMind rolls out cryptanalysis safeguards on Gemini Carbon and Neon",
-        "title_zh": "Google DeepMind為Gemini Carbon與Neon推出密碼分析防護",
-        "summary_en": "Google DeepMind said it has started rolling out safeguards on Gemini Carbon and Neon intended to prevent use of the models to break widely used cryptographic schemes, weaken hardness assumptions, or reduce complexity-class gaps in ways that impact cryptography. The company is updating its Prohibited Use Policy accordingly; defensive work such as post-quantum migration, security reviews, and textbook study remains allowed.",
-        "summary_zh": "Google DeepMind表示已開始在Gemini Carbon與Neon推出防護，旨在防止模型被用於破解廣泛使用的密碼方案、削弱硬度假設，或以影響密碼學的方式縮減複雜度類別差距。公司正相應更新禁止使用政策；後量子遷移、安全審查與教科書式研究等防禦性工作仍獲允許。",
-        "analysis_en": "The move aligns Google with prior joint industry statements on post-quantum risks and mirrors restrictions seen at other labs. Effectiveness will depend on false-refusal rates for legitimate research; Google has not published quantitative evaluation of the safeguards.",
-        "analysis_zh": "此舉使Google與先前業界關於後量子風險的共同聲明一致，並與其他實驗室的限制相似。成效將取決於對合法研究的誤拒率；Google尚未公布防護措施的量化評估。",
+        "title_zh": "Google DeepMind 對 Gemini Carbon 與 Neon 上線密碼分析防護",
+        "summary_en": "Google DeepMind said it has started rolling out safeguards on Gemini Carbon and Neon intended to prevent use of the models to break widely used cryptographic schemes, weaken hardness assumptions, or reduce complexity-class gaps in ways that impact cryptography. Defensive work, post-quantum migration, textbook study, and mathematical proof generation remain supported; the lab expects only a limited number of very specific requests to be affected and is refining against false refusals.",
+        "summary_zh": "Google DeepMind 表示已開始在 Gemini Carbon 與 Neon 上部署防護，旨在防止利用模型破解廣泛使用的密碼方案、削弱其硬度假設，或以影響密碼學的方式縮小複雜度類別差距。防禦性工作、後量子遷移、教科書研究與數學證明生成仍獲支援；實驗室預期僅影響有限數量的非常具體請求，並持續優化以降低誤拒。",
+        "analysis_en": "The move aligns Google with prior joint industry statements on post-quantum risks and mirrors restrictions seen at other labs. Effectiveness will depend on false-refusal rates for legitimate defensive and research use, which Google has not yet quantified.",
+        "analysis_zh": "此舉使 Google 與先前業界對後量子風險的聯合聲明一致，並呼應其他實驗室的限制。成效將取決於對合法防禦與研究用途的誤拒率，而 Google 尚未公布具體數字。",
         "quote": "In line with this policy update, we have started rolling out safeguards on our latest Gemini models (presently Carbon and Neon) intended to prevent using Gemini to break widely used cryptographic schemes, weaken hardness assumptions underlying cryptography, or reduce the gap between computational complexity classes in ways that impact cryptography.",
-        "quote_zh": "配合此政策更新，我們已開始在最新的Gemini模型（目前為Carbon與Neon）推出防護，旨在防止使用Gemini破解廣泛使用的密碼方案、削弱密碼學所依賴的硬度假設，或以影響密碼學的方式縮減計算複雜度類別之間的差距。",
+        "quote_zh": "配合此政策更新，我們已開始在最新 Gemini 模型（目前為 Carbon 與 Neon）上部署防護，旨在防止利用 Gemini 破解廣泛使用的密碼方案、削弱密碼學底層硬度假設，或以影響密碼學的方式縮小計算複雜度類別之間的差距。",
         "importance": 3,
         "first_seen": "2026-12-29T16:35:02Z",
-        "updated_at": "2026-12-29T16:35:02.015484+00:00",
+        "updated_at": "2026-12-29T22:35:01.984145+00:00",
         "links": [
           {
             "label": "Google DeepMind Blog",
@@ -231,7 +263,7 @@
     "xai": [],
     "frontier_other": []
   },
-  "brief_en": "Google disclosed a Christmas cyber intrusion that copied code from Gemini 4 Hydrogen and Carbon; Anthropic removed a Claude Desktop fraud-prevention device check after backlash; OpenAI added live iPhone app previews in Codex Cloud; DeepMind rolled out cryptanalysis safeguards on Gemini Carbon and Neon.",
-  "brief_zh": "Google揭露聖誕期間測試環境遭入侵、Gemini 4 Hydrogen與Carbon程式碼被複製；Anthropic移除Claude Desktop防詐欺裝置檢查；OpenAI在Codex Cloud加入iPhone App即時預覽；DeepMind為Gemini Carbon與Neon推出密碼分析防護。",
-  "updated_at": "2026-12-29T16:35:02.015484+00:00"
+  "brief_en": "Security dominated the day: Google disclosed a Christmas intrusion that copied code from Gemini 4 Hydrogen and Carbon in a test environment, while Anthropic confirmed and removed a limited Claude Desktop fraud-prevention device check. OpenAI expanded Codex Cloud with live iPhone/iPad app previews; DeepMind rolled out cryptanalysis safeguards on Carbon and Neon.",
+  "brief_zh": "安全成主軸：Google 披露聖誕節入侵、複製 Gemini 4 Hydrogen 與 Carbon 測試環境程式碼；Anthropic 確認並移除有限範圍的 Claude Desktop 防欺詐裝置檢查。OpenAI 為 Codex Cloud 加入 iPhone/iPad 即時預覽；DeepMind 對 Carbon 與 Neon 上線密碼分析防護。",
+  "updated_at": "2026-12-29T22:35:01.984145+00:00"
 }
