@@ -1,0 +1,268 @@
+{
+  "date": "2026-12-31",
+  "runs": [
+    {
+      "generated_at": "2026-12-30T16:35:01.846298+00:00",
+      "backend": "grok-web",
+      "model": "grok.com (browser)",
+      "item_count": 5,
+      "updated_count": 0,
+      "kept_count": 0
+    }
+  ],
+  "items_flat": [
+    {
+      "id": "google-gemini-code-exfiltration-2026-12-29",
+      "story_id": "google-gemini-code-exfiltration-2026-12-29",
+      "category": "google",
+      "source_type": "official_blog",
+      "title_en": "Google discloses unauthorized exfiltration of Gemini 4 model code",
+      "title_zh": "Google 披露 Gemini 4 模型程式碼遭未授權外洩",
+      "summary_en": "On December 29 Google announced that an attacker exploited an employee credential vulnerability to copy code from Gemini 4 Hydrogen and Gemini 4 Carbon in a standalone cloud testing environment on December 24–25. The company blocked access, reported no signs of model tampering, customer data exposure, or access to unreleased models, and is working with law enforcement.",
+      "summary_zh": "Google 於 12 月 29 日宣布，攻擊者利用員工憑證相關漏洞，在 12 月 24–25 日從獨立雲端測試環境複製了 Gemini 4 Hydrogen 與 Gemini 4 Carbon 的程式碼。公司已阻斷存取，表示沒有模型遭竄改、客戶資料外洩或未發布模型遭存取的跡象，並正與執法單位合作調查。",
+      "analysis_en": "This is the first confirmed public disclosure of frontier model code exfiltration at a major lab in this period, underscoring that even isolated testing environments remain high-value targets. It remains unclear how much usable intellectual property left Google’s control and whether the incident will accelerate industry-wide hardening of model-hosting pipelines.",
+      "analysis_zh": "這是此期間主要實驗室首次公開確認前沿模型程式碼外洩，凸顯即使是隔離測試環境仍是高價值目標。目前尚不清楚有多少可用智慧財產離開 Google 控制，以及事件是否會加速業界強化模型託管流程。",
+      "quote": "On December 24 and 25, 2026, Google experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models. The attacker exploited a vulnerability involving an employee credential to obtain copies of code from versions of two widely available AI models — Gemini 4 Hydrogen and Gemini 4 Carbon.",
+      "quote_zh": "2026 年 12 月 24 與 25 日，Google 遭遇網路入侵，攻擊者進入託管 Gemini 模型的獨立雲端測試環境。攻擊者利用涉及員工憑證的漏洞，取得兩個廣泛可用 AI 模型——Gemini 4 Hydrogen 與 Gemini 4 Carbon——版本的程式碼副本。",
+      "importance": 5,
+      "first_seen": "2026-12-29T08:00:00Z",
+      "updated_at": "2026-12-30T16:35:01.846298+00:00",
+      "links": [
+        {
+          "label": "Google Blog",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-umber-finch-removal-2026-12-29",
+      "story_id": "anthropic-umber-finch-removal-2026-12-29",
+      "category": "anthropic",
+      "source_type": "product",
+      "title_en": "Anthropic removes Umber Finch fraud-prevention device scan from Claude",
+      "title_zh": "Anthropic 移除 Claude 的 Umber Finch 防詐裝置掃描",
+      "summary_en": "Anthropic updated its help center to confirm it has ended a fraud-prevention test that ran in Claude Desktop from December 15–27 on fewer than 10% of Free, Pro, Max, and Ultra accounts. The test collected hashed device identifiers, hardware, security, network, and region details but not chats or typed content; the company is deleting the data and has removed the code, with similar inactive code also present in iOS and Android apps.",
+      "summary_zh": "Anthropic 更新說明中心，確認已結束 12 月 15–27 日在 Claude Desktop 上對少於 10% Free、Pro、Max 與 Ultra 帳號進行的防詐測試。測試蒐集了雜湊裝置識別碼、硬體、安全、網路與地區資訊，但未讀取對話或輸入內容；公司正在刪除資料並已移除程式碼，iOS 與 Android 應用中也有類似已停用程式碼。",
+      "analysis_en": "The episode shows the tension between rapid anti-abuse measures and user trust when undisclosed client-side scanning is involved. Anthropic’s admission that the code was broader than required may shape how other labs disclose future device-integrity checks.",
+      "analysis_zh": "此事件凸顯快速反濫用措施與用戶信任之間的張力，尤其是在未事先披露的客戶端掃描情況下。Anthropic 承認程式碼範圍超出測試所需，可能影響其他實驗室未來如何披露裝置完整性檢查。",
+      "quote": "Preventing fraud is important, but with this test we added code to our app that led to confusion about what data we were collecting, and why. While our intention was only to gather limited data that would help us prevent abuse, this code was broader than the test required, and could have allowed for access to data that we did not collect.",
+      "quote_zh": "防止詐欺很重要，但透過這次測試，我們在應用中加入了導致用戶對我們蒐集哪些資料以及原因感到困惑的程式碼。雖然我們的意圖只是蒐集有限資料以協助防止濫用，但這段程式碼比測試所需更廣泛，且可能允許存取我們未蒐集的資料。",
+      "importance": 4,
+      "first_seen": "2026-12-29T08:52:00Z",
+      "updated_at": "2026-12-30T16:35:01.846298+00:00",
+      "links": [
+        {
+          "label": "Claude Help Center",
+          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+        }
+      ]
+    },
+    {
+      "id": "openai-codex-cloud-ios-previews-2026-12-28",
+      "story_id": "openai-codex-cloud-ios-previews-2026-12-28",
+      "category": "openai",
+      "source_type": "official_x",
+      "title_en": "OpenAI adds live iPhone and iPad app previews in Codex Cloud",
+      "title_zh": "OpenAI 在 Codex Cloud 加入 iPhone 與 iPad 應用即時預覽",
+      "summary_en": "OpenAI Developers announced on December 28 that ChatGPT Plus, Pro, and Business users with Codex Cloud access can now describe an iOS app and interact with a live browser-based SwiftUI preview alongside the chat, including from an iPhone. Building, signing, and installing a native app still requires a Mac with Xcode.",
+      "summary_zh": "OpenAI Developers 於 12 月 28 日宣布，擁有 Codex Cloud 權限的 ChatGPT Plus、Pro 與 Business 用戶現在可描述 iOS 應用，並在對話旁與基於瀏覽器的 SwiftUI 即時預覽互動，包括從 iPhone 操作。建置、簽署與安裝原生應用仍需 Mac 與 Xcode。",
+      "analysis_en": "The feature lowers the friction for early mobile prototyping but does not remove the Mac dependency for shipping. Its practical impact will depend on how well the limited SwiftUI subset matches real-device behavior for developers iterating on the go.",
+      "analysis_zh": "此功能降低早期行動原型開發的門檻，但並未移除發布時對 Mac 的依賴。實際影響將取決於有限的 SwiftUI 子集與真實裝置行為的吻合程度，尤其是開發者在移動中迭代時。",
+      "quote": "You can now build and preview iPhone apps from your iPhone 📱 On desktop or mobile, describe the iOS app you want to build in Codex Cloud, interact with a live preview right alongside your chat, and iterate as you go. No Xcode setup required.",
+      "quote_zh": "你現在可以從 iPhone 建置並預覽 iPhone 應用 📱 在桌面或行動裝置上，於 Codex Cloud 描述你想建置的 iOS 應用，在對話旁與即時預覽互動，並邊做邊調整。無需先設定 Xcode。",
+      "importance": 3,
+      "first_seen": "2026-12-28T18:38:00Z",
+      "updated_at": "2026-12-30T16:35:01.846298+00:00",
+      "links": [
+        {
+          "label": "OpenAI Developers on X",
+          "url": "https://x.com/OpenAIDevs/status/2137619257206976604"
+        }
+      ]
+    },
+    {
+      "id": "openai-foundation-1b-grants-2026-12-30",
+      "story_id": "openai-foundation-1b-grants-2026-12-30",
+      "category": "openai",
+      "source_type": "news",
+      "title_en": "OpenAI Foundation reaches $1 billion grant commitments ahead of schedule",
+      "title_zh": "OpenAI 基金會提前達成 10 億美元補助承諾",
+      "summary_en": "The Financial Times reported on December 30 that the OpenAI Foundation has signed more than $1 billion in grant agreements with over 200 organizations, three months ahead of its March 2027 target set in March 2026. About one-third has been disbursed so far, with major allocations including over $100 million for Alzheimer’s AI research.",
+      "summary_zh": "金融時報 12 月 30 日報導，OpenAI 基金會已與超過 200 個組織簽署超過 10 億美元補助協議，較 2026 年 3 月設定的 2027 年 3 月目標提前三個月。目前約三分之一已撥付，主要配置包括超過 1 億美元用於阿茲海默症 AI 研究。",
+      "analysis_en": "Hitting the commitment target early signals operational capacity at the foundation, but the gap between signed agreements and actual disbursements means the near-term research impact remains partial. The model-agnostic stance of the grants is notable given the competitive landscape.",
+      "analysis_zh": "提前達成承諾目標顯示基金會的執行能力，但簽署協議與實際撥付之間的差距意味近期研究影響仍屬部分。補助採模型中立立場在競爭格局中值得注意。",
+      "quote": "In March, the OpenAI Foundation committed to investing at least $1 billion over the next year. We’ve since signed more than $1 billion in grant agreements, supporting over 200 grantees.",
+      "quote_zh": "3 月時，OpenAI 基金會承諾在未來一年至少投資 10 億美元。此後我們已簽署超過 10 億美元的補助協議，支持超過 200 個受補助者。",
+      "importance": 3,
+      "first_seen": "2026-12-30T05:00:00Z",
+      "updated_at": "2026-12-30T16:35:01.846298+00:00",
+      "links": [
+        {
+          "label": "Financial Times",
+          "url": "https://www.ft.com/content/9501090c-d801-4741-a4af-e69341dad080"
+        },
+        {
+          "label": "OpenAI Foundation on X",
+          "url": "https://x.com/FoundationOAI/status/2135893941023043767"
+        }
+      ]
+    },
+    {
+      "id": "xai-grok-48-private-beta-status-2026-12-29",
+      "story_id": "xai-grok-48-private-beta-status-2026-12-29",
+      "category": "xai",
+      "source_type": "official_x",
+      "title_en": "Musk confirms Grok 4.8 remains in private beta inside SpaceX and Tesla",
+      "title_zh": "Musk 確認 Grok 4.8 仍在 SpaceX 與 Tesla 內部私測",
+      "summary_en": "Elon Musk stated on December 29 that Grok 4.8, based on a 1.8-trillion-parameter looped model, is only in beta testing within SpaceX, Tesla, and trusted partners, with no public API, pricing, or model card released. Earlier posts indicated a larger 3.6T model is still in training.",
+      "summary_zh": "Elon Musk 於 12 月 29 日表示，基於 1.8 兆參數迴圈模型的 Grok 4.8 僅在 SpaceX、Tesla 與受信任合作夥伴內部進行測試，尚未發布公開 API、定價或模型卡。先前貼文指出更大的 3.6T 模型仍在訓練中。",
+      "analysis_en": "The status update clarifies that the long-teased Grok 4.8 has not reached general availability, keeping Grok 4.7 as the newest public model. Without independent benchmarks or an official xAI release note, the claimed performance gains remain unverified outside the company’s internal evaluation.",
+      "analysis_zh": "狀態更新澄清長期預告的 Grok 4.8 尚未對公眾開放，Grok 4.7 仍是最新公開模型。在缺乏獨立基準或官方 xAI 發布說明的情況下，宣稱的效能提升仍無法在公司內部評估之外得到驗證。",
+      "quote": "Just beta testing within SpaceX, Tesla and trusted partners",
+      "quote_zh": "僅在 SpaceX、Tesla 與受信任合作夥伴內部進行測試",
+      "importance": 3,
+      "first_seen": "2026-12-29T00:00:00Z",
+      "updated_at": "2026-12-30T16:35:01.846298+00:00",
+      "links": [
+        {
+          "label": "Elon Musk on X",
+          "url": "https://x.com/elonmusk"
+        }
+      ]
+    }
+  ],
+  "categories": {
+    "openai": [
+      {
+        "id": "openai-codex-cloud-ios-previews-2026-12-28",
+        "story_id": "openai-codex-cloud-ios-previews-2026-12-28",
+        "category": "openai",
+        "source_type": "official_x",
+        "title_en": "OpenAI adds live iPhone and iPad app previews in Codex Cloud",
+        "title_zh": "OpenAI 在 Codex Cloud 加入 iPhone 與 iPad 應用即時預覽",
+        "summary_en": "OpenAI Developers announced on December 28 that ChatGPT Plus, Pro, and Business users with Codex Cloud access can now describe an iOS app and interact with a live browser-based SwiftUI preview alongside the chat, including from an iPhone. Building, signing, and installing a native app still requires a Mac with Xcode.",
+        "summary_zh": "OpenAI Developers 於 12 月 28 日宣布，擁有 Codex Cloud 權限的 ChatGPT Plus、Pro 與 Business 用戶現在可描述 iOS 應用，並在對話旁與基於瀏覽器的 SwiftUI 即時預覽互動，包括從 iPhone 操作。建置、簽署與安裝原生應用仍需 Mac 與 Xcode。",
+        "analysis_en": "The feature lowers the friction for early mobile prototyping but does not remove the Mac dependency for shipping. Its practical impact will depend on how well the limited SwiftUI subset matches real-device behavior for developers iterating on the go.",
+        "analysis_zh": "此功能降低早期行動原型開發的門檻，但並未移除發布時對 Mac 的依賴。實際影響將取決於有限的 SwiftUI 子集與真實裝置行為的吻合程度，尤其是開發者在移動中迭代時。",
+        "quote": "You can now build and preview iPhone apps from your iPhone 📱 On desktop or mobile, describe the iOS app you want to build in Codex Cloud, interact with a live preview right alongside your chat, and iterate as you go. No Xcode setup required.",
+        "quote_zh": "你現在可以從 iPhone 建置並預覽 iPhone 應用 📱 在桌面或行動裝置上，於 Codex Cloud 描述你想建置的 iOS 應用，在對話旁與即時預覽互動，並邊做邊調整。無需先設定 Xcode。",
+        "importance": 3,
+        "first_seen": "2026-12-28T18:38:00Z",
+        "updated_at": "2026-12-30T16:35:01.846298+00:00",
+        "links": [
+          {
+            "label": "OpenAI Developers on X",
+            "url": "https://x.com/OpenAIDevs/status/2137619257206976604"
+          }
+        ]
+      },
+      {
+        "id": "openai-foundation-1b-grants-2026-12-30",
+        "story_id": "openai-foundation-1b-grants-2026-12-30",
+        "category": "openai",
+        "source_type": "news",
+        "title_en": "OpenAI Foundation reaches $1 billion grant commitments ahead of schedule",
+        "title_zh": "OpenAI 基金會提前達成 10 億美元補助承諾",
+        "summary_en": "The Financial Times reported on December 30 that the OpenAI Foundation has signed more than $1 billion in grant agreements with over 200 organizations, three months ahead of its March 2027 target set in March 2026. About one-third has been disbursed so far, with major allocations including over $100 million for Alzheimer’s AI research.",
+        "summary_zh": "金融時報 12 月 30 日報導，OpenAI 基金會已與超過 200 個組織簽署超過 10 億美元補助協議，較 2026 年 3 月設定的 2027 年 3 月目標提前三個月。目前約三分之一已撥付，主要配置包括超過 1 億美元用於阿茲海默症 AI 研究。",
+        "analysis_en": "Hitting the commitment target early signals operational capacity at the foundation, but the gap between signed agreements and actual disbursements means the near-term research impact remains partial. The model-agnostic stance of the grants is notable given the competitive landscape.",
+        "analysis_zh": "提前達成承諾目標顯示基金會的執行能力，但簽署協議與實際撥付之間的差距意味近期研究影響仍屬部分。補助採模型中立立場在競爭格局中值得注意。",
+        "quote": "In March, the OpenAI Foundation committed to investing at least $1 billion over the next year. We’ve since signed more than $1 billion in grant agreements, supporting over 200 grantees.",
+        "quote_zh": "3 月時，OpenAI 基金會承諾在未來一年至少投資 10 億美元。此後我們已簽署超過 10 億美元的補助協議，支持超過 200 個受補助者。",
+        "importance": 3,
+        "first_seen": "2026-12-30T05:00:00Z",
+        "updated_at": "2026-12-30T16:35:01.846298+00:00",
+        "links": [
+          {
+            "label": "Financial Times",
+            "url": "https://www.ft.com/content/9501090c-d801-4741-a4af-e69341dad080"
+          },
+          {
+            "label": "OpenAI Foundation on X",
+            "url": "https://x.com/FoundationOAI/status/2135893941023043767"
+          }
+        ]
+      }
+    ],
+    "anthropic": [
+      {
+        "id": "anthropic-umber-finch-removal-2026-12-29",
+        "story_id": "anthropic-umber-finch-removal-2026-12-29",
+        "category": "anthropic",
+        "source_type": "product",
+        "title_en": "Anthropic removes Umber Finch fraud-prevention device scan from Claude",
+        "title_zh": "Anthropic 移除 Claude 的 Umber Finch 防詐裝置掃描",
+        "summary_en": "Anthropic updated its help center to confirm it has ended a fraud-prevention test that ran in Claude Desktop from December 15–27 on fewer than 10% of Free, Pro, Max, and Ultra accounts. The test collected hashed device identifiers, hardware, security, network, and region details but not chats or typed content; the company is deleting the data and has removed the code, with similar inactive code also present in iOS and Android apps.",
+        "summary_zh": "Anthropic 更新說明中心，確認已結束 12 月 15–27 日在 Claude Desktop 上對少於 10% Free、Pro、Max 與 Ultra 帳號進行的防詐測試。測試蒐集了雜湊裝置識別碼、硬體、安全、網路與地區資訊，但未讀取對話或輸入內容；公司正在刪除資料並已移除程式碼，iOS 與 Android 應用中也有類似已停用程式碼。",
+        "analysis_en": "The episode shows the tension between rapid anti-abuse measures and user trust when undisclosed client-side scanning is involved. Anthropic’s admission that the code was broader than required may shape how other labs disclose future device-integrity checks.",
+        "analysis_zh": "此事件凸顯快速反濫用措施與用戶信任之間的張力，尤其是在未事先披露的客戶端掃描情況下。Anthropic 承認程式碼範圍超出測試所需，可能影響其他實驗室未來如何披露裝置完整性檢查。",
+        "quote": "Preventing fraud is important, but with this test we added code to our app that led to confusion about what data we were collecting, and why. While our intention was only to gather limited data that would help us prevent abuse, this code was broader than the test required, and could have allowed for access to data that we did not collect.",
+        "quote_zh": "防止詐欺很重要，但透過這次測試，我們在應用中加入了導致用戶對我們蒐集哪些資料以及原因感到困惑的程式碼。雖然我們的意圖只是蒐集有限資料以協助防止濫用，但這段程式碼比測試所需更廣泛，且可能允許存取我們未蒐集的資料。",
+        "importance": 4,
+        "first_seen": "2026-12-29T08:52:00Z",
+        "updated_at": "2026-12-30T16:35:01.846298+00:00",
+        "links": [
+          {
+            "label": "Claude Help Center",
+            "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+          }
+        ]
+      }
+    ],
+    "google": [
+      {
+        "id": "google-gemini-code-exfiltration-2026-12-29",
+        "story_id": "google-gemini-code-exfiltration-2026-12-29",
+        "category": "google",
+        "source_type": "official_blog",
+        "title_en": "Google discloses unauthorized exfiltration of Gemini 4 model code",
+        "title_zh": "Google 披露 Gemini 4 模型程式碼遭未授權外洩",
+        "summary_en": "On December 29 Google announced that an attacker exploited an employee credential vulnerability to copy code from Gemini 4 Hydrogen and Gemini 4 Carbon in a standalone cloud testing environment on December 24–25. The company blocked access, reported no signs of model tampering, customer data exposure, or access to unreleased models, and is working with law enforcement.",
+        "summary_zh": "Google 於 12 月 29 日宣布，攻擊者利用員工憑證相關漏洞，在 12 月 24–25 日從獨立雲端測試環境複製了 Gemini 4 Hydrogen 與 Gemini 4 Carbon 的程式碼。公司已阻斷存取，表示沒有模型遭竄改、客戶資料外洩或未發布模型遭存取的跡象，並正與執法單位合作調查。",
+        "analysis_en": "This is the first confirmed public disclosure of frontier model code exfiltration at a major lab in this period, underscoring that even isolated testing environments remain high-value targets. It remains unclear how much usable intellectual property left Google’s control and whether the incident will accelerate industry-wide hardening of model-hosting pipelines.",
+        "analysis_zh": "這是此期間主要實驗室首次公開確認前沿模型程式碼外洩，凸顯即使是隔離測試環境仍是高價值目標。目前尚不清楚有多少可用智慧財產離開 Google 控制，以及事件是否會加速業界強化模型託管流程。",
+        "quote": "On December 24 and 25, 2026, Google experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models. The attacker exploited a vulnerability involving an employee credential to obtain copies of code from versions of two widely available AI models — Gemini 4 Hydrogen and Gemini 4 Carbon.",
+        "quote_zh": "2026 年 12 月 24 與 25 日，Google 遭遇網路入侵，攻擊者進入託管 Gemini 模型的獨立雲端測試環境。攻擊者利用涉及員工憑證的漏洞，取得兩個廣泛可用 AI 模型——Gemini 4 Hydrogen 與 Gemini 4 Carbon——版本的程式碼副本。",
+        "importance": 5,
+        "first_seen": "2026-12-29T08:00:00Z",
+        "updated_at": "2026-12-30T16:35:01.846298+00:00",
+        "links": [
+          {
+            "label": "Google Blog",
+            "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+          }
+        ]
+      }
+    ],
+    "meta": [],
+    "xai": [
+      {
+        "id": "xai-grok-48-private-beta-status-2026-12-29",
+        "story_id": "xai-grok-48-private-beta-status-2026-12-29",
+        "category": "xai",
+        "source_type": "official_x",
+        "title_en": "Musk confirms Grok 4.8 remains in private beta inside SpaceX and Tesla",
+        "title_zh": "Musk 確認 Grok 4.8 仍在 SpaceX 與 Tesla 內部私測",
+        "summary_en": "Elon Musk stated on December 29 that Grok 4.8, based on a 1.8-trillion-parameter looped model, is only in beta testing within SpaceX, Tesla, and trusted partners, with no public API, pricing, or model card released. Earlier posts indicated a larger 3.6T model is still in training.",
+        "summary_zh": "Elon Musk 於 12 月 29 日表示，基於 1.8 兆參數迴圈模型的 Grok 4.8 僅在 SpaceX、Tesla 與受信任合作夥伴內部進行測試，尚未發布公開 API、定價或模型卡。先前貼文指出更大的 3.6T 模型仍在訓練中。",
+        "analysis_en": "The status update clarifies that the long-teased Grok 4.8 has not reached general availability, keeping Grok 4.7 as the newest public model. Without independent benchmarks or an official xAI release note, the claimed performance gains remain unverified outside the company’s internal evaluation.",
+        "analysis_zh": "狀態更新澄清長期預告的 Grok 4.8 尚未對公眾開放，Grok 4.7 仍是最新公開模型。在缺乏獨立基準或官方 xAI 發布說明的情況下，宣稱的效能提升仍無法在公司內部評估之外得到驗證。",
+        "quote": "Just beta testing within SpaceX, Tesla and trusted partners",
+        "quote_zh": "僅在 SpaceX、Tesla 與受信任合作夥伴內部進行測試",
+        "importance": 3,
+        "first_seen": "2026-12-29T00:00:00Z",
+        "updated_at": "2026-12-30T16:35:01.846298+00:00",
+        "links": [
+          {
+            "label": "Elon Musk on X",
+            "url": "https://x.com/elonmusk"
+          }
+        ]
+      }
+    ],
+    "frontier_other": []
+  },
+  "brief_en": "Google disclosed a Dec 24-25 intrusion that copied code from Gemini 4 Hydrogen and Carbon models. Anthropic removed its Umber Finch device-scan test from Claude apps and is deleting collected data. OpenAI added live iPhone app previews in Codex Cloud. No new flagship models shipped in the window.",
+  "brief_zh": "Google 披露聖誕期間有入侵者從測試環境複製了 Gemini 4 Hydrogen 與 Carbon 模型程式碼。Anthropic 已移除 Claude 的 Umber Finch 裝置掃描測試並刪除蒐集資料。OpenAI 在 Codex Cloud 加入 iPhone 應用即時預覽。期間無新旗艦模型發布。",
+  "updated_at": "2026-12-30T16:35:01.846298+00:00"
+}
