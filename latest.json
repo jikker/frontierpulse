@@ -16,6 +16,14 @@
       "item_count": 4,
       "updated_count": 4,
       "kept_count": 0
+    },
+    {
+      "generated_at": "2026-12-30T10:35:01.458892+00:00",
+      "backend": "grok-web",
+      "model": "grok.com (browser)",
+      "item_count": 6,
+      "updated_count": 4,
+      "kept_count": 0
     }
   ],
   "items_flat": [
@@ -25,16 +33,16 @@
       "category": "google",
       "source_type": "official_blog",
       "title_en": "Google discloses intrusion that copied code from Gemini 4 Hydrogen and Carbon",
-      "title_zh": "Google 披露入侵事件：複製 Gemini 4 Hydrogen 與 Carbon 程式碼",
-      "summary_en": "On December 29, Google said an attacker exploited a vulnerability involving an employee credential on December 24–25 to obtain copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon in a standalone cloud testing environment. Security teams blocked access; Google reported no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data, nor to unreleased models, and said products continue to operate normally while working with law enforcement.",
-      "summary_zh": "12 月 29 日 Google 表示，攻擊者於 12 月 24–25 日利用涉及員工憑證的漏洞，從獨立雲端測試環境取得 Gemini 4 Hydrogen 與 Gemini 4 Carbon 版本的程式碼副本。安全團隊已阻擋存取；Google 稱未發現模型遭竄改、內部人員涉入，或未授權存取客戶、使用者或訓練資料，也未觸及未發布模型，產品運作正常，並正與執法單位調查。",
-      "analysis_en": "This is a material cybersecurity disclosure for a frontier lab, highlighting rising targeting of model code even in isolated test environments. While Google says core production systems and user data were unaffected, the lack of detail on whether weights were included and the broader pattern of attempted AI code exfiltration leave residual uncertainty about the full scope.",
-      "analysis_zh": "這是前沿實驗室的重大資安揭露，凸顯即使在隔離測試環境，模型程式碼也成為攻擊目標。Google 稱核心生產系統與使用者資料未受影響，但未說明是否包含權重，加上近期針對 AI 程式碼外洩的多起嘗試，仍留下範圍不明的不確定性。",
-      "quote": "On December 24 and 25, 2026, Google experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models. The attacker exploited a vulnerability involving an employee credential to obtain copies of code from versions of two widely available AI models — Gemini 4 Hydrogen and Gemini 4 Carbon.",
-      "quote_zh": "2026 年 12 月 24 與 25 日，Google 遭遇針對獨立雲端測試環境（託管 Gemini 模型）的網路入侵。攻擊者利用涉及員工憑證的漏洞，取得兩個廣泛可用 AI 模型——Gemini 4 Hydrogen 與 Gemini 4 Carbon——版本的程式碼副本。",
+      "title_zh": "Google 揭露入侵者複製 Gemini 4 Hydrogen 與 Carbon 程式碼",
+      "summary_en": "On December 29, Google said an attacker exploited a vulnerability involving an employee credential on December 24–25 to obtain copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon in a standalone cloud testing environment. Google reported no signs of model tampering, insider involvement, or access to customer, user, or training data, and no indication that unreleased models were reached; products continue normally and the company is working with law enforcement.",
+      "summary_zh": "12 月 29 日，Google 表示攻擊者於 12 月 24–25 日利用涉及員工憑證的漏洞，從獨立雲端測試環境取得 Gemini 4 Hydrogen 與 Gemini 4 Carbon 版本的程式碼副本。Google 稱未發現模型遭竄改、內部人涉入，或存取客戶、使用者或訓練資料的跡象，也未顯示未發布模型被觸及；產品運作正常，公司正與執法單位合作。",
+      "analysis_en": "This is a material cybersecurity disclosure for a frontier lab, highlighting rising targeting of model code even in isolated test environments. While Google says core production systems and data were unaffected, the lack of detail on whether weights were taken leaves open questions about the long-term value of the exfiltrated material and the effectiveness of current isolation practices.",
+      "analysis_zh": "這是前沿實驗室的重大資安揭露，凸顯即使在隔離測試環境，模型程式碼也成為攻擊目標。雖然 Google 稱核心生產系統與資料未受影響，但未說明是否取得權重，仍留下被竊取材料長期價值與現行隔離措施有效性的疑問。",
+      "quote": "The attacker exploited a vulnerability involving an employee credential to obtain copies of code from versions of two widely available AI models — Gemini 4 Hydrogen and Gemini 4 Carbon.",
+      "quote_zh": "攻擊者利用涉及員工憑證的漏洞，取得兩個廣泛可用的 AI 模型版本程式碼副本——Gemini 4 Hydrogen 與 Gemini 4 Carbon。",
       "importance": 5,
       "first_seen": "2026-12-29T16:35:02Z",
-      "updated_at": "2026-12-29T22:35:01.984145+00:00",
+      "updated_at": "2026-12-30T10:35:01.458892+00:00",
       "links": [
         {
           "label": "Google Blog",
@@ -54,19 +62,27 @@
       "id": "anthropic-claude-fraud-test-removal-2026-12-29",
       "story_id": "anthropic-claude-fraud-test-removal-2026-12-29",
       "category": "anthropic",
-      "source_type": "product",
+      "source_type": "mixed",
       "title_en": "Anthropic removes Claude Desktop fraud-prevention device check after user concerns",
-      "title_zh": "Anthropic 移除 Claude Desktop 防欺詐裝置檢查",
-      "summary_en": "Anthropic published a support article confirming it ran a fraud-prevention test (internally linked to Umber Finch) in Claude Desktop from December 15–27 on fewer than 10% of Free, Pro, Max, and Ultra accounts. The test collected certain device identifiers, hardware, security, network, and region details but did not read chats, documents, or typed input; Anthropic has turned it off for all users, is deleting collected data, and is removing the code via app updates (similar limited code existed in mobile apps and is also disabled).",
-      "summary_zh": "Anthropic 發布支援文章確認，12 月 15–27 日在 Claude Desktop 針對不到 10% 的 Free、Pro、Max、Ultra 帳戶進行防欺詐測試（內部稱為 Umber Finch）。測試收集部分裝置識別碼、硬體、安全、網路與地區資訊，但未讀取聊天、文件或輸入內容；公司已對所有使用者關閉測試、刪除收集資料，並透過應用更新移除程式碼（行動版也有類似有限程式碼，同樣已停用）。",
-      "analysis_en": "The episode highlights the tension between abuse prevention at scale and user trust in desktop AI clients. Anthropic’s limited scope and data-deletion commitment reduce immediate risk, yet the undisclosed nature of the test and residual mobile code leave questions about transparency standards for future safeguards.",
-      "analysis_zh": "此事件凸顯大規模濫用防禦與桌面 AI 客戶端使用者信任之間的張力。Anthropic 的有限範圍與資料刪除承諾降低即時風險，但測試未事先揭露以及行動端殘留程式碼，仍對未來防護的透明度標準留下疑問。",
-      "quote": "We've updated Claude Desktop to remove a recent fraud prevention test we ran across fewer than 10% of Free, Pro, Max, and Ultra accounts. We did not run this test on Team or Enterprise accounts. The test did not read your chats, documents, or anything you typed.",
-      "quote_zh": "我們已更新 Claude Desktop，以移除最近在少於 10% 的 Free、Pro、Max 與 Ultra 帳戶上運行的防欺詐測試。我們未在 Team 或 Enterprise 帳戶上運行此測試。該測試未讀取您的聊天、文件或您輸入的任何內容。",
+      "title_zh": "Anthropic 因使用者疑慮移除 Claude Desktop 防欺詐裝置檢查",
+      "summary_en": "Anthropic confirmed it ran a fraud-prevention test (internally linked to Umber Finch) in Claude Desktop from December 15–27 on fewer than 10% of Free, Pro, Max, and Ultra accounts. The test collected certain device identifiers, hardware details, security and network settings, and region information but did not read chats, documents, or typed content; Anthropic has turned it off, is deleting the collected data, and said the code was broader than required.",
+      "summary_zh": "Anthropic 確認於 12 月 15–27 日在少於 10% 的 Free、Pro、Max 與 Ultra 帳戶上，於 Claude Desktop 執行防欺詐測試（內部與 Umber Finch 相關）。測試收集特定裝置識別碼、硬體細節、安全與網路設定及地區資訊，但未讀取對話、文件或輸入內容；公司已關閉測試、正在刪除收集的資料，並表示程式碼範圍比所需更廣。",
+      "analysis_en": "The episode highlights the tension between abuse prevention at scale and user trust in desktop AI clients. Anthropic’s limited scope and data-deletion commitment reduce immediate risk, but the undisclosed nature of the module and admission that the code could have allowed broader access may slow enterprise adoption of local clients.",
+      "analysis_zh": "事件凸顯大規模防濫用與桌面 AI 客戶端使用者信任之間的張力。Anthropic 的有限範圍與資料刪除承諾降低立即風險，但模組未事先揭露且承認程式碼可能允許更廣存取，可能減緩企業採用本地客戶端。",
+      "quote": "While our intention was only to gather limited data that would help us prevent abuse, this code was broader than the test required, and could have allowed for access to data that we did not collect.",
+      "quote_zh": "雖然我們的意圖僅是收集有助於防止濫用的有限資料，但此程式碼範圍比測試所需更廣，可能允許存取我們並未收集的資料。",
       "importance": 4,
       "first_seen": "2026-12-29T16:35:02Z",
-      "updated_at": "2026-12-29T22:35:01.984145+00:00",
+      "updated_at": "2026-12-30T10:35:01.458892+00:00",
       "links": [
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+        },
+        {
+          "label": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan"
+        },
         {
           "label": "Anthropic Help Center",
           "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
@@ -74,10 +90,56 @@
         {
           "label": "MacRumors coverage",
           "url": "https://www.macrumors.com/2026/12/29/anthropic-removes-claude-spyware/"
-        },
+        }
+      ]
+    },
+    {
+      "id": "openai-foundation-1b-grants-2026-12-30",
+      "story_id": "openai-foundation-1b-grants-2026-12-30",
+      "category": "openai",
+      "source_type": "news",
+      "title_en": "OpenAI Foundation reaches $1B grant commitments three months early",
+      "title_zh": "OpenAI 基金會提前三個月達成 10 億美元補助承諾",
+      "summary_en": "The OpenAI Foundation has signed grant agreements totaling more than $1 billion to over 200 organizations, hitting its March target three months early, according to Financial Times reporting. About one-third has been disbursed, with major allocations including over $100 million for Alzheimer’s AI research across six institutions, plus grants for personalized cancer vaccines and pathogen detection.",
+      "summary_zh": "根據 Financial Times 報導，OpenAI 基金會已簽署總額超過 10 億美元的補助協議給超過 200 個組織，比 3 月目標提前三個月達成。約三分之一已撥款，主要分配包括超過 1 億美元給六個機構的阿茲海默症 AI 研究，以及個人化癌症疫苗與病原體偵測相關補助。",
+      "analysis_en": "The early milestone strengthens the Foundation’s position as a major biomedical and AI-resilience funder amid OpenAI’s broader restructuring and equity stake. It remains unclear how quickly the remaining funds will convert to cash disbursements versus commitments, and how this scales against the larger $25 billion multi-year pledge.",
+      "analysis_zh": "提前達標強化基金會作為主要生醫與 AI 韌性資助者的地位，正值 OpenAI 更廣泛重組與股權持有之際。仍不清楚剩餘資金將多快從承諾轉為實際現金撥款，以及相對於更大的 250 億美元多年期承諾如何擴展。",
+      "quote": "",
+      "quote_zh": "",
+      "importance": 3,
+      "first_seen": "2026-12-30T10:35:01Z",
+      "updated_at": "2026-12-30T10:35:01.458892+00:00",
+      "links": [
+        {
+          "label": "Financial Times (via secondary reporting)",
+          "url": "https://www.ft.com/stream/e3402603-d253-4aa1-ac4d-fc9bdbf4ccb8"
+        }
+      ]
+    },
+    {
+      "id": "meta-wang-private-remarks-apology-2026-12-30",
+      "story_id": "meta-wang-private-remarks-apology-2026-12-30",
+      "category": "meta",
+      "source_type": "news",
+      "title_en": "Meta AI chief Wang apologizes after leaked private remarks on humans and AI",
+      "title_zh": "Meta AI 主管 Wang 因洩漏的私下言論道歉",
+      "summary_en": "The New York Times reported that Meta chief AI officer Alexandr Wang, speaking at a private summer retreat for startup founders, said humans are “stupid” and used a slur, predicting AI would outperform humans at building businesses and that large tech firms could hollow out society. Wang posted an apology on X calling the language “totally dumb and wrong,” stating the excerpts were taken out of context from a discussion of provocative scenarios.",
+      "summary_zh": "《紐約時報》報導，Meta 首席 AI 官 Alexandr Wang 在夏季私人創業家退修會上稱人類「愚蠢」並使用貶詞，預測 AI 將在建立企業上超越人類，且大型科技公司可能掏空社會。Wang 在 X 上道歉，稱該語言「完全愚蠢且錯誤」，並表示摘錄取自探討挑釁情境的討論而斷章取義。",
+      "analysis_en": "The episode surfaces a gap between Meta’s public framing of AI as empowering individuals and private executive views on displacement, at a time when the company is scaling Muse agents. Wang’s rapid apology limits immediate reputational damage, but the underlying debate over labor substitution and concentration of AI capabilities remains unresolved across labs.",
+      "analysis_zh": "事件凸顯 Meta 公開將 AI 定位為賦能個人，與主管私下對取代人力觀點之間的落差，正值公司擴展 Muse 代理人之際。Wang 迅速道歉限制立即聲譽損害，但跨實驗室對勞動替代與 AI 能力集中的辯論仍未解決。",
+      "quote": "I apologize for language I used at a private event last summer. It was totally dumb and wrong and that’s on me.",
+      "quote_zh": "我為去年夏天私人活動中使用的語言道歉。那完全愚蠢且錯誤，責任在我。",
+      "importance": 3,
+      "first_seen": "2026-12-30T10:35:01Z",
+      "updated_at": "2026-12-30T10:35:01.458892+00:00",
+      "links": [
         {
           "label": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+        },
+        {
+          "label": "CNN Business",
+          "url": "https://www.cnn.com/2026/12/30/business/meta-ai-chief-alexandr-wang-apology-hnk"
         }
       ]
     },
@@ -87,17 +149,21 @@
       "category": "openai",
       "source_type": "product",
       "title_en": "OpenAI adds live iPhone and iPad app previews to Codex Cloud",
-      "title_zh": "OpenAI 為 Codex Cloud 加入 iPhone 與 iPad 即時應用預覽",
-      "summary_en": "OpenAI announced that Codex Cloud users on Plus, Pro, and Business plans can now describe an iOS app in chat (from desktop or mobile), interact with a live browser preview of the prototype, and iterate without an initial Xcode setup. Previews support a subset of SwiftUI and open via a private link on the device of the environment owner; building, signing, and installing a native app still requires a Mac with Xcode.",
-      "summary_zh": "OpenAI 宣布，Plus、Pro 與 Business 方案的 Codex Cloud 使用者現可在聊天中（桌面或行動端）描述 iOS 應用，與原型即時瀏覽器預覽互動並迭代，無需先設定 Xcode。預覽支援部分 SwiftUI，並可透過環境擁有者裝置上的私人連結開啟；建置、簽章與安裝原生應用仍需配備 Xcode 的 Mac。",
-      "analysis_en": "This lowers the friction for early-stage iOS prototyping and expands Codex’s reach beyond desktop-centric workflows. The remaining Mac/Xcode dependency for shipping means it is primarily a design-and-iterate tool rather than a full end-to-end mobile development replacement.",
-      "analysis_zh": "這降低了早期 iOS 原型製作的門檻，並將 Codex 的觸及範圍擴展到桌面為中心的工作流程之外。出貨仍需 Mac/Xcode 依賴，代表它主要是設計與迭代工具，而非完整的端到端行動開發替代方案。",
+      "title_zh": "OpenAI 為 Codex Cloud 新增 iPhone 與 iPad 應用即時預覽",
+      "summary_en": "OpenAI announced that Codex Cloud users on Plus, Pro, and Business plans can now describe an iOS app in chat (from desktop or mobile), interact with a live browser preview of the prototype, and iterate without an initial Xcode setup. Previews support early prototyping; shipping still requires a Mac with Xcode.",
+      "summary_zh": "OpenAI 宣布，Plus、Pro 與 Business 方案的 Codex Cloud 使用者現可在聊天中（從桌面或行動裝置）描述 iOS 應用，與原型的即時瀏覽器預覽互動並迭代，無需初始 Xcode 設定。預覽支援早期原型製作；正式發布仍需配備 Xcode 的 Mac。",
+      "analysis_en": "This lowers the friction for early-stage iOS prototyping and expands Codex’s reach beyond desktop-centric workflows. The remaining Mac/Xcode dependency for shipping means it is primarily an ideation and iteration tool rather than a full replacement for traditional development environments.",
+      "analysis_zh": "這降低早期 iOS 原型製作的門檻，並將 Codex 的觸及擴展至非桌面為中心的工作流程。發布仍需 Mac/Xcode，意味著它主要是構思與迭代工具，而非完全取代傳統開發環境。",
       "quote": "You can now build and preview iPhone apps from your iPhone. On desktop or mobile, describe the iOS app you want to build in Codex Cloud, interact with a live preview right alongside your chat, and iterate as you go. No Xcode setup required.",
       "quote_zh": "你現在可以從你的iPhone建置並預覽iPhone應用。在桌面或行動裝置上，在Codex Cloud描述你想建置的iOS應用，與聊天旁的即時預覽互動，並持續迭代。無需Xcode設定。",
       "importance": 3,
       "first_seen": "2026-12-29T16:35:02Z",
-      "updated_at": "2026-12-29T22:35:01.984145+00:00",
+      "updated_at": "2026-12-30T10:35:01.458892+00:00",
       "links": [
+        {
+          "label": "9to5Mac",
+          "url": "https://9to5mac.com/guides/openai/"
+        },
         {
           "label": "9to5Mac coverage",
           "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/"
@@ -118,17 +184,21 @@
       "category": "google",
       "source_type": "official_blog",
       "title_en": "Google DeepMind rolls out cryptanalysis safeguards on Gemini Carbon and Neon",
-      "title_zh": "Google DeepMind 對 Gemini Carbon 與 Neon 上線密碼分析防護",
-      "summary_en": "Google DeepMind said it has started rolling out safeguards on Gemini Carbon and Neon intended to prevent use of the models to break widely used cryptographic schemes, weaken hardness assumptions, or reduce complexity-class gaps in ways that impact cryptography. Defensive work, post-quantum migration, textbook study, and mathematical proof generation remain supported; the lab expects only a limited number of very specific requests to be affected and is refining against false refusals.",
-      "summary_zh": "Google DeepMind 表示已開始在 Gemini Carbon 與 Neon 上部署防護，旨在防止利用模型破解廣泛使用的密碼方案、削弱其硬度假設，或以影響密碼學的方式縮小複雜度類別差距。防禦性工作、後量子遷移、教科書研究與數學證明生成仍獲支援；實驗室預期僅影響有限數量的非常具體請求，並持續優化以降低誤拒。",
-      "analysis_en": "The move aligns Google with prior joint industry statements on post-quantum risks and mirrors restrictions seen at other labs. Effectiveness will depend on false-refusal rates for legitimate defensive and research use, which Google has not yet quantified.",
-      "analysis_zh": "此舉使 Google 與先前業界對後量子風險的聯合聲明一致，並呼應其他實驗室的限制。成效將取決於對合法防禦與研究用途的誤拒率，而 Google 尚未公布具體數字。",
+      "title_zh": "Google DeepMind 在 Gemini Carbon 與 Neon 推出密碼分析防護措施",
+      "summary_en": "Google DeepMind said it has started rolling out safeguards on Gemini Carbon and Neon intended to prevent use of the models to break widely used cryptographic schemes, weaken hardness assumptions, or reduce complexity-class gaps in ways that impact cryptography. Legitimate defensive research, education, and post-quantum migration remain supported, with a planned update to the Prohibited Use Policy.",
+      "summary_zh": "Google DeepMind 表示已開始在 Gemini Carbon 與 Neon 推出防護措施，旨在防止使用模型破解廣泛使用的加密方案、削弱硬度假設，或以影響密碼學的方式縮小複雜度類別差距。合法防禦研究、教育與後量子遷移仍受支援，並計劃更新禁止使用政策。",
+      "analysis_en": "The move aligns Google with prior joint industry statements on post-quantum risks and mirrors restrictions seen at other labs. Effectiveness will depend on false-refusal rates for legitimate research queries and the speed of policy and technical rollout across the Gemini family.",
+      "analysis_zh": "此舉使 Google 與先前業界關於後量子風險的聯合聲明對齊，並反映其他實驗室的類似限制。有效性將取決於合法研究查詢的誤拒率，以及政策與技術在 Gemini 系列中的推出速度。",
       "quote": "In line with this policy update, we have started rolling out safeguards on our latest Gemini models (presently Carbon and Neon) intended to prevent using Gemini to break widely used cryptographic schemes, weaken hardness assumptions underlying cryptography, or reduce the gap between computational complexity classes in ways that impact cryptography.",
       "quote_zh": "配合此政策更新，我們已開始在最新 Gemini 模型（目前為 Carbon 與 Neon）上部署防護，旨在防止利用 Gemini 破解廣泛使用的密碼方案、削弱密碼學底層硬度假設，或以影響密碼學的方式縮小計算複雜度類別之間的差距。",
       "importance": 3,
       "first_seen": "2026-12-29T16:35:02Z",
-      "updated_at": "2026-12-29T22:35:01.984145+00:00",
+      "updated_at": "2026-12-30T10:35:01.458892+00:00",
       "links": [
+        {
+          "label": "Google DeepMind / related coverage",
+          "url": "https://deepmind.google/blog/"
+        },
         {
           "label": "Google DeepMind Blog",
           "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
@@ -139,22 +209,49 @@
   "categories": {
     "openai": [
       {
+        "id": "openai-foundation-1b-grants-2026-12-30",
+        "story_id": "openai-foundation-1b-grants-2026-12-30",
+        "category": "openai",
+        "source_type": "news",
+        "title_en": "OpenAI Foundation reaches $1B grant commitments three months early",
+        "title_zh": "OpenAI 基金會提前三個月達成 10 億美元補助承諾",
+        "summary_en": "The OpenAI Foundation has signed grant agreements totaling more than $1 billion to over 200 organizations, hitting its March target three months early, according to Financial Times reporting. About one-third has been disbursed, with major allocations including over $100 million for Alzheimer’s AI research across six institutions, plus grants for personalized cancer vaccines and pathogen detection.",
+        "summary_zh": "根據 Financial Times 報導，OpenAI 基金會已簽署總額超過 10 億美元的補助協議給超過 200 個組織，比 3 月目標提前三個月達成。約三分之一已撥款，主要分配包括超過 1 億美元給六個機構的阿茲海默症 AI 研究，以及個人化癌症疫苗與病原體偵測相關補助。",
+        "analysis_en": "The early milestone strengthens the Foundation’s position as a major biomedical and AI-resilience funder amid OpenAI’s broader restructuring and equity stake. It remains unclear how quickly the remaining funds will convert to cash disbursements versus commitments, and how this scales against the larger $25 billion multi-year pledge.",
+        "analysis_zh": "提前達標強化基金會作為主要生醫與 AI 韌性資助者的地位，正值 OpenAI 更廣泛重組與股權持有之際。仍不清楚剩餘資金將多快從承諾轉為實際現金撥款，以及相對於更大的 250 億美元多年期承諾如何擴展。",
+        "quote": "",
+        "quote_zh": "",
+        "importance": 3,
+        "first_seen": "2026-12-30T10:35:01Z",
+        "updated_at": "2026-12-30T10:35:01.458892+00:00",
+        "links": [
+          {
+            "label": "Financial Times (via secondary reporting)",
+            "url": "https://www.ft.com/stream/e3402603-d253-4aa1-ac4d-fc9bdbf4ccb8"
+          }
+        ]
+      },
+      {
         "id": "openai-codex-cloud-iphone-previews-2026-12-28",
         "story_id": "openai-codex-cloud-iphone-previews-2026-12-28",
         "category": "openai",
         "source_type": "product",
         "title_en": "OpenAI adds live iPhone and iPad app previews to Codex Cloud",
-        "title_zh": "OpenAI 為 Codex Cloud 加入 iPhone 與 iPad 即時應用預覽",
-        "summary_en": "OpenAI announced that Codex Cloud users on Plus, Pro, and Business plans can now describe an iOS app in chat (from desktop or mobile), interact with a live browser preview of the prototype, and iterate without an initial Xcode setup. Previews support a subset of SwiftUI and open via a private link on the device of the environment owner; building, signing, and installing a native app still requires a Mac with Xcode.",
-        "summary_zh": "OpenAI 宣布，Plus、Pro 與 Business 方案的 Codex Cloud 使用者現可在聊天中（桌面或行動端）描述 iOS 應用，與原型即時瀏覽器預覽互動並迭代，無需先設定 Xcode。預覽支援部分 SwiftUI，並可透過環境擁有者裝置上的私人連結開啟；建置、簽章與安裝原生應用仍需配備 Xcode 的 Mac。",
-        "analysis_en": "This lowers the friction for early-stage iOS prototyping and expands Codex’s reach beyond desktop-centric workflows. The remaining Mac/Xcode dependency for shipping means it is primarily a design-and-iterate tool rather than a full end-to-end mobile development replacement.",
-        "analysis_zh": "這降低了早期 iOS 原型製作的門檻，並將 Codex 的觸及範圍擴展到桌面為中心的工作流程之外。出貨仍需 Mac/Xcode 依賴，代表它主要是設計與迭代工具，而非完整的端到端行動開發替代方案。",
+        "title_zh": "OpenAI 為 Codex Cloud 新增 iPhone 與 iPad 應用即時預覽",
+        "summary_en": "OpenAI announced that Codex Cloud users on Plus, Pro, and Business plans can now describe an iOS app in chat (from desktop or mobile), interact with a live browser preview of the prototype, and iterate without an initial Xcode setup. Previews support early prototyping; shipping still requires a Mac with Xcode.",
+        "summary_zh": "OpenAI 宣布，Plus、Pro 與 Business 方案的 Codex Cloud 使用者現可在聊天中（從桌面或行動裝置）描述 iOS 應用，與原型的即時瀏覽器預覽互動並迭代，無需初始 Xcode 設定。預覽支援早期原型製作；正式發布仍需配備 Xcode 的 Mac。",
+        "analysis_en": "This lowers the friction for early-stage iOS prototyping and expands Codex’s reach beyond desktop-centric workflows. The remaining Mac/Xcode dependency for shipping means it is primarily an ideation and iteration tool rather than a full replacement for traditional development environments.",
+        "analysis_zh": "這降低早期 iOS 原型製作的門檻，並將 Codex 的觸及擴展至非桌面為中心的工作流程。發布仍需 Mac/Xcode，意味著它主要是構思與迭代工具，而非完全取代傳統開發環境。",
         "quote": "You can now build and preview iPhone apps from your iPhone. On desktop or mobile, describe the iOS app you want to build in Codex Cloud, interact with a live preview right alongside your chat, and iterate as you go. No Xcode setup required.",
         "quote_zh": "你現在可以從你的iPhone建置並預覽iPhone應用。在桌面或行動裝置上，在Codex Cloud描述你想建置的iOS應用，與聊天旁的即時預覽互動，並持續迭代。無需Xcode設定。",
         "importance": 3,
         "first_seen": "2026-12-29T16:35:02Z",
-        "updated_at": "2026-12-29T22:35:01.984145+00:00",
+        "updated_at": "2026-12-30T10:35:01.458892+00:00",
         "links": [
+          {
+            "label": "9to5Mac",
+            "url": "https://9to5mac.com/guides/openai/"
+          },
           {
             "label": "9to5Mac coverage",
             "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/"
@@ -175,19 +272,27 @@
         "id": "anthropic-claude-fraud-test-removal-2026-12-29",
         "story_id": "anthropic-claude-fraud-test-removal-2026-12-29",
         "category": "anthropic",
-        "source_type": "product",
+        "source_type": "mixed",
         "title_en": "Anthropic removes Claude Desktop fraud-prevention device check after user concerns",
-        "title_zh": "Anthropic 移除 Claude Desktop 防欺詐裝置檢查",
-        "summary_en": "Anthropic published a support article confirming it ran a fraud-prevention test (internally linked to Umber Finch) in Claude Desktop from December 15–27 on fewer than 10% of Free, Pro, Max, and Ultra accounts. The test collected certain device identifiers, hardware, security, network, and region details but did not read chats, documents, or typed input; Anthropic has turned it off for all users, is deleting collected data, and is removing the code via app updates (similar limited code existed in mobile apps and is also disabled).",
-        "summary_zh": "Anthropic 發布支援文章確認，12 月 15–27 日在 Claude Desktop 針對不到 10% 的 Free、Pro、Max、Ultra 帳戶進行防欺詐測試（內部稱為 Umber Finch）。測試收集部分裝置識別碼、硬體、安全、網路與地區資訊，但未讀取聊天、文件或輸入內容；公司已對所有使用者關閉測試、刪除收集資料，並透過應用更新移除程式碼（行動版也有類似有限程式碼，同樣已停用）。",
-        "analysis_en": "The episode highlights the tension between abuse prevention at scale and user trust in desktop AI clients. Anthropic’s limited scope and data-deletion commitment reduce immediate risk, yet the undisclosed nature of the test and residual mobile code leave questions about transparency standards for future safeguards.",
-        "analysis_zh": "此事件凸顯大規模濫用防禦與桌面 AI 客戶端使用者信任之間的張力。Anthropic 的有限範圍與資料刪除承諾降低即時風險，但測試未事先揭露以及行動端殘留程式碼，仍對未來防護的透明度標準留下疑問。",
-        "quote": "We've updated Claude Desktop to remove a recent fraud prevention test we ran across fewer than 10% of Free, Pro, Max, and Ultra accounts. We did not run this test on Team or Enterprise accounts. The test did not read your chats, documents, or anything you typed.",
-        "quote_zh": "我們已更新 Claude Desktop，以移除最近在少於 10% 的 Free、Pro、Max 與 Ultra 帳戶上運行的防欺詐測試。我們未在 Team 或 Enterprise 帳戶上運行此測試。該測試未讀取您的聊天、文件或您輸入的任何內容。",
+        "title_zh": "Anthropic 因使用者疑慮移除 Claude Desktop 防欺詐裝置檢查",
+        "summary_en": "Anthropic confirmed it ran a fraud-prevention test (internally linked to Umber Finch) in Claude Desktop from December 15–27 on fewer than 10% of Free, Pro, Max, and Ultra accounts. The test collected certain device identifiers, hardware details, security and network settings, and region information but did not read chats, documents, or typed content; Anthropic has turned it off, is deleting the collected data, and said the code was broader than required.",
+        "summary_zh": "Anthropic 確認於 12 月 15–27 日在少於 10% 的 Free、Pro、Max 與 Ultra 帳戶上，於 Claude Desktop 執行防欺詐測試（內部與 Umber Finch 相關）。測試收集特定裝置識別碼、硬體細節、安全與網路設定及地區資訊，但未讀取對話、文件或輸入內容；公司已關閉測試、正在刪除收集的資料，並表示程式碼範圍比所需更廣。",
+        "analysis_en": "The episode highlights the tension between abuse prevention at scale and user trust in desktop AI clients. Anthropic’s limited scope and data-deletion commitment reduce immediate risk, but the undisclosed nature of the module and admission that the code could have allowed broader access may slow enterprise adoption of local clients.",
+        "analysis_zh": "事件凸顯大規模防濫用與桌面 AI 客戶端使用者信任之間的張力。Anthropic 的有限範圍與資料刪除承諾降低立即風險，但模組未事先揭露且承認程式碼可能允許更廣存取，可能減緩企業採用本地客戶端。",
+        "quote": "While our intention was only to gather limited data that would help us prevent abuse, this code was broader than the test required, and could have allowed for access to data that we did not collect.",
+        "quote_zh": "雖然我們的意圖僅是收集有助於防止濫用的有限資料，但此程式碼範圍比測試所需更廣，可能允許存取我們並未收集的資料。",
         "importance": 4,
         "first_seen": "2026-12-29T16:35:02Z",
-        "updated_at": "2026-12-29T22:35:01.984145+00:00",
+        "updated_at": "2026-12-30T10:35:01.458892+00:00",
         "links": [
+          {
+            "label": "The Verge",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+          },
+          {
+            "label": "The Guardian",
+            "url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan"
+          },
           {
             "label": "Anthropic Help Center",
             "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
@@ -195,10 +300,6 @@
           {
             "label": "MacRumors coverage",
             "url": "https://www.macrumors.com/2026/12/29/anthropic-removes-claude-spyware/"
-          },
-          {
-            "label": "The Verge",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
           }
         ]
       }
@@ -210,16 +311,16 @@
         "category": "google",
         "source_type": "official_blog",
         "title_en": "Google discloses intrusion that copied code from Gemini 4 Hydrogen and Carbon",
-        "title_zh": "Google 披露入侵事件：複製 Gemini 4 Hydrogen 與 Carbon 程式碼",
-        "summary_en": "On December 29, Google said an attacker exploited a vulnerability involving an employee credential on December 24–25 to obtain copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon in a standalone cloud testing environment. Security teams blocked access; Google reported no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data, nor to unreleased models, and said products continue to operate normally while working with law enforcement.",
-        "summary_zh": "12 月 29 日 Google 表示，攻擊者於 12 月 24–25 日利用涉及員工憑證的漏洞，從獨立雲端測試環境取得 Gemini 4 Hydrogen 與 Gemini 4 Carbon 版本的程式碼副本。安全團隊已阻擋存取；Google 稱未發現模型遭竄改、內部人員涉入，或未授權存取客戶、使用者或訓練資料，也未觸及未發布模型，產品運作正常，並正與執法單位調查。",
-        "analysis_en": "This is a material cybersecurity disclosure for a frontier lab, highlighting rising targeting of model code even in isolated test environments. While Google says core production systems and user data were unaffected, the lack of detail on whether weights were included and the broader pattern of attempted AI code exfiltration leave residual uncertainty about the full scope.",
-        "analysis_zh": "這是前沿實驗室的重大資安揭露，凸顯即使在隔離測試環境，模型程式碼也成為攻擊目標。Google 稱核心生產系統與使用者資料未受影響，但未說明是否包含權重，加上近期針對 AI 程式碼外洩的多起嘗試，仍留下範圍不明的不確定性。",
-        "quote": "On December 24 and 25, 2026, Google experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models. The attacker exploited a vulnerability involving an employee credential to obtain copies of code from versions of two widely available AI models — Gemini 4 Hydrogen and Gemini 4 Carbon.",
-        "quote_zh": "2026 年 12 月 24 與 25 日，Google 遭遇針對獨立雲端測試環境（託管 Gemini 模型）的網路入侵。攻擊者利用涉及員工憑證的漏洞，取得兩個廣泛可用 AI 模型——Gemini 4 Hydrogen 與 Gemini 4 Carbon——版本的程式碼副本。",
+        "title_zh": "Google 揭露入侵者複製 Gemini 4 Hydrogen 與 Carbon 程式碼",
+        "summary_en": "On December 29, Google said an attacker exploited a vulnerability involving an employee credential on December 24–25 to obtain copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon in a standalone cloud testing environment. Google reported no signs of model tampering, insider involvement, or access to customer, user, or training data, and no indication that unreleased models were reached; products continue normally and the company is working with law enforcement.",
+        "summary_zh": "12 月 29 日，Google 表示攻擊者於 12 月 24–25 日利用涉及員工憑證的漏洞，從獨立雲端測試環境取得 Gemini 4 Hydrogen 與 Gemini 4 Carbon 版本的程式碼副本。Google 稱未發現模型遭竄改、內部人涉入，或存取客戶、使用者或訓練資料的跡象，也未顯示未發布模型被觸及；產品運作正常，公司正與執法單位合作。",
+        "analysis_en": "This is a material cybersecurity disclosure for a frontier lab, highlighting rising targeting of model code even in isolated test environments. While Google says core production systems and data were unaffected, the lack of detail on whether weights were taken leaves open questions about the long-term value of the exfiltrated material and the effectiveness of current isolation practices.",
+        "analysis_zh": "這是前沿實驗室的重大資安揭露，凸顯即使在隔離測試環境，模型程式碼也成為攻擊目標。雖然 Google 稱核心生產系統與資料未受影響，但未說明是否取得權重，仍留下被竊取材料長期價值與現行隔離措施有效性的疑問。",
+        "quote": "The attacker exploited a vulnerability involving an employee credential to obtain copies of code from versions of two widely available AI models — Gemini 4 Hydrogen and Gemini 4 Carbon.",
+        "quote_zh": "攻擊者利用涉及員工憑證的漏洞，取得兩個廣泛可用的 AI 模型版本程式碼副本——Gemini 4 Hydrogen 與 Gemini 4 Carbon。",
         "importance": 5,
         "first_seen": "2026-12-29T16:35:02Z",
-        "updated_at": "2026-12-29T22:35:01.984145+00:00",
+        "updated_at": "2026-12-30T10:35:01.458892+00:00",
         "links": [
           {
             "label": "Google Blog",
@@ -241,17 +342,21 @@
         "category": "google",
         "source_type": "official_blog",
         "title_en": "Google DeepMind rolls out cryptanalysis safeguards on Gemini Carbon and Neon",
-        "title_zh": "Google DeepMind 對 Gemini Carbon 與 Neon 上線密碼分析防護",
-        "summary_en": "Google DeepMind said it has started rolling out safeguards on Gemini Carbon and Neon intended to prevent use of the models to break widely used cryptographic schemes, weaken hardness assumptions, or reduce complexity-class gaps in ways that impact cryptography. Defensive work, post-quantum migration, textbook study, and mathematical proof generation remain supported; the lab expects only a limited number of very specific requests to be affected and is refining against false refusals.",
-        "summary_zh": "Google DeepMind 表示已開始在 Gemini Carbon 與 Neon 上部署防護，旨在防止利用模型破解廣泛使用的密碼方案、削弱其硬度假設，或以影響密碼學的方式縮小複雜度類別差距。防禦性工作、後量子遷移、教科書研究與數學證明生成仍獲支援；實驗室預期僅影響有限數量的非常具體請求，並持續優化以降低誤拒。",
-        "analysis_en": "The move aligns Google with prior joint industry statements on post-quantum risks and mirrors restrictions seen at other labs. Effectiveness will depend on false-refusal rates for legitimate defensive and research use, which Google has not yet quantified.",
-        "analysis_zh": "此舉使 Google 與先前業界對後量子風險的聯合聲明一致，並呼應其他實驗室的限制。成效將取決於對合法防禦與研究用途的誤拒率，而 Google 尚未公布具體數字。",
+        "title_zh": "Google DeepMind 在 Gemini Carbon 與 Neon 推出密碼分析防護措施",
+        "summary_en": "Google DeepMind said it has started rolling out safeguards on Gemini Carbon and Neon intended to prevent use of the models to break widely used cryptographic schemes, weaken hardness assumptions, or reduce complexity-class gaps in ways that impact cryptography. Legitimate defensive research, education, and post-quantum migration remain supported, with a planned update to the Prohibited Use Policy.",
+        "summary_zh": "Google DeepMind 表示已開始在 Gemini Carbon 與 Neon 推出防護措施，旨在防止使用模型破解廣泛使用的加密方案、削弱硬度假設，或以影響密碼學的方式縮小複雜度類別差距。合法防禦研究、教育與後量子遷移仍受支援，並計劃更新禁止使用政策。",
+        "analysis_en": "The move aligns Google with prior joint industry statements on post-quantum risks and mirrors restrictions seen at other labs. Effectiveness will depend on false-refusal rates for legitimate research queries and the speed of policy and technical rollout across the Gemini family.",
+        "analysis_zh": "此舉使 Google 與先前業界關於後量子風險的聯合聲明對齊，並反映其他實驗室的類似限制。有效性將取決於合法研究查詢的誤拒率，以及政策與技術在 Gemini 系列中的推出速度。",
         "quote": "In line with this policy update, we have started rolling out safeguards on our latest Gemini models (presently Carbon and Neon) intended to prevent using Gemini to break widely used cryptographic schemes, weaken hardness assumptions underlying cryptography, or reduce the gap between computational complexity classes in ways that impact cryptography.",
         "quote_zh": "配合此政策更新，我們已開始在最新 Gemini 模型（目前為 Carbon 與 Neon）上部署防護，旨在防止利用 Gemini 破解廣泛使用的密碼方案、削弱密碼學底層硬度假設，或以影響密碼學的方式縮小計算複雜度類別之間的差距。",
         "importance": 3,
         "first_seen": "2026-12-29T16:35:02Z",
-        "updated_at": "2026-12-29T22:35:01.984145+00:00",
+        "updated_at": "2026-12-30T10:35:01.458892+00:00",
         "links": [
+          {
+            "label": "Google DeepMind / related coverage",
+            "url": "https://deepmind.google/blog/"
+          },
           {
             "label": "Google DeepMind Blog",
             "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
@@ -259,11 +364,39 @@
         ]
       }
     ],
-    "meta": [],
+    "meta": [
+      {
+        "id": "meta-wang-private-remarks-apology-2026-12-30",
+        "story_id": "meta-wang-private-remarks-apology-2026-12-30",
+        "category": "meta",
+        "source_type": "news",
+        "title_en": "Meta AI chief Wang apologizes after leaked private remarks on humans and AI",
+        "title_zh": "Meta AI 主管 Wang 因洩漏的私下言論道歉",
+        "summary_en": "The New York Times reported that Meta chief AI officer Alexandr Wang, speaking at a private summer retreat for startup founders, said humans are “stupid” and used a slur, predicting AI would outperform humans at building businesses and that large tech firms could hollow out society. Wang posted an apology on X calling the language “totally dumb and wrong,” stating the excerpts were taken out of context from a discussion of provocative scenarios.",
+        "summary_zh": "《紐約時報》報導，Meta 首席 AI 官 Alexandr Wang 在夏季私人創業家退修會上稱人類「愚蠢」並使用貶詞，預測 AI 將在建立企業上超越人類，且大型科技公司可能掏空社會。Wang 在 X 上道歉，稱該語言「完全愚蠢且錯誤」，並表示摘錄取自探討挑釁情境的討論而斷章取義。",
+        "analysis_en": "The episode surfaces a gap between Meta’s public framing of AI as empowering individuals and private executive views on displacement, at a time when the company is scaling Muse agents. Wang’s rapid apology limits immediate reputational damage, but the underlying debate over labor substitution and concentration of AI capabilities remains unresolved across labs.",
+        "analysis_zh": "事件凸顯 Meta 公開將 AI 定位為賦能個人，與主管私下對取代人力觀點之間的落差，正值公司擴展 Muse 代理人之際。Wang 迅速道歉限制立即聲譽損害，但跨實驗室對勞動替代與 AI 能力集中的辯論仍未解決。",
+        "quote": "I apologize for language I used at a private event last summer. It was totally dumb and wrong and that’s on me.",
+        "quote_zh": "我為去年夏天私人活動中使用的語言道歉。那完全愚蠢且錯誤，責任在我。",
+        "importance": 3,
+        "first_seen": "2026-12-30T10:35:01Z",
+        "updated_at": "2026-12-30T10:35:01.458892+00:00",
+        "links": [
+          {
+            "label": "The Verge",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+          },
+          {
+            "label": "CNN Business",
+            "url": "https://www.cnn.com/2026/12/30/business/meta-ai-chief-alexandr-wang-apology-hnk"
+          }
+        ]
+      }
+    ],
     "xai": [],
     "frontier_other": []
   },
-  "brief_en": "Security dominated the day: Google disclosed a Christmas intrusion that copied code from Gemini 4 Hydrogen and Carbon in a test environment, while Anthropic confirmed and removed a limited Claude Desktop fraud-prevention device check. OpenAI expanded Codex Cloud with live iPhone/iPad app previews; DeepMind rolled out cryptanalysis safeguards on Carbon and Neon.",
-  "brief_zh": "安全成主軸：Google 披露聖誕節入侵、複製 Gemini 4 Hydrogen 與 Carbon 測試環境程式碼；Anthropic 確認並移除有限範圍的 Claude Desktop 防欺詐裝置檢查。OpenAI 為 Codex Cloud 加入 iPhone/iPad 即時預覽；DeepMind 對 Carbon 與 Neon 上線密碼分析防護。",
-  "updated_at": "2026-12-29T22:35:01.984145+00:00"
+  "brief_en": "Google disclosed a Christmas intrusion that copied code from Gemini 4 Hydrogen and Carbon in a test environment. Anthropic ended and is deleting data from its limited Claude Desktop fraud-prevention device check after privacy backlash. OpenAI Foundation hit its $1B grant target early; Meta AI chief Wang apologized for private remarks calling humans 'stupid' and predicting AI will outcompete them.",
+  "brief_zh": "Google 揭露聖誕期間有人從測試環境複製 Gemini 4 Hydrogen 與 Carbon 程式碼。Anthropic 因隱私爭議結束並刪除 Claude Desktop 防欺詐裝置檢查資料。OpenAI 基金會提前達成 10 億美元補助目標；Meta AI 主管 Wang 為私下稱人類「愚蠢」、預測 AI 將超越人類道歉。",
+  "updated_at": "2026-12-30T10:35:01.458892+00:00"
 }
