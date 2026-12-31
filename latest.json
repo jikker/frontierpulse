@@ -1,150 +1,33 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "runs": [
     {
-      "generated_at": "2026-12-30T16:35:01.846298+00:00",
+      "generated_at": "2026-12-31T16:35:01.888375+00:00",
       "backend": "grok-web",
       "model": "grok.com (browser)",
-      "item_count": 5,
+      "item_count": 3,
       "updated_count": 0,
-      "kept_count": 0
-    },
-    {
-      "generated_at": "2026-12-30T22:35:01.030642+00:00",
-      "backend": "grok-web",
-      "model": "grok.com (browser)",
-      "item_count": 8,
-      "updated_count": 5,
-      "kept_count": 0
-    },
-    {
-      "generated_at": "2026-12-31T04:35:02.408208+00:00",
-      "backend": "grok-web",
-      "model": "grok.com (browser)",
-      "item_count": 11,
-      "updated_count": 7,
-      "kept_count": 0
-    },
-    {
-      "generated_at": "2026-12-31T10:35:01.615136+00:00",
-      "backend": "grok-web",
-      "model": "grok.com (browser)",
-      "item_count": 11,
-      "updated_count": 11,
       "kept_count": 0
     }
   ],
   "items_flat": [
     {
-      "id": "google-gemini-code-exfiltration-2026-12-29",
-      "story_id": "google-gemini-code-exfiltration-2026-12-29",
-      "category": "google",
-      "source_type": "official_blog",
-      "title_en": "Google discloses unauthorized exfiltration of Gemini 4 model code",
-      "title_zh": "Google揭露未經授權外洩Gemini 4模型程式碼",
-      "summary_en": "On December 29 Google announced that an attacker exploited a vulnerability involving an employee credential to copy code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon in a standalone cloud testing environment on December 24–25. Security teams blocked further access; the company reported no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data, nor to unreleased models, and is working with law enforcement.",
-      "summary_zh": "Google於12月29日宣布，攻擊者利用涉及員工憑證的漏洞，於12月24–25日從獨立雲端測試環境複製了Gemini 4 Hydrogen與Gemini 4 Carbon版本的程式碼。安全團隊已阻斷進一步存取；公司表示無模型遭篡改、內部人員涉入或未經授權存取客戶、使用者或訓練資料的跡象，亦未觸及未發布模型，並正與執法機關合作。",
-      "analysis_en": "This is the first confirmed public disclosure of frontier model code exfiltration at a major lab in this period, underscoring that even isolated testing environments remain high-value targets. The absence of confirmed weight theft leaves the practical impact uncertain while raising industry-wide concerns about distillation and IP protection.",
-      "analysis_zh": "這是近期主要實驗室首次公開確認的前沿模型程式碼外洩事件，凸顯即使隔離測試環境仍是高價值目標。是否取得權重尚未確認，實際影響不明，但已引發業界對蒸餾與智慧財產保護的廣泛憂慮。",
-      "quote": "On December 24 and 25, 2026, Google experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models. The attacker exploited a vulnerability involving an employee credential to obtain copies of code from versions of two widely available AI models — Gemini 4 Hydrogen and Gemini 4 Carbon.",
-      "quote_zh": "2026年12月24日與25日，Google的獨立雲端測試環境（託管Gemini模型）遭遇網路入侵。攻擊者利用涉及員工憑證的漏洞，取得兩個廣泛可用AI模型版本的程式碼副本——Gemini 4 Hydrogen與Gemini 4 Carbon。",
-      "importance": 5,
-      "first_seen": "2026-12-29T08:00:00Z",
-      "updated_at": "2026-12-31T10:35:01.615136+00:00",
-      "links": [
-        {
-          "label": "Google Blog",
-          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
-        },
-        {
-          "label": "Google security disclosure (via secondary reporting of official notice)",
-          "url": "https://aiedgebriefing.com/2026-12-30/"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/"
-        }
-      ]
-    },
-    {
-      "id": "xai-spacex-claude-distillation-nyt-2026-12-30",
-      "story_id": "xai-spacex-claude-distillation-nyt-2026-12-30",
-      "category": "xai",
-      "source_type": "news",
-      "title_en": "NYT reports SpaceX used Claude to train Grok; Musk disputes volume and restores access",
-      "title_zh": "紐時報導SpaceX使用Claude訓練Grok；馬斯克反駁規模並恢復存取",
-      "summary_en": "The New York Times reported on December 30 that SpaceX engineers used Anthropic’s Claude models via distillation for more than a year to improve Grok, prompting Anthropic complaints and a cutoff of employee access last month. Musk stated that the volume involved a microscopic number of coding examples relative to Grok’s training and that access has been restored.",
-      "summary_zh": "紐約時報12月30日報導，SpaceX工程師透過蒸餾使用Anthropic的Claude模型超過一年以改進Grok，引發Anthropic投訴並於上月切斷員工存取。馬斯克表示，相關編碼範例數量相較Grok訓練規模微不足道，且存取已恢復。",
-      "analysis_en": "The episode highlights the tension between common distillation practices and terms-of-service restrictions as labs compete on coding agents. Musk’s response frames the volume as negligible, but independent verification of scale and terms compliance remains absent.",
-      "analysis_zh": "此事件凸顯實驗室在編碼代理競爭中，常見蒸餾做法與服務條款限制之間的張力。馬斯克將規模描述為可忽略，但規模與合規性的獨立驗證仍缺。",
-      "quote": "Regarding Grok, we train with ~130 trillion tokens. Some microscopic number of Anthropic coding examples is irrelevant.",
-      "quote_zh": "關於Grok，我們用約130兆token訓練。一些微不足道的Anthropic編碼範例無關緊要。",
-      "importance": 4,
-      "first_seen": "2026-12-30T17:00:00Z",
-      "updated_at": "2026-12-31T10:35:01.615136+00:00",
-      "links": [
-        {
-          "label": "The New York Times (via secondary reporting)",
-          "url": "https://www.nytimes.com/"
-        },
-        {
-          "label": "Elon Musk on X responding to NYT report",
-          "url": "https://x.com/elonmusk/status/2138338069463912780"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/"
-        }
-      ]
-    },
-    {
-      "id": "anthropic-security-top-priority-2026-12-30",
-      "story_id": "anthropic-security-top-priority-2026-12-30",
-      "category": "anthropic",
-      "source_type": "official_x",
-      "title_en": "Amodei makes security Anthropic’s top priority for 2027",
-      "title_zh": "Amodei將安全列為Anthropic 2027年首要優先",
-      "summary_en": "On December 30 Anthropic CEO Dario Amodei posted that the company is making security its top priority in the new year, having already reallocated some of its best capabilities staff to security over recent months and planning further increases in January. He noted Anthropic avoided compromise in this week’s attacks but security must strengthen substantially, and he supports industry-wide “Race to the Top” investment even if it slows model development.",
-      "summary_zh": "Anthropic執行長Dario Amodei於12月30日發文表示，公司將安全列為新年首要優先，近期已將部分頂尖能力人員重新配置至安全工作，並計劃於1月進一步強化。他指出公司避開了本週攻擊的妥協，但安全需大幅加強，並支持業界「安全競逐」投資，即使可能放緩模型開發。",
-      "analysis_en": "The statement directly responds to a cluster of model-code and access incidents and signals a potential slowdown in pure capabilities work in favor of defensive investment. Whether the reallocation produces measurable security gains or merely delays frontier progress remains an open question.",
-      "analysis_zh": "此聲明直接回應一連串模型程式碼與存取事件，並暗示可能將純粹能力工作放緩、轉向防禦投資。重新配置是否帶來可衡量的安全增益，或僅延遲前沿進展，仍是開放問題。",
-      "quote": "Anthropic is making security its top priority in the new year—we’ve been reallocating some of our best capabilities staff to security over the last few months... We plan to increase this prioritization even further in January.",
-      "quote_zh": "Anthropic將安全列為新年首要優先——我們過去數月已將部分最佳能力人員重新配置至安全工作……我們計劃於1月進一步加強此優先順序。",
-      "importance": 4,
-      "first_seen": "2026-12-30T23:32:00Z",
-      "updated_at": "2026-12-31T10:35:01.615136+00:00",
-      "links": [
-        {
-          "label": "Dario Amodei on X",
-          "url": "https://x.com/DarioAmodei/status/2138466939869729216"
-        },
-        {
-          "label": "Dario Amodei on X",
-          "url": "https://x.com/DarioAmodei/status/2138418069097906601"
-        }
-      ]
-    },
-    {
-      "id": "xai-grok-5-beta-select-users-2026-12-31",
-      "story_id": "xai-grok-5-beta-select-users-2026-12-31",
+      "id": "xai-grok-5-beta-2026-12-31",
+      "story_id": "xai-grok-5-beta-2026-12-31",
       "category": "xai",
       "source_type": "official_x",
-      "title_en": "Musk opens limited Grok 5 beta, claims outperformance on Tesla/SpaceX engineering benchmarks",
-      "title_zh": "馬斯克開放有限Grok 5 beta，宣稱在Tesla/SpaceX工程基準上優於公開模型",
-      "summary_en": "On December 31 Elon Musk posted that a new Grok model is exceeding all publicly released frontier models on some real-world Tesla and SpaceX engineering benchmarks and continues to improve, so it makes sense to call it Grok 5. He said usage of the Grok 5 beta has been opened to a select number of users for feedback on remaining rough edges.",
-      "summary_zh": "Elon Musk於12月31日發文表示，新Grok模型在部分真實世界Tesla與SpaceX工程基準上已超越所有公開發布的前沿模型，並持續改進，因此稱為Grok 5合理。他表示已向精選使用者開放Grok 5 beta使用，以收集剩餘粗糙邊緣的回饋。",
-      "analysis_en": "This is the first public naming and limited external access for the model previously referenced internally as Grok 4.8 or similar. The performance claims are restricted to proprietary Tesla/SpaceX benchmarks with no independent verification or public API availability yet.",
-      "analysis_zh": "這是先前內部稱為Grok 4.8或類似版本的模型首次公開命名與有限外部存取。效能宣稱僅限於專有Tesla/SpaceX基準，尚無獨立驗證或公開API。",
+      "title_en": "xAI opens limited Grok 5 beta to select users",
+      "title_zh": "xAI 向選定用戶開放有限 Grok 5 beta",
+      "summary_en": "Elon Musk announced on X that xAI has opened a Grok 5 beta to a select number of users for feedback on remaining rough edges. He claimed the new model now exceeds all publicly released frontier models on some real-world Tesla and SpaceX engineering benchmarks and continues to improve.",
+      "summary_zh": "Elon Musk 在 X 上宣布 xAI 已向少數選定用戶開放 Grok 5 beta，以收集剩餘粗糙邊緣的回饋。他宣稱新模型現已在部分真實世界的 Tesla 與 SpaceX 工程基準上超越所有公開發布的前沿模型，並持續進步。",
+      "analysis_en": "This marks the first public naming and limited external access for what Musk is calling Grok 5, but claims rest solely on unspecified internal engineering tests with no independent benchmarks, pricing, or broader release timeline disclosed. It signals continued rapid iteration at xAI while leaving public verification pending.",
+      "analysis_zh": "這是 Musk 首次公開命名並提供有限外部存取他所稱的 Grok 5，但宣稱僅基於未具體說明的內部工程測試，未披露獨立基準、定價或更廣泛發布時程。這顯示 xAI 持續快速迭代，但公開驗證仍待觀察。",
       "quote": "The new Grok model is now exceeding all publicly released frontier models on some real-world Tesla/SpaceX engineering benchmarks and keeps getting better. Makes sense to call it Grok 5. We have opened up usage of Grok 5 beta to a select number of users for feedback on what rough edges still need to be addressed.",
-      "quote_zh": "新Grok模型現已在部分真實世界Tesla/SpaceX工程基準上超越所有公開發布的前沿模型，並持續變好。稱為Grok 5合理。我們已向精選使用者開放Grok 5 beta使用，以收集仍需處理的粗糙邊緣回饋。",
+      "quote_zh": "新的 Grok 模型現已在部分真實世界的 Tesla/SpaceX 工程基準上超越所有公開發布的前沿模型，並持續變得更好。稱之為 Grok 5 是合理的。我們已向少數選定用戶開放 Grok 5 beta 使用，以收集仍需處理的粗糙邊緣回饋。",
       "importance": 4,
-      "first_seen": "2026-12-31T01:01:00Z",
-      "updated_at": "2026-12-31T10:35:01.615136+00:00",
+      "first_seen": "2026-12-31T01:01:31Z",
+      "updated_at": "2026-12-31T16:35:01.888375+00:00",
       "links": [
-        {
-          "label": "Elon Musk on X",
-          "url": "https://x.com/elonmusk/status/2138440928549617804"
-        },
         {
           "label": "Elon Musk on X",
           "url": "https://x.com/elonmusk/status/2138440381725319215"
@@ -152,235 +35,52 @@
       ]
     },
     {
-      "id": "house-energy-commerce-ai-ceo-hearing-2026-12-29",
-      "story_id": "house-energy-commerce-ai-ceo-hearing-2026-12-29",
-      "category": "frontier_other",
-      "source_type": "news",
-      "title_en": "House Energy and Commerce schedules February 9 hearing with five AI CEOs",
-      "title_zh": "眾院能源與商務委員會安排2月9日五位AI CEO聽證會",
-      "summary_en": "On December 29 incoming House Energy and Commerce Committee Chairman Frank Pallone announced that the committee will hold a hearing on February 9, 2027, with CEOs Dario Amodei (Anthropic), Sundar Pichai (Google/Alphabet), Mark Zuckerberg (Meta), Sam Altman (OpenAI), and Elon Musk (SpaceX). Pallone framed the hearing around establishing enforceable AI guardrails.",
-      "summary_zh": "12月29日，即將就任的眾院能源與商務委員會主席Frank Pallone宣布，委員會將於2027年2月9日舉行聽證會，邀請Anthropic的Dario Amodei、Google/Alphabet的Sundar Pichai、Meta的Mark Zuckerberg、OpenAI的Sam Altman與SpaceX的Elon Musk出席。Pallone將聽證會定位為建立可執行的AI防護措施。",
-      "analysis_en": "The hearing is the first high-profile congressional appearance for this exact group of frontier lab leaders under the new Democratic majority. It will test whether voluntary safety commitments can withstand demands for enforceable rules.",
-      "analysis_zh": "這是新民主黨多數下，此精確前沿實驗室領導人組合的首次高調國會出席。它將測試自願安全承諾能否承受對可執行規則的要求。",
-      "quote": "The American people want Congress to establish rules of the road for AI, and we are ready to deliver strong, enforceable guardrails.",
-      "quote_zh": "美國人民希望國會為AI建立道路規則，我們已準備好提供強力、可執行的防護措施。",
-      "importance": 4,
-      "first_seen": "2026-12-29T23:00:00Z",
-      "updated_at": "2026-12-31T10:35:01.615136+00:00",
-      "links": [
-        {
-          "label": "House Energy and Commerce Democrats",
-          "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos"
-        }
-      ]
-    },
-    {
-      "id": "anthropic-umber-finch-removal-2026-12-29",
-      "story_id": "anthropic-umber-finch-removal-2026-12-29",
+      "id": "anthropic-security-priority-2027-2026-12-31",
+      "story_id": "anthropic-security-priority-2027-2026-12-31",
       "category": "anthropic",
-      "source_type": "product",
-      "title_en": "Anthropic removes Umber Finch fraud-prevention device scan from Claude",
-      "title_zh": "Anthropic從Claude移除Umber Finch防詐裝置掃描",
-      "summary_en": "Anthropic updated its help center to confirm it has ended a fraud-prevention test that ran in Claude Desktop from December 15–27 on fewer than 10% of Free, Pro, Max, and Ultra accounts. The test collected hashed device identifiers and hardware details; the company is deleting the data and removing the code, with phone updates forthcoming.",
-      "summary_zh": "Anthropic更新幫助中心確認已結束12月15–27日在Claude Desktop上對少於10%的Free、Pro、Max與Ultra帳戶進行的防詐測試。測試收集了雜湊裝置識別碼與硬體細節；公司正刪除資料並移除程式碼，手機更新即將推出。",
-      "analysis_en": "The episode shows the tension between rapid anti-abuse measures and user trust when undisclosed client-side scanning is involved. Anthropic’s admission that the code was broader than initially described has fueled concerns about transparency in consumer product testing.",
-      "analysis_zh": "此事件顯示在未揭露客戶端掃描時，快速反濫用措施與使用者信任之間的張力。Anthropic承認程式碼範圍比最初描述更廣，已引發對消費者產品測試透明度的擔憂。",
-      "quote": "Preventing fraud is important, but with this test we added code to our app that led to confusion about what data we were collecting, and why. While our intention was only to gather limited data that would help us prevent abuse, this code was broader than the test required, and could have allowed for access to data that we did not collect.",
-      "quote_zh": "防止詐欺很重要，但透過這次測試，我們在應用中加入了導致用戶對我們蒐集哪些資料以及原因感到困惑的程式碼。雖然我們的意圖只是蒐集有限資料以協助防止濫用，但這段程式碼比測試所需更廣泛，且可能允許存取我們未蒐集的資料。",
+      "source_type": "official_x",
+      "title_en": "Anthropic confirms foiled attacks, prioritizes security for 2027",
+      "title_zh": "Anthropic 確認抵擋攻擊，將安全列為 2027 優先",
+      "summary_en": "Dario Amodei posted on X that Anthropic avoided being compromised by this week's attacks (following reports of similar attempts around Google's disclosed Gemini code theft). He stated the company is making security its top priority in 2027, reallocating capabilities staff and planning further increases in January, even if it slows model development, and supports legislation tying AI R&D compute to security milestones.",
+      "summary_zh": "Dario Amodei 在 X 上表示，Anthropic 抵擋了本週的攻擊（此前有報導指出與 Google 披露的 Gemini 程式碼竊取類似的嘗試）。他表示公司將安全列為 2027 年首要優先事項，已重新分配能力團隊人員，並計劃在一月進一步加強，即使這會減緩模型開發，並支持將 AI 研發算力與安全里程碑掛鉤的立法。",
+      "analysis_en": "Amodei's confirmation and explicit trade-off of development speed for security marks a notable public shift amid recent industry incidents, reinforcing Anthropic's prior internal reallocations while calling for industry-wide action. The outcome highlights that successful defense can involve luck, and the practical impact on release cadence remains to be seen.",
+      "analysis_zh": "Amodei 的確認與明確以開發速度換取安全的取捨，在近期業界事件背景下構成顯著公開轉向，強化了 Anthropic 先前的內部重新配置，並呼籲業界共同行動。結果凸顯成功防禦可能涉及運氣，實際對發布節奏的影響仍待觀察。",
+      "quote": "Anthropic is making security its top priority in the new year—we’ve been reallocating some of our best capabilities staff to security over the last few months... We have avoided being compromised by this week's attacks, but who resists an attack and who falls prey to one can involve a lot of luck... I believe the right response is to greatly ramp up our investment in security, even if it slows down model development.",
+      "quote_zh": "Anthropic 將安全列為新年首要優先事項——過去幾個月我們已將部分最佳能力團隊人員重新分配到安全工作……我們已抵擋本週攻擊而未遭入侵，但誰能抵擋攻擊、誰會受害可能涉及大量運氣……我認為正確回應是大幅增加安全投資，即使這會減緩模型開發。",
       "importance": 4,
-      "first_seen": "2026-12-29T08:52:00Z",
-      "updated_at": "2026-12-31T10:35:01.615136+00:00",
+      "first_seen": "2026-12-30T23:32:52Z",
+      "updated_at": "2026-12-31T16:35:01.888375+00:00",
       "links": [
         {
-          "label": "Anthropic Help Center",
-          "url": "https://support.anthropic.com/"
-        },
-        {
-          "label": "Anthropic Help Center update (secondary reporting)",
-          "url": "https://thecontext.dev/en/briefing/2026-12-30/"
-        },
-        {
-          "label": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html"
-        },
-        {
-          "label": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-30/anthropic-pulls-hidden-tracking-code-after-user-backlash"
-        },
-        {
-          "label": "Claude Help Center",
-          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
-        }
-      ]
-    },
-    {
-      "id": "meta-wang-apology-leaked-audio-2026-12-30",
-      "story_id": "meta-wang-apology-leaked-audio-2026-12-30",
-      "category": "meta",
-      "source_type": "news",
-      "title_en": "Meta AI chief Alexandr Wang apologizes for leaked remarks calling humans “stupid”",
-      "title_zh": "Meta AI負責人Alexandr Wang為洩漏言論稱人類「愚蠢」道歉",
-      "summary_en": "The New York Times reported on December 30 that it obtained audio of Meta chief AI officer Alexandr Wang at a private summer event for startup founders in which he used a slur and said humans are “so stupid” and that AI would be better at building companies. Wang later apologized for the language.",
-      "summary_zh": "紐約時報12月30日報導取得Meta首席AI官Alexandr Wang在私人夏季創辦人活動的音檔，其中他使用侮辱性語言並稱人類「如此愚蠢」，且AI將更擅長建立公司。Wang後來為語言道歉。",
-      "analysis_en": "The apology addresses the language but does not retract the underlying prediction that AI will outperform humans at entrepreneurship. The contrast with Mark Zuckerberg’s public messaging on human-AI collaboration has drawn attention to internal cultural signals.",
-      "analysis_zh": "道歉針對語言，但未撤回AI將在創業上超越人類的潛在預測。這與Mark Zuckerberg公開的人機協作訊息形成對比，已引起對內部文化訊號的關注。",
-      "quote": "I apologize for language I used at a private event last summer. It was totally dumb and wrong and that’s on me.",
-      "quote_zh": "我為去年夏季私人活動中使用的語言道歉。那完全愚蠢且錯誤，責任在我。",
-      "importance": 3,
-      "first_seen": "2026-12-30T18:00:00Z",
-      "updated_at": "2026-12-31T10:35:01.615136+00:00",
-      "links": [
-        {
-          "label": "The New York Times (via secondary reporting)",
-          "url": "https://www.nytimes.com/"
-        },
-        {
-          "label": "The Guardian on Wang apology",
-          "url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments"
-        }
-      ]
-    },
-    {
-      "id": "anthropic-opus-56-data-retention-2026-12-30",
-      "story_id": "anthropic-opus-56-data-retention-2026-12-30",
-      "category": "anthropic",
-      "source_type": "product",
-      "title_en": "Anthropic requires 30-day data retention by default for Claude Opus 5.6 API users",
-      "title_zh": "Anthropic要求Claude Opus 5.6 API使用者預設保留資料30天",
-      "summary_en": "Anthropic designated Claude Opus 5.6 a covered model at its December 21 launch, requiring that prompts and outputs be retained for 30 days by default to support safety monitoring against multi-session attacks. Legacy zero-data-retention agreements do not automatically apply.",
-      "summary_zh": "Anthropic於12月21日發布時將Claude Opus 5.6指定為受涵蓋模型，要求提示與輸出預設保留30天以支援對多會話攻擊的安全監控。舊有零資料保留協議不會自動適用。",
-      "analysis_en": "The change prioritizes detection of sophisticated abuse over blanket zero-retention promises for frontier models, creating friction for enterprises that previously relied on ZDR. Enforcement details across cloud partners remain a key uncertainty.",
-      "analysis_zh": "此變更優先偵測複雜濫用，而非對前沿模型提供全面零保留承諾，對先前依賴ZDR的企業造成摩擦。跨雲端合作夥伴的執行細節仍是關鍵不確定性。",
-      "quote": "Prompts submitted to, and outputs generated by, covered models are retained for 30 days to support our safety work, on every platform where these models are offered.",
-      "quote_zh": "提交給受涵蓋模型的提示，以及其產生的輸出，在提供這些模型的每個平台上保留 30 天，以支援我們的安全工作。",
-      "importance": 3,
-      "first_seen": "2026-12-30T10:00:00Z",
-      "updated_at": "2026-12-31T10:35:01.615136+00:00",
-      "links": [
-        {
-          "label": "Anthropic documentation",
-          "url": "https://docs.anthropic.com/"
-        },
-        {
-          "label": "Anthropic policy documentation (secondary reporting)",
-          "url": "https://kd-agentic.hashnode.dev/ai-daily-digest-december-31-2026-thieves-lift-gemini-code-korea-bets-big-on-frontier-ai"
-        },
-        {
-          "label": "Anthropic Changelog",
-          "url": "https://claude.com/changelog/claude-opus-5-6-data-retention"
-        },
-        {
-          "label": "Anthropic Help Center",
-          "url": "https://support.claude.com/en/articles/15425996-data-retention-practices-for-covered-models"
-        }
-      ]
-    },
-    {
-      "id": "openai-foundation-1b-grants-2026-12-30",
-      "story_id": "openai-foundation-1b-grants-2026-12-30",
-      "category": "openai",
-      "source_type": "news",
-      "title_en": "OpenAI Foundation reaches $1 billion grant commitments ahead of schedule",
-      "title_zh": "OpenAI基金會提前達成10億美元補助承諾",
-      "summary_en": "The Financial Times reported on December 30 that the OpenAI Foundation has signed more than $1 billion in grant agreements with over 200 organizations, three months ahead of its March 2027 target set in March 2026. About one-third has been disbursed.",
-      "summary_zh": "金融時報12月30日報導，OpenAI基金會已與超過200個組織簽署超過10億美元補助協議，比2026年3月設定的2027年3月目標提前三個月。約三分之一已撥付。",
-      "analysis_en": "Hitting the commitment target early signals operational capacity at the foundation, but the gap between signed agreements and actual disbursements means the near-term research impact is still unfolding.",
-      "analysis_zh": "提前達成承諾目標顯示基金會的營運能力，但簽署協議與實際撥付之間的差距意味近期研究影響仍在展開。",
-      "quote": "In March, the OpenAI Foundation committed to investing at least $1 billion over the next year. We’ve since signed more than $1 billion in grant agreements, supporting over 200 grantees.",
-      "quote_zh": "3 月時，OpenAI 基金會承諾在未來一年至少投資 10 億美元。此後我們已簽署超過 10 億美元的補助協議，支持超過 200 個受補助者。",
-      "importance": 3,
-      "first_seen": "2026-12-30T05:00:00Z",
-      "updated_at": "2026-12-31T10:35:01.615136+00:00",
-      "links": [
-        {
-          "label": "Financial Times (via secondary reporting)",
-          "url": "https://www.ft.com/"
-        },
-        {
-          "label": "Financial Times (via secondary digests)",
-          "url": "https://aibriefing.dev/"
-        },
-        {
-          "label": "Financial Times",
-          "url": "https://www.ft.com/content/9501090c-d801-4741-a4af-e69341dad080"
-        },
-        {
-          "label": "Analytics India Magazine",
-          "url": "https://analyticsindiamag.com/ai-news/openai-foundation-crosses-1-billion-grant-target-ahead-of-schedule"
-        },
-        {
-          "label": "OpenAI Foundation on X",
-          "url": "https://x.com/FoundationOAI/status/2135893941023043767"
-        }
-      ]
-    },
-    {
-      "id": "openai-oracle-broadcom-jalapeno-financing-2026-12-30",
-      "story_id": "openai-oracle-broadcom-jalapeno-financing-2026-12-30",
-      "category": "openai",
-      "source_type": "news",
-      "title_en": "Oracle reportedly borrowing up to $15.7B from Broadcom for OpenAI Jalapeño chips",
-      "title_zh": "Oracle據報從Broadcom借款最高157億美元購買OpenAI Jalapeño晶片",
-      "summary_en": "The Information reported on December 30 that Oracle has arranged to borrow up to $15.7 billion from Broadcom to purchase OpenAI’s custom Jalapeño inference chips, co-designed with Broadcom. Under the arrangement Oracle could own the chips and lease them to OpenAI.",
-      "summary_zh": "The Information於12月30日報導，Oracle已安排從Broadcom借款最高157億美元，以購買與Broadcom共同設計的OpenAI客製Jalapeño推論晶片。根據安排，Oracle可擁有晶片並租賃給OpenAI。",
-      "analysis_en": "The structure illustrates how custom silicon programs can shift financing and ownership risk to partners while OpenAI retains access. Whether it materially lowers inference costs or accelerates deployment timelines is not yet clear.",
-      "analysis_zh": "此結構說明客製矽晶片計畫如何將融資與所有權風險轉移至合作夥伴，同時OpenAI保留存取權。是否實質降低推論成本或加速部署時程尚不明。",
-      "quote": "",
-      "quote_zh": "",
-      "importance": 3,
-      "first_seen": "2026-12-30T12:00:00Z",
-      "updated_at": "2026-12-31T10:35:01.615136+00:00",
-      "links": [
-        {
-          "label": "The Information (via secondary reporting)",
-          "url": "https://www.theinformation.com/"
-        },
-        {
-          "label": "The Information via CNBC/secondary reporting",
-          "url": "https://www.aiaffairs.com/audio/2026-12-30/"
+          "label": "Dario Amodei on X",
+          "url": "https://x.com/DarioAmodei/status/2138418069097906601"
         },
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/technology/oracle-borrowing-up-16-billion-buy-openais-jalapeo-chips-information-reports-2026-12-30/"
-        },
-        {
-          "label": "The Next Web",
-          "url": "https://thenextweb.com/news/oracle-broadcom-loan-openai-jalapeno-chips"
+          "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/"
         }
       ]
     },
     {
-      "id": "openai-codex-cloud-ios-previews-2026-12-28",
-      "story_id": "openai-codex-cloud-ios-previews-2026-12-28",
+      "id": "openai-rate-limit-apology-reset-2026-12-31",
+      "story_id": "openai-rate-limit-apology-reset-2026-12-31",
       "category": "openai",
-      "source_type": "product",
-      "title_en": "OpenAI adds live iPhone and iPad app previews in Codex Cloud",
-      "title_zh": "OpenAI在Codex Cloud新增即時iPhone與iPad應用預覽",
-      "summary_en": "OpenAI Developers announced on December 28 that ChatGPT Plus, Pro, and Business users with Codex Cloud access can now describe an iOS app and interact with a live browser-based SwiftUI preview alongside the chat, including from an iPhone. Building and shipping still requires a Mac.",
-      "summary_zh": "OpenAI Developers於12月28日宣布，擁有Codex Cloud存取權的ChatGPT Plus、Pro與Business使用者現可描述iOS應用，並在聊天旁與基於瀏覽器的即時SwiftUI預覽互動，包括從iPhone操作。建置與發布仍需Mac。",
-      "analysis_en": "The feature lowers the friction for early mobile prototyping but does not remove the Mac dependency for shipping. Its practical impact will depend on how well the limited SwiftUI support matches real development workflows.",
-      "analysis_zh": "此功能降低早期行動原型摩擦，但未移除發布時對Mac的依賴。實際影響將取決於有限SwiftUI支援與真實開發工作流程的匹配程度。",
-      "quote": "You can now build and preview iPhone apps from your iPhone 📱 On desktop or mobile, describe the iOS app you want to build in Codex Cloud, interact with a live preview right alongside your chat, and iterate as you go. No Xcode setup required.",
-      "quote_zh": "你現在可以從 iPhone 建置並預覽 iPhone 應用 📱 在桌面或行動裝置上，於 Codex Cloud 描述你想建置的 iOS 應用，在對話旁與即時預覽互動，並邊做邊調整。無需先設定 Xcode。",
-      "importance": 3,
-      "first_seen": "2026-12-28T18:38:00Z",
-      "updated_at": "2026-12-31T10:35:01.615136+00:00",
+      "source_type": "official_x",
+      "title_en": "OpenAI Codex lead apologizes for opaque December rate-limit changes",
+      "title_zh": "OpenAI Codex 負責人為十二月用量限制不透明變更致歉",
+      "summary_en": "OpenAI's Tibo Sottiaux posted on X apologizing for insufficient transparency around December's rapid shipping (including GPT-6.3 Astra, GPT-Live-1.2, Skydive, and GPT-Ada) and resulting rate-limit interventions. He confirmed he personally adjusted limits and that another reset was already scheduled for December 31.",
+      "summary_zh": "OpenAI 的 Tibo Sottiaux 在 X 上致歉，表示十二月快速發布（包括 GPT-6.3 Astra、GPT-Live-1.2、Skydive 與 GPT-Ada）及由此產生的用量限制干預缺乏足夠透明度。他確認親自調整了限制，且另一個重置早已排定於十二月三十一日。",
+      "analysis_en": "The post provides rare public accountability on internal rate-limit management after a dense product month, but it does not alter underlying model capabilities or introduce new features. It underscores ongoing challenges in communicating usage changes to developers amid high-velocity releases.",
+      "analysis_zh": "此貼文在密集產品月份後，對內部用量限制管理提供罕見的公開問責，但並未改變底層模型能力或引入新功能。它凸顯在高速發布中向開發者溝通用量變更的持續挑戰。",
+      "quote": "I want to say that we’re sorry. The amount of stuff we shipped in December is something we should have been way more transparent about... Humans here decide when to reset your rate limits. In this particular case, that human was me... In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one.",
+      "quote_zh": "我想說我們很抱歉。十二月我們發布的東西數量，是我們應該更加透明的……這裡是由人決定何時重置你的用量限制。在這個特定案例中，那個人是我……為了完全透明起見，在宣布今年最後一次重置時，我早已排定了另一個。",
+      "importance": 2,
+      "first_seen": "2026-12-31T04:13:28Z",
+      "updated_at": "2026-12-31T16:35:01.888375+00:00",
       "links": [
         {
-          "label": "OpenAI Developers",
-          "url": "https://openai.com/"
-        },
-        {
-          "label": "OpenAI Developers announcement (via secondary reporting)",
-          "url": "https://whatisthelatest.ai/"
-        },
-        {
-          "label": "OpenAI Developers / AppleInsider coverage",
-          "url": "https://www.techloy.com/brief/tag/openai/"
-        },
-        {
-          "label": "OpenAI Developers on X",
-          "url": "https://x.com/OpenAIDevs/status/2137619257206976604"
+          "label": "Tibo on X",
+          "url": "https://x.com/thsottiaux/status/2138488687654748540"
         }
       ]
     }
@@ -388,333 +88,78 @@
   "categories": {
     "openai": [
       {
-        "id": "openai-foundation-1b-grants-2026-12-30",
-        "story_id": "openai-foundation-1b-grants-2026-12-30",
+        "id": "openai-rate-limit-apology-reset-2026-12-31",
+        "story_id": "openai-rate-limit-apology-reset-2026-12-31",
         "category": "openai",
-        "source_type": "news",
-        "title_en": "OpenAI Foundation reaches $1 billion grant commitments ahead of schedule",
-        "title_zh": "OpenAI基金會提前達成10億美元補助承諾",
-        "summary_en": "The Financial Times reported on December 30 that the OpenAI Foundation has signed more than $1 billion in grant agreements with over 200 organizations, three months ahead of its March 2027 target set in March 2026. About one-third has been disbursed.",
-        "summary_zh": "金融時報12月30日報導，OpenAI基金會已與超過200個組織簽署超過10億美元補助協議，比2026年3月設定的2027年3月目標提前三個月。約三分之一已撥付。",
-        "analysis_en": "Hitting the commitment target early signals operational capacity at the foundation, but the gap between signed agreements and actual disbursements means the near-term research impact is still unfolding.",
-        "analysis_zh": "提前達成承諾目標顯示基金會的營運能力，但簽署協議與實際撥付之間的差距意味近期研究影響仍在展開。",
-        "quote": "In March, the OpenAI Foundation committed to investing at least $1 billion over the next year. We’ve since signed more than $1 billion in grant agreements, supporting over 200 grantees.",
-        "quote_zh": "3 月時，OpenAI 基金會承諾在未來一年至少投資 10 億美元。此後我們已簽署超過 10 億美元的補助協議，支持超過 200 個受補助者。",
-        "importance": 3,
-        "first_seen": "2026-12-30T05:00:00Z",
-        "updated_at": "2026-12-31T10:35:01.615136+00:00",
+        "source_type": "official_x",
+        "title_en": "OpenAI Codex lead apologizes for opaque December rate-limit changes",
+        "title_zh": "OpenAI Codex 負責人為十二月用量限制不透明變更致歉",
+        "summary_en": "OpenAI's Tibo Sottiaux posted on X apologizing for insufficient transparency around December's rapid shipping (including GPT-6.3 Astra, GPT-Live-1.2, Skydive, and GPT-Ada) and resulting rate-limit interventions. He confirmed he personally adjusted limits and that another reset was already scheduled for December 31.",
+        "summary_zh": "OpenAI 的 Tibo Sottiaux 在 X 上致歉，表示十二月快速發布（包括 GPT-6.3 Astra、GPT-Live-1.2、Skydive 與 GPT-Ada）及由此產生的用量限制干預缺乏足夠透明度。他確認親自調整了限制，且另一個重置早已排定於十二月三十一日。",
+        "analysis_en": "The post provides rare public accountability on internal rate-limit management after a dense product month, but it does not alter underlying model capabilities or introduce new features. It underscores ongoing challenges in communicating usage changes to developers amid high-velocity releases.",
+        "analysis_zh": "此貼文在密集產品月份後，對內部用量限制管理提供罕見的公開問責，但並未改變底層模型能力或引入新功能。它凸顯在高速發布中向開發者溝通用量變更的持續挑戰。",
+        "quote": "I want to say that we’re sorry. The amount of stuff we shipped in December is something we should have been way more transparent about... Humans here decide when to reset your rate limits. In this particular case, that human was me... In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one.",
+        "quote_zh": "我想說我們很抱歉。十二月我們發布的東西數量，是我們應該更加透明的……這裡是由人決定何時重置你的用量限制。在這個特定案例中，那個人是我……為了完全透明起見，在宣布今年最後一次重置時，我早已排定了另一個。",
+        "importance": 2,
+        "first_seen": "2026-12-31T04:13:28Z",
+        "updated_at": "2026-12-31T16:35:01.888375+00:00",
         "links": [
           {
-            "label": "Financial Times (via secondary reporting)",
-            "url": "https://www.ft.com/"
-          },
-          {
-            "label": "Financial Times (via secondary digests)",
-            "url": "https://aibriefing.dev/"
-          },
-          {
-            "label": "Financial Times",
-            "url": "https://www.ft.com/content/9501090c-d801-4741-a4af-e69341dad080"
-          },
-          {
-            "label": "Analytics India Magazine",
-            "url": "https://analyticsindiamag.com/ai-news/openai-foundation-crosses-1-billion-grant-target-ahead-of-schedule"
-          },
-          {
-            "label": "OpenAI Foundation on X",
-            "url": "https://x.com/FoundationOAI/status/2135893941023043767"
-          }
-        ]
-      },
-      {
-        "id": "openai-oracle-broadcom-jalapeno-financing-2026-12-30",
-        "story_id": "openai-oracle-broadcom-jalapeno-financing-2026-12-30",
-        "category": "openai",
-        "source_type": "news",
-        "title_en": "Oracle reportedly borrowing up to $15.7B from Broadcom for OpenAI Jalapeño chips",
-        "title_zh": "Oracle據報從Broadcom借款最高157億美元購買OpenAI Jalapeño晶片",
-        "summary_en": "The Information reported on December 30 that Oracle has arranged to borrow up to $15.7 billion from Broadcom to purchase OpenAI’s custom Jalapeño inference chips, co-designed with Broadcom. Under the arrangement Oracle could own the chips and lease them to OpenAI.",
-        "summary_zh": "The Information於12月30日報導，Oracle已安排從Broadcom借款最高157億美元，以購買與Broadcom共同設計的OpenAI客製Jalapeño推論晶片。根據安排，Oracle可擁有晶片並租賃給OpenAI。",
-        "analysis_en": "The structure illustrates how custom silicon programs can shift financing and ownership risk to partners while OpenAI retains access. Whether it materially lowers inference costs or accelerates deployment timelines is not yet clear.",
-        "analysis_zh": "此結構說明客製矽晶片計畫如何將融資與所有權風險轉移至合作夥伴，同時OpenAI保留存取權。是否實質降低推論成本或加速部署時程尚不明。",
-        "quote": "",
-        "quote_zh": "",
-        "importance": 3,
-        "first_seen": "2026-12-30T12:00:00Z",
-        "updated_at": "2026-12-31T10:35:01.615136+00:00",
-        "links": [
-          {
-            "label": "The Information (via secondary reporting)",
-            "url": "https://www.theinformation.com/"
-          },
-          {
-            "label": "The Information via CNBC/secondary reporting",
-            "url": "https://www.aiaffairs.com/audio/2026-12-30/"
-          },
-          {
-            "label": "Reuters",
-            "url": "https://www.reuters.com/technology/oracle-borrowing-up-16-billion-buy-openais-jalapeo-chips-information-reports-2026-12-30/"
-          },
-          {
-            "label": "The Next Web",
-            "url": "https://thenextweb.com/news/oracle-broadcom-loan-openai-jalapeno-chips"
-          }
-        ]
-      },
-      {
-        "id": "openai-codex-cloud-ios-previews-2026-12-28",
-        "story_id": "openai-codex-cloud-ios-previews-2026-12-28",
-        "category": "openai",
-        "source_type": "product",
-        "title_en": "OpenAI adds live iPhone and iPad app previews in Codex Cloud",
-        "title_zh": "OpenAI在Codex Cloud新增即時iPhone與iPad應用預覽",
-        "summary_en": "OpenAI Developers announced on December 28 that ChatGPT Plus, Pro, and Business users with Codex Cloud access can now describe an iOS app and interact with a live browser-based SwiftUI preview alongside the chat, including from an iPhone. Building and shipping still requires a Mac.",
-        "summary_zh": "OpenAI Developers於12月28日宣布，擁有Codex Cloud存取權的ChatGPT Plus、Pro與Business使用者現可描述iOS應用，並在聊天旁與基於瀏覽器的即時SwiftUI預覽互動，包括從iPhone操作。建置與發布仍需Mac。",
-        "analysis_en": "The feature lowers the friction for early mobile prototyping but does not remove the Mac dependency for shipping. Its practical impact will depend on how well the limited SwiftUI support matches real development workflows.",
-        "analysis_zh": "此功能降低早期行動原型摩擦，但未移除發布時對Mac的依賴。實際影響將取決於有限SwiftUI支援與真實開發工作流程的匹配程度。",
-        "quote": "You can now build and preview iPhone apps from your iPhone 📱 On desktop or mobile, describe the iOS app you want to build in Codex Cloud, interact with a live preview right alongside your chat, and iterate as you go. No Xcode setup required.",
-        "quote_zh": "你現在可以從 iPhone 建置並預覽 iPhone 應用 📱 在桌面或行動裝置上，於 Codex Cloud 描述你想建置的 iOS 應用，在對話旁與即時預覽互動，並邊做邊調整。無需先設定 Xcode。",
-        "importance": 3,
-        "first_seen": "2026-12-28T18:38:00Z",
-        "updated_at": "2026-12-31T10:35:01.615136+00:00",
-        "links": [
-          {
-            "label": "OpenAI Developers",
-            "url": "https://openai.com/"
-          },
-          {
-            "label": "OpenAI Developers announcement (via secondary reporting)",
-            "url": "https://whatisthelatest.ai/"
-          },
-          {
-            "label": "OpenAI Developers / AppleInsider coverage",
-            "url": "https://www.techloy.com/brief/tag/openai/"
-          },
-          {
-            "label": "OpenAI Developers on X",
-            "url": "https://x.com/OpenAIDevs/status/2137619257206976604"
+            "label": "Tibo on X",
+            "url": "https://x.com/thsottiaux/status/2138488687654748540"
           }
         ]
       }
     ],
     "anthropic": [
       {
-        "id": "anthropic-security-top-priority-2026-12-30",
-        "story_id": "anthropic-security-top-priority-2026-12-30",
+        "id": "anthropic-security-priority-2027-2026-12-31",
+        "story_id": "anthropic-security-priority-2027-2026-12-31",
         "category": "anthropic",
         "source_type": "official_x",
-        "title_en": "Amodei makes security Anthropic’s top priority for 2027",
-        "title_zh": "Amodei將安全列為Anthropic 2027年首要優先",
-        "summary_en": "On December 30 Anthropic CEO Dario Amodei posted that the company is making security its top priority in the new year, having already reallocated some of its best capabilities staff to security over recent months and planning further increases in January. He noted Anthropic avoided compromise in this week’s attacks but security must strengthen substantially, and he supports industry-wide “Race to the Top” investment even if it slows model development.",
-        "summary_zh": "Anthropic執行長Dario Amodei於12月30日發文表示，公司將安全列為新年首要優先，近期已將部分頂尖能力人員重新配置至安全工作，並計劃於1月進一步強化。他指出公司避開了本週攻擊的妥協，但安全需大幅加強，並支持業界「安全競逐」投資，即使可能放緩模型開發。",
-        "analysis_en": "The statement directly responds to a cluster of model-code and access incidents and signals a potential slowdown in pure capabilities work in favor of defensive investment. Whether the reallocation produces measurable security gains or merely delays frontier progress remains an open question.",
-        "analysis_zh": "此聲明直接回應一連串模型程式碼與存取事件，並暗示可能將純粹能力工作放緩、轉向防禦投資。重新配置是否帶來可衡量的安全增益，或僅延遲前沿進展，仍是開放問題。",
-        "quote": "Anthropic is making security its top priority in the new year—we’ve been reallocating some of our best capabilities staff to security over the last few months... We plan to increase this prioritization even further in January.",
-        "quote_zh": "Anthropic將安全列為新年首要優先——我們過去數月已將部分最佳能力人員重新配置至安全工作……我們計劃於1月進一步加強此優先順序。",
+        "title_en": "Anthropic confirms foiled attacks, prioritizes security for 2027",
+        "title_zh": "Anthropic 確認抵擋攻擊，將安全列為 2027 優先",
+        "summary_en": "Dario Amodei posted on X that Anthropic avoided being compromised by this week's attacks (following reports of similar attempts around Google's disclosed Gemini code theft). He stated the company is making security its top priority in 2027, reallocating capabilities staff and planning further increases in January, even if it slows model development, and supports legislation tying AI R&D compute to security milestones.",
+        "summary_zh": "Dario Amodei 在 X 上表示，Anthropic 抵擋了本週的攻擊（此前有報導指出與 Google 披露的 Gemini 程式碼竊取類似的嘗試）。他表示公司將安全列為 2027 年首要優先事項，已重新分配能力團隊人員，並計劃在一月進一步加強，即使這會減緩模型開發，並支持將 AI 研發算力與安全里程碑掛鉤的立法。",
+        "analysis_en": "Amodei's confirmation and explicit trade-off of development speed for security marks a notable public shift amid recent industry incidents, reinforcing Anthropic's prior internal reallocations while calling for industry-wide action. The outcome highlights that successful defense can involve luck, and the practical impact on release cadence remains to be seen.",
+        "analysis_zh": "Amodei 的確認與明確以開發速度換取安全的取捨，在近期業界事件背景下構成顯著公開轉向，強化了 Anthropic 先前的內部重新配置，並呼籲業界共同行動。結果凸顯成功防禦可能涉及運氣，實際對發布節奏的影響仍待觀察。",
+        "quote": "Anthropic is making security its top priority in the new year—we’ve been reallocating some of our best capabilities staff to security over the last few months... We have avoided being compromised by this week's attacks, but who resists an attack and who falls prey to one can involve a lot of luck... I believe the right response is to greatly ramp up our investment in security, even if it slows down model development.",
+        "quote_zh": "Anthropic 將安全列為新年首要優先事項——過去幾個月我們已將部分最佳能力團隊人員重新分配到安全工作……我們已抵擋本週攻擊而未遭入侵，但誰能抵擋攻擊、誰會受害可能涉及大量運氣……我認為正確回應是大幅增加安全投資，即使這會減緩模型開發。",
         "importance": 4,
-        "first_seen": "2026-12-30T23:32:00Z",
-        "updated_at": "2026-12-31T10:35:01.615136+00:00",
+        "first_seen": "2026-12-30T23:32:52Z",
+        "updated_at": "2026-12-31T16:35:01.888375+00:00",
         "links": [
-          {
-            "label": "Dario Amodei on X",
-            "url": "https://x.com/DarioAmodei/status/2138466939869729216"
-          },
           {
             "label": "Dario Amodei on X",
             "url": "https://x.com/DarioAmodei/status/2138418069097906601"
-          }
-        ]
-      },
-      {
-        "id": "anthropic-umber-finch-removal-2026-12-29",
-        "story_id": "anthropic-umber-finch-removal-2026-12-29",
-        "category": "anthropic",
-        "source_type": "product",
-        "title_en": "Anthropic removes Umber Finch fraud-prevention device scan from Claude",
-        "title_zh": "Anthropic從Claude移除Umber Finch防詐裝置掃描",
-        "summary_en": "Anthropic updated its help center to confirm it has ended a fraud-prevention test that ran in Claude Desktop from December 15–27 on fewer than 10% of Free, Pro, Max, and Ultra accounts. The test collected hashed device identifiers and hardware details; the company is deleting the data and removing the code, with phone updates forthcoming.",
-        "summary_zh": "Anthropic更新幫助中心確認已結束12月15–27日在Claude Desktop上對少於10%的Free、Pro、Max與Ultra帳戶進行的防詐測試。測試收集了雜湊裝置識別碼與硬體細節；公司正刪除資料並移除程式碼，手機更新即將推出。",
-        "analysis_en": "The episode shows the tension between rapid anti-abuse measures and user trust when undisclosed client-side scanning is involved. Anthropic’s admission that the code was broader than initially described has fueled concerns about transparency in consumer product testing.",
-        "analysis_zh": "此事件顯示在未揭露客戶端掃描時，快速反濫用措施與使用者信任之間的張力。Anthropic承認程式碼範圍比最初描述更廣，已引發對消費者產品測試透明度的擔憂。",
-        "quote": "Preventing fraud is important, but with this test we added code to our app that led to confusion about what data we were collecting, and why. While our intention was only to gather limited data that would help us prevent abuse, this code was broader than the test required, and could have allowed for access to data that we did not collect.",
-        "quote_zh": "防止詐欺很重要，但透過這次測試，我們在應用中加入了導致用戶對我們蒐集哪些資料以及原因感到困惑的程式碼。雖然我們的意圖只是蒐集有限資料以協助防止濫用，但這段程式碼比測試所需更廣泛，且可能允許存取我們未蒐集的資料。",
-        "importance": 4,
-        "first_seen": "2026-12-29T08:52:00Z",
-        "updated_at": "2026-12-31T10:35:01.615136+00:00",
-        "links": [
-          {
-            "label": "Anthropic Help Center",
-            "url": "https://support.anthropic.com/"
-          },
-          {
-            "label": "Anthropic Help Center update (secondary reporting)",
-            "url": "https://thecontext.dev/en/briefing/2026-12-30/"
-          },
-          {
-            "label": "CNBC",
-            "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html"
-          },
-          {
-            "label": "Bloomberg",
-            "url": "https://www.bloomberg.com/news/articles/2026-12-30/anthropic-pulls-hidden-tracking-code-after-user-backlash"
-          },
-          {
-            "label": "Claude Help Center",
-            "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
-          }
-        ]
-      },
-      {
-        "id": "anthropic-opus-56-data-retention-2026-12-30",
-        "story_id": "anthropic-opus-56-data-retention-2026-12-30",
-        "category": "anthropic",
-        "source_type": "product",
-        "title_en": "Anthropic requires 30-day data retention by default for Claude Opus 5.6 API users",
-        "title_zh": "Anthropic要求Claude Opus 5.6 API使用者預設保留資料30天",
-        "summary_en": "Anthropic designated Claude Opus 5.6 a covered model at its December 21 launch, requiring that prompts and outputs be retained for 30 days by default to support safety monitoring against multi-session attacks. Legacy zero-data-retention agreements do not automatically apply.",
-        "summary_zh": "Anthropic於12月21日發布時將Claude Opus 5.6指定為受涵蓋模型，要求提示與輸出預設保留30天以支援對多會話攻擊的安全監控。舊有零資料保留協議不會自動適用。",
-        "analysis_en": "The change prioritizes detection of sophisticated abuse over blanket zero-retention promises for frontier models, creating friction for enterprises that previously relied on ZDR. Enforcement details across cloud partners remain a key uncertainty.",
-        "analysis_zh": "此變更優先偵測複雜濫用，而非對前沿模型提供全面零保留承諾，對先前依賴ZDR的企業造成摩擦。跨雲端合作夥伴的執行細節仍是關鍵不確定性。",
-        "quote": "Prompts submitted to, and outputs generated by, covered models are retained for 30 days to support our safety work, on every platform where these models are offered.",
-        "quote_zh": "提交給受涵蓋模型的提示，以及其產生的輸出，在提供這些模型的每個平台上保留 30 天，以支援我們的安全工作。",
-        "importance": 3,
-        "first_seen": "2026-12-30T10:00:00Z",
-        "updated_at": "2026-12-31T10:35:01.615136+00:00",
-        "links": [
-          {
-            "label": "Anthropic documentation",
-            "url": "https://docs.anthropic.com/"
-          },
-          {
-            "label": "Anthropic policy documentation (secondary reporting)",
-            "url": "https://kd-agentic.hashnode.dev/ai-daily-digest-december-31-2026-thieves-lift-gemini-code-korea-bets-big-on-frontier-ai"
-          },
-          {
-            "label": "Anthropic Changelog",
-            "url": "https://claude.com/changelog/claude-opus-5-6-data-retention"
-          },
-          {
-            "label": "Anthropic Help Center",
-            "url": "https://support.claude.com/en/articles/15425996-data-retention-practices-for-covered-models"
-          }
-        ]
-      }
-    ],
-    "google": [
-      {
-        "id": "google-gemini-code-exfiltration-2026-12-29",
-        "story_id": "google-gemini-code-exfiltration-2026-12-29",
-        "category": "google",
-        "source_type": "official_blog",
-        "title_en": "Google discloses unauthorized exfiltration of Gemini 4 model code",
-        "title_zh": "Google揭露未經授權外洩Gemini 4模型程式碼",
-        "summary_en": "On December 29 Google announced that an attacker exploited a vulnerability involving an employee credential to copy code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon in a standalone cloud testing environment on December 24–25. Security teams blocked further access; the company reported no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data, nor to unreleased models, and is working with law enforcement.",
-        "summary_zh": "Google於12月29日宣布，攻擊者利用涉及員工憑證的漏洞，於12月24–25日從獨立雲端測試環境複製了Gemini 4 Hydrogen與Gemini 4 Carbon版本的程式碼。安全團隊已阻斷進一步存取；公司表示無模型遭篡改、內部人員涉入或未經授權存取客戶、使用者或訓練資料的跡象，亦未觸及未發布模型，並正與執法機關合作。",
-        "analysis_en": "This is the first confirmed public disclosure of frontier model code exfiltration at a major lab in this period, underscoring that even isolated testing environments remain high-value targets. The absence of confirmed weight theft leaves the practical impact uncertain while raising industry-wide concerns about distillation and IP protection.",
-        "analysis_zh": "這是近期主要實驗室首次公開確認的前沿模型程式碼外洩事件，凸顯即使隔離測試環境仍是高價值目標。是否取得權重尚未確認，實際影響不明，但已引發業界對蒸餾與智慧財產保護的廣泛憂慮。",
-        "quote": "On December 24 and 25, 2026, Google experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models. The attacker exploited a vulnerability involving an employee credential to obtain copies of code from versions of two widely available AI models — Gemini 4 Hydrogen and Gemini 4 Carbon.",
-        "quote_zh": "2026年12月24日與25日，Google的獨立雲端測試環境（託管Gemini模型）遭遇網路入侵。攻擊者利用涉及員工憑證的漏洞，取得兩個廣泛可用AI模型版本的程式碼副本——Gemini 4 Hydrogen與Gemini 4 Carbon。",
-        "importance": 5,
-        "first_seen": "2026-12-29T08:00:00Z",
-        "updated_at": "2026-12-31T10:35:01.615136+00:00",
-        "links": [
-          {
-            "label": "Google Blog",
-            "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
-          },
-          {
-            "label": "Google security disclosure (via secondary reporting of official notice)",
-            "url": "https://aiedgebriefing.com/2026-12-30/"
           },
           {
             "label": "Reuters",
-            "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/"
+            "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/"
           }
         ]
       }
     ],
-    "meta": [
-      {
-        "id": "meta-wang-apology-leaked-audio-2026-12-30",
-        "story_id": "meta-wang-apology-leaked-audio-2026-12-30",
-        "category": "meta",
-        "source_type": "news",
-        "title_en": "Meta AI chief Alexandr Wang apologizes for leaked remarks calling humans “stupid”",
-        "title_zh": "Meta AI負責人Alexandr Wang為洩漏言論稱人類「愚蠢」道歉",
-        "summary_en": "The New York Times reported on December 30 that it obtained audio of Meta chief AI officer Alexandr Wang at a private summer event for startup founders in which he used a slur and said humans are “so stupid” and that AI would be better at building companies. Wang later apologized for the language.",
-        "summary_zh": "紐約時報12月30日報導取得Meta首席AI官Alexandr Wang在私人夏季創辦人活動的音檔，其中他使用侮辱性語言並稱人類「如此愚蠢」，且AI將更擅長建立公司。Wang後來為語言道歉。",
-        "analysis_en": "The apology addresses the language but does not retract the underlying prediction that AI will outperform humans at entrepreneurship. The contrast with Mark Zuckerberg’s public messaging on human-AI collaboration has drawn attention to internal cultural signals.",
-        "analysis_zh": "道歉針對語言，但未撤回AI將在創業上超越人類的潛在預測。這與Mark Zuckerberg公開的人機協作訊息形成對比，已引起對內部文化訊號的關注。",
-        "quote": "I apologize for language I used at a private event last summer. It was totally dumb and wrong and that’s on me.",
-        "quote_zh": "我為去年夏季私人活動中使用的語言道歉。那完全愚蠢且錯誤，責任在我。",
-        "importance": 3,
-        "first_seen": "2026-12-30T18:00:00Z",
-        "updated_at": "2026-12-31T10:35:01.615136+00:00",
-        "links": [
-          {
-            "label": "The New York Times (via secondary reporting)",
-            "url": "https://www.nytimes.com/"
-          },
-          {
-            "label": "The Guardian on Wang apology",
-            "url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments"
-          }
-        ]
-      }
-    ],
+    "google": [],
+    "meta": [],
     "xai": [
       {
-        "id": "xai-spacex-claude-distillation-nyt-2026-12-30",
-        "story_id": "xai-spacex-claude-distillation-nyt-2026-12-30",
-        "category": "xai",
-        "source_type": "news",
-        "title_en": "NYT reports SpaceX used Claude to train Grok; Musk disputes volume and restores access",
-        "title_zh": "紐時報導SpaceX使用Claude訓練Grok；馬斯克反駁規模並恢復存取",
-        "summary_en": "The New York Times reported on December 30 that SpaceX engineers used Anthropic’s Claude models via distillation for more than a year to improve Grok, prompting Anthropic complaints and a cutoff of employee access last month. Musk stated that the volume involved a microscopic number of coding examples relative to Grok’s training and that access has been restored.",
-        "summary_zh": "紐約時報12月30日報導，SpaceX工程師透過蒸餾使用Anthropic的Claude模型超過一年以改進Grok，引發Anthropic投訴並於上月切斷員工存取。馬斯克表示，相關編碼範例數量相較Grok訓練規模微不足道，且存取已恢復。",
-        "analysis_en": "The episode highlights the tension between common distillation practices and terms-of-service restrictions as labs compete on coding agents. Musk’s response frames the volume as negligible, but independent verification of scale and terms compliance remains absent.",
-        "analysis_zh": "此事件凸顯實驗室在編碼代理競爭中，常見蒸餾做法與服務條款限制之間的張力。馬斯克將規模描述為可忽略，但規模與合規性的獨立驗證仍缺。",
-        "quote": "Regarding Grok, we train with ~130 trillion tokens. Some microscopic number of Anthropic coding examples is irrelevant.",
-        "quote_zh": "關於Grok，我們用約130兆token訓練。一些微不足道的Anthropic編碼範例無關緊要。",
-        "importance": 4,
-        "first_seen": "2026-12-30T17:00:00Z",
-        "updated_at": "2026-12-31T10:35:01.615136+00:00",
-        "links": [
-          {
-            "label": "The New York Times (via secondary reporting)",
-            "url": "https://www.nytimes.com/"
-          },
-          {
-            "label": "Elon Musk on X responding to NYT report",
-            "url": "https://x.com/elonmusk/status/2138338069463912780"
-          },
-          {
-            "label": "Reuters",
-            "url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/"
-          }
-        ]
-      },
-      {
-        "id": "xai-grok-5-beta-select-users-2026-12-31",
-        "story_id": "xai-grok-5-beta-select-users-2026-12-31",
+        "id": "xai-grok-5-beta-2026-12-31",
+        "story_id": "xai-grok-5-beta-2026-12-31",
         "category": "xai",
         "source_type": "official_x",
-        "title_en": "Musk opens limited Grok 5 beta, claims outperformance on Tesla/SpaceX engineering benchmarks",
-        "title_zh": "馬斯克開放有限Grok 5 beta，宣稱在Tesla/SpaceX工程基準上優於公開模型",
-        "summary_en": "On December 31 Elon Musk posted that a new Grok model is exceeding all publicly released frontier models on some real-world Tesla and SpaceX engineering benchmarks and continues to improve, so it makes sense to call it Grok 5. He said usage of the Grok 5 beta has been opened to a select number of users for feedback on remaining rough edges.",
-        "summary_zh": "Elon Musk於12月31日發文表示，新Grok模型在部分真實世界Tesla與SpaceX工程基準上已超越所有公開發布的前沿模型，並持續改進，因此稱為Grok 5合理。他表示已向精選使用者開放Grok 5 beta使用，以收集剩餘粗糙邊緣的回饋。",
-        "analysis_en": "This is the first public naming and limited external access for the model previously referenced internally as Grok 4.8 or similar. The performance claims are restricted to proprietary Tesla/SpaceX benchmarks with no independent verification or public API availability yet.",
-        "analysis_zh": "這是先前內部稱為Grok 4.8或類似版本的模型首次公開命名與有限外部存取。效能宣稱僅限於專有Tesla/SpaceX基準，尚無獨立驗證或公開API。",
+        "title_en": "xAI opens limited Grok 5 beta to select users",
+        "title_zh": "xAI 向選定用戶開放有限 Grok 5 beta",
+        "summary_en": "Elon Musk announced on X that xAI has opened a Grok 5 beta to a select number of users for feedback on remaining rough edges. He claimed the new model now exceeds all publicly released frontier models on some real-world Tesla and SpaceX engineering benchmarks and continues to improve.",
+        "summary_zh": "Elon Musk 在 X 上宣布 xAI 已向少數選定用戶開放 Grok 5 beta，以收集剩餘粗糙邊緣的回饋。他宣稱新模型現已在部分真實世界的 Tesla 與 SpaceX 工程基準上超越所有公開發布的前沿模型，並持續進步。",
+        "analysis_en": "This marks the first public naming and limited external access for what Musk is calling Grok 5, but claims rest solely on unspecified internal engineering tests with no independent benchmarks, pricing, or broader release timeline disclosed. It signals continued rapid iteration at xAI while leaving public verification pending.",
+        "analysis_zh": "這是 Musk 首次公開命名並提供有限外部存取他所稱的 Grok 5，但宣稱僅基於未具體說明的內部工程測試，未披露獨立基準、定價或更廣泛發布時程。這顯示 xAI 持續快速迭代，但公開驗證仍待觀察。",
         "quote": "The new Grok model is now exceeding all publicly released frontier models on some real-world Tesla/SpaceX engineering benchmarks and keeps getting better. Makes sense to call it Grok 5. We have opened up usage of Grok 5 beta to a select number of users for feedback on what rough edges still need to be addressed.",
-        "quote_zh": "新Grok模型現已在部分真實世界Tesla/SpaceX工程基準上超越所有公開發布的前沿模型，並持續變好。稱為Grok 5合理。我們已向精選使用者開放Grok 5 beta使用，以收集仍需處理的粗糙邊緣回饋。",
+        "quote_zh": "新的 Grok 模型現已在部分真實世界的 Tesla/SpaceX 工程基準上超越所有公開發布的前沿模型，並持續變得更好。稱之為 Grok 5 是合理的。我們已向少數選定用戶開放 Grok 5 beta 使用，以收集仍需處理的粗糙邊緣回饋。",
         "importance": 4,
-        "first_seen": "2026-12-31T01:01:00Z",
-        "updated_at": "2026-12-31T10:35:01.615136+00:00",
+        "first_seen": "2026-12-31T01:01:31Z",
+        "updated_at": "2026-12-31T16:35:01.888375+00:00",
         "links": [
-          {
-            "label": "Elon Musk on X",
-            "url": "https://x.com/elonmusk/status/2138440928549617804"
-          },
           {
             "label": "Elon Musk on X",
             "url": "https://x.com/elonmusk/status/2138440381725319215"
@@ -722,33 +167,9 @@
         ]
       }
     ],
-    "frontier_other": [
-      {
-        "id": "house-energy-commerce-ai-ceo-hearing-2026-12-29",
-        "story_id": "house-energy-commerce-ai-ceo-hearing-2026-12-29",
-        "category": "frontier_other",
-        "source_type": "news",
-        "title_en": "House Energy and Commerce schedules February 9 hearing with five AI CEOs",
-        "title_zh": "眾院能源與商務委員會安排2月9日五位AI CEO聽證會",
-        "summary_en": "On December 29 incoming House Energy and Commerce Committee Chairman Frank Pallone announced that the committee will hold a hearing on February 9, 2027, with CEOs Dario Amodei (Anthropic), Sundar Pichai (Google/Alphabet), Mark Zuckerberg (Meta), Sam Altman (OpenAI), and Elon Musk (SpaceX). Pallone framed the hearing around establishing enforceable AI guardrails.",
-        "summary_zh": "12月29日，即將就任的眾院能源與商務委員會主席Frank Pallone宣布，委員會將於2027年2月9日舉行聽證會，邀請Anthropic的Dario Amodei、Google/Alphabet的Sundar Pichai、Meta的Mark Zuckerberg、OpenAI的Sam Altman與SpaceX的Elon Musk出席。Pallone將聽證會定位為建立可執行的AI防護措施。",
-        "analysis_en": "The hearing is the first high-profile congressional appearance for this exact group of frontier lab leaders under the new Democratic majority. It will test whether voluntary safety commitments can withstand demands for enforceable rules.",
-        "analysis_zh": "這是新民主黨多數下，此精確前沿實驗室領導人組合的首次高調國會出席。它將測試自願安全承諾能否承受對可執行規則的要求。",
-        "quote": "The American people want Congress to establish rules of the road for AI, and we are ready to deliver strong, enforceable guardrails.",
-        "quote_zh": "美國人民希望國會為AI建立道路規則，我們已準備好提供強力、可執行的防護措施。",
-        "importance": 4,
-        "first_seen": "2026-12-29T23:00:00Z",
-        "updated_at": "2026-12-31T10:35:01.615136+00:00",
-        "links": [
-          {
-            "label": "House Energy and Commerce Democrats",
-            "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos"
-          }
-        ]
-      }
-    ]
+    "frontier_other": []
   },
-  "brief_en": "Frontier labs faced security incidents and strategic shifts: Google disclosed Gemini 4 code exfiltration, Anthropic prioritized security and removed a device scan, xAI named and limited-beta’d Grok 5 amid distillation reports, and Congress scheduled a February CEO hearing.",
-  "brief_zh": "大廠聚焦資安與策略：Google揭露Gemini 4程式碼外洩，Anthropic優先強化安全並移除裝置掃描，xAI限量開放Grok 5 beta並涉蒸餾爭議，眾院安排2月CEO聽證會。",
-  "updated_at": "2026-12-31T10:35:01.615136+00:00"
+  "brief_en": "Quiet New Year's Eve for frontier labs. xAI's Musk opened a limited Grok 5 beta with internal engineering claims; Anthropic's Amodei confirmed foiled attacks and made security the 2027 priority; OpenAI apologized for opaque December rate-limit changes.",
+  "brief_zh": "新年前夕大廠動態稀少。xAI 的 Musk 開放有限 Grok 5 beta 並提出內部工程基準宣稱；Anthropic 的 Amodei 確認抵擋攻擊並將安全列為 2027 優先；OpenAI 為十二月用量限制溝通不透明致歉。",
+  "updated_at": "2026-12-31T16:35:01.888375+00:00"
 }
